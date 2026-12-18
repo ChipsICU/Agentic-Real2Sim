@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "revision": "r06",
+  "source": "user report, 2026-11-30; no instrument trace supplied",
+  "total_mass_kg": {"value": 1.44, "status": "USER_MEASURED"},
+  "opening_force_n": {"value": 6.0, "status": "USER_REPORTED_SLOW_CONSTANT_SPEED"},
+  "closing_force_n": {"interval": [2.0, 3.0], "nominal": 2.5, "status": "USER_REPORTED_SLOW_CONSTANT_SPEED"},
+  "contact": {
+    "description": "screen free edge, opposite hinge",
+    "nominal_hinge_distance_m": 0.225,
+    "distance_status": "ASSUMED_FROM_USER_CLOSED_DEPTH; exact screen/hinge offset unmeasured",
+    "force_direction": "USER_CONFIRMED_PERPENDICULAR_TO_SCREEN",
+    "measurement_angles_deg": "approximately constant over tested range; numeric endpoints not supplied",
+    "angular_speed_rad_s": null,
+    "free_contact_moment_nm": "ASSUMED_ZERO_POINT_FORCE"
+  },
+  "joint_convention": {
+    "name": "lid_hinge",
+    "q_zero": "closed",
+    "positive": "opening",
+    "axis_in_base": [-1, 0, 0],
+    "urdf_coordinate": "q",
+    "usd_rotate_x_degrees": "-q * 180 / pi"
+  },
+  "identification": {
+    "lid_mass_kg": null,
+    "base_mass_kg": null,
+    "lid_center_of_mass_m": null,
+    "hinge_inertia_kg_m2": null,
+    "viscous_damping_nm_s_rad": null,
+    "coulomb_friction_nm": null,
+    "angle_dependent_load_nm": null,
+    "status": "PARTIAL; direction confirmed, force approximately constant over tested range; total mass alone does not fix link masses, inertia or gravity/mechanism split"
+  },
+  "reference": {
+    "title": "ForceTwin: Physics-informed Digital Twins for Robotic Manipulation from Instrumented Human Interaction",
+    "url": "https://arxiv.org/pdf/2609.21751",
+    "version": "2609.21751v1",
+    "relevant_sections": ["III-C: generalized effort by virtual work; Eq. (5) effort decomposition", "III-D: rigid-frame registration and Eq. (10) coordinate sign/offset", "IV-B: uniform-density panel inertia is an assumption"],
+    "use": "equations and conventions only; no paper object parameters or trained residual copied"
+  }
+}

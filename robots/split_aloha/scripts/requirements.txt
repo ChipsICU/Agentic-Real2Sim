@@ -1,0 +1,5 @@
+mujoco==4.0.1
+mujoco-core==4.0.1
+mujoco-studio==4.0.1
+trimesh==5.2.2
+rtree==1.4.1

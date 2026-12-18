@@ -1,0 +1,25 @@
+{
+  "source": {
+    "project": "DISCOVERSE",
+    "repository": "https://github.com/TATP-233/DISCOVERSE",
+    "commit": "06650b4c17def010beb558598ae6a7ad6ea9bbd2"
+  },
+  "files": [
+    {
+      "path": "assets/upstream/meshes/steering_wheel_d8448b885692.obj",
+      "source_path": "payload/mjcf/meshes/steering_wheel_d8448b885692.obj",
+      "sha256": "7049cd4e26856ae7d87efbfaad6432cdece94bf73855ffd1f599284eac7488d0"
+    },
+    {
+      "path": "assets/upstream/meshes/wheel_v3_d45ddac792ac.obj",
+      "source_path": "payload/mjcf/meshes/wheel_v3_d45ddac792ac.obj",
+      "sha256": "f516e07c296e4d9e3e930dcfdc79dcd7e8b57fc7f0b3153f4cf205dc0ccec31e"
+    },
+    {
+      "path": "assets/upstream/robot.urdf",
+      "source_path": "payload/mjcf/robot.urdf",
+      "sha256": "d76da4b44149026db15417c06b6d9a78142416fa7c7c89daf5d698079be7bf66"
+    }
+  ],
+  "usage": "Joint frames and inertial estimates; wheel geometry. Existing Piper replaces all upstream arm visuals and joint frames."
+}

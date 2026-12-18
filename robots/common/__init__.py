@@ -1,0 +1,1 @@
+"""Shared robot geometry utilities."""

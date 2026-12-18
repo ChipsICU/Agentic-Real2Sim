@@ -1,0 +1,65 @@
+{
+  "producer": {
+    "kind": "manual",
+    "name": "Codex: user-directed rear hardware correction"
+  },
+  "reference_image": "photo_05",
+  "reference_sha256": "d9a3365ee96a613285e5bbd77b972f3c3247b15755653e772c2af10aa615b989",
+  "removed_shapes": [
+    "rear_retaining_fasteners",
+    "rear_fastener_center_marks"
+  ],
+  "rail_rear_endpoint_m": 0.1555,
+  "rear_panel_y_m": 0.1575,
+  "photograph_centers_xy_px": {
+    "upper": [
+      47.5,
+      416.5
+    ],
+    "lower": [
+      47.5,
+      1627.5
+    ]
+  },
+  "unchanged_shapes": [
+    "right_wall",
+    "left_wall",
+    "top_wall",
+    "bottom_closure",
+    "front_perimeter_bevel",
+    "front_surface",
+    "front_grille_inset",
+    "right_surface",
+    "left_surface",
+    "rear_surface",
+    "rear_inset_details",
+    "green_audio_source_patch",
+    "top_surface",
+    "support_silver_bases",
+    "support_black_rings",
+    "support_recess_centers"
+  ],
+  "all_original_textures_unchanged": true,
+  "scope": "Manual correction; requires actual render and independent reopen. Previous automatic acceptance missed these defects.",
+  "original_texture_bytes_reused": true,
+  "texture_hashes": {
+    "top_tex-fill-mask.png": "72ed6f339aa797730f443ec5d2b12ca01cd7acf5d883ece1245b3b131e3f9036",
+    "front_tex-edit-mask.png": "9ad6b98f77f7cdca7b79cf91c71c7417d148d12d99348c328bc9b24073355bae",
+    "right_tex-edit-mask.png": "7c96bc61455ba5708bfe2ec121891d59a2e67891542bc62d06d7781d56d7361f",
+    "left_tex.png": "0f3be62e5539d072d93eeb65d6f069b054adbd7b5ba8f8de07eef5f5db5bd094",
+    "top_tex-edit-mask.png": "f6b429556cd34ea4abe9d7c7daa3ed1716d4e2cd56bb2dd09f0c8804b3965424",
+    "right_tex-fill-mask.png": "ba5d8b14d7c8b963c5036b48d4c95c58cf6f1d84bf00ed91a495a8aebd01c64e",
+    "rear_tex-fill-mask.png": "62094b9433d2b26e837accf4c0715ae5f6c9910583d7dd59aefe1ff29c44514c",
+    "front_tex-fill-mask.png": "928d22a13581751337974fc2a2f537298a49f5787c581aab6b2beff6ae21a20b",
+    "front_tex.png": "0564802b5f1b637564b2de975f0b63d88484298f986e599fabcab50999e7de82",
+    "right_tex.png": "7ae760875c5155e25670a5b646ee734e518e44bf9bafd277e677df330c659639",
+    "rear_tex.png": "460d2adb758a359e73364eaae741fce231f3b221301b8f5709daac374d0e803f",
+    "top_tex.png": "4344d679cf5d514ec9fd56ecfec570beb3f977dd71bce5f8ff79dc6ce4616462",
+    "rear_original_tex.png": "2202888af614fad7ec853d8247fe1c4e096e5fd38bd5cdd1edefb56a18e5bfff",
+    "left_tex-edit-mask.png": "3dcede87cd0fc7a655c7e222cb789b8593fd611e1a665f2865916edd0075d44d",
+    "left_tex-fill-mask.png": "e862dd56f081f3db2c52034bda1b20767268d5c3faacacc834cfceaef98ca883",
+    "rear_tex-edit-mask.png": "54768e1aadc6044a781130a3da7dbc7526e1e00a69b80081f5981b1e24e1de8f",
+    "rear_original_tex-fill-mask.png": "928d22a13581751337974fc2a2f537298a49f5787c581aab6b2beff6ae21a20b",
+    "rear_original_tex-edit-mask.png": "a9316818c4e106b12ff783fe3e8b20c389c427ecfb9fc1039cd2ed1650060c6b"
+  }
+}

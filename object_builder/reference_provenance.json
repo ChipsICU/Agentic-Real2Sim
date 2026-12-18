@@ -1,0 +1,39 @@
+{
+  "upstream": "https://github.com/HorizonRobotics/EmbodiedGen",
+  "commit": "f0124197888c2b733e4eaa65acd81ad9cfda3b79",
+  "reference_only": {
+    "embodied_gen/scripts/imageto3d.py": "2fd29f8974153c93dc58e3f8fd1b94cbb82a275a931f94a445baf55f5f839150",
+    "embodied_gen/validators/quality_checkers.py": "bba0cbff514a772b855b47fa416ff4ef94ad0d0022733da7715840df0ecd7b42",
+    "embodied_gen/scripts/affordance_annot/partsemantics_annot.py": "af49d4b7cb8cacc76eeecfee232f6824bdf31ce0c78924311b715d879b4ea46b",
+    "embodied_gen/models/sam3d.py": "2e425edfd7bf0cc9a72cf246062229f96f2f31fa0df5b4cff0b417e6ef508baf"
+  },
+  "adopted_helpers": {
+    "source": "src/agentsim/integrations/embodiedgen/worker.py",
+    "sha256": "6302d3988593a2af9fceea2881934ae5db37b3e2a3fbee7c5fe864d20277a248",
+    "functions": [
+      "sha",
+      "install_local_policy",
+      "prepare_sam3d_config",
+      "install_stage_cache_policy"
+    ],
+    "changes": "Bundled helper subset and imports. Generation, mesh normalization, same-interpreter dispatch and Agent retries are implemented in object_builder. Local symlink cleanup checks unlink path without following target; preserves read-only source/weight protection while removing temporary links. Read-only protection also covers the configured SAM3D source root."
+  },
+  "upstream_behavior_not_adopted": [
+    "QA None/UNKNOWN treated as a break or overall YES",
+    "Mutating reference source trees",
+    "Using a different model Python interpreter"
+  ],
+  "cable_reference": {
+    "project": "PiPER-ExpSort",
+    "mode": "user-requested reference; independent local implementation of smooth Hermite routing, no imported runtime or copied source tree",
+    "files": {
+      "envs/peg_insertion/power_cable.py": "53f67c923ff329b01a2d9d238a0049b41be94450d0782fa7694f52640253e7ab",
+      "robots/common/cable_frames.py": "d948ada8f0a1971fc90245e96a2b25993fe77a39ff24e4147b188c374fda6cbe"
+    },
+    "local_files": [
+      "geometry_tools.py",
+      "isaac_cable.py"
+    ],
+    "scope": "visual curve routing and endpoint following; no elastic dynamics claim"
+  }
+}

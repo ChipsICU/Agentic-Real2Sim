@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "description": "Synthetic hinged-panel fixture: base 0.32 x 0.20 x 0.02 m, lid 0.32 x 0.20 x 0.01 m. Supplied mass and friction are desired simulation parameters, not real measurements.",
+  "images": [],
+  "properties": [
+    {
+      "id": "base_mass",
+      "value": 0.8,
+      "unit": "kg",
+      "origin": "user_requirement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "lid_mass",
+      "value": 0.4,
+      "unit": "kg",
+      "origin": "user_requirement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "contact_friction",
+      "value": 0.4,
+      "unit": "dimensionless",
+      "origin": "user_requirement",
+      "evidence": [
+        "input:description"
+      ]
+    }
+  ],
+  "task": "Rotate the lid to 90 degrees using bounded joint effort in a fixed-base fixture.",
+  "requirements": [
+    {
+      "id": "open_lid",
+      "kind": "functional",
+      "description": "Reach -pi/2 rad about the named X hinge in the fixed-base effort fixture; no robot contact requirement.",
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "asset_id": "computer",
+  "source": "computer rear correction r0002",
+  "source_files": {
+    "scene.usda": {
+      "source_file": "object.usda",
+      "source_sha256": "669a01bf42f41e7ee6cfde65f4b2b41352be276d57c2e1c49727ace9c2ce2c44"
+    },
+    "textures/front_tex.png": {
+      "source_file": "textures/front_tex.png",
+      "source_sha256": "0564802b5f1b637564b2de975f0b63d88484298f986e599fabcab50999e7de82"
+    },
+    "textures/right_tex.png": {
+      "source_file": "textures/right_tex.png",
+      "source_sha256": "7ae760875c5155e25670a5b646ee734e518e44bf9bafd277e677df330c659639"
+    },
+    "textures/left_tex.png": {
+      "source_file": "textures/left_tex.png",
+      "source_sha256": "0f3be62e5539d072d93eeb65d6f069b054adbd7b5ba8f8de07eef5f5db5bd094"
+    },
+    "textures/rear_tex.png": {
+      "source_file": "textures/rear_tex.png",
+      "source_sha256": "460d2adb758a359e73364eaae741fce231f3b221301b8f5709daac374d0e803f"
+    },
+    "textures/rear_original_tex.png": {
+      "source_file": "textures/rear_original_tex.png",
+      "source_sha256": "2202888af614fad7ec853d8247fe1c4e096e5fd38bd5cdd1edefb56a18e5bfff"
+    },
+    "textures/top_tex.png": {
+      "source_file": "textures/top_tex.png",
+      "source_sha256": "4344d679cf5d514ec9fd56ecfec570beb3f977dd71bce5f8ff79dc6ce4616462"
+    }
+  },
+  "robot_task_validated": false,
+  "schema_version": 1,
+  "entrypoint": "model/scene.usda",
+  "archive": "data/archives/object_import/initial_layout",
+  "files_sha256": {
+    "README.md": "add03eaabc941d8e79e93d23ac06a9d32fa7415d20b0d6ea79f7b35afde7d7c4",
+    "metadata/correction.json": "f0acafc5ecbe1df9a8e23d49330262bce98f16d3a766562c76f8f5e7671c1277",
+    "metadata/object_spec.json": "0b377b0cebeda61e6bff6a3a97a2b9602d545a039528397ac006f9e7cafd96ea",
+    "metadata/physical_properties.json": "aec4268386346d85d88ae3804a731a653464e83fa9aa724c5562b16d64a5f62e",
+    "model/scene.usda": "669a01bf42f41e7ee6cfde65f4b2b41352be276d57c2e1c49727ace9c2ce2c44",
+    "model/textures/front_tex.png": "0564802b5f1b637564b2de975f0b63d88484298f986e599fabcab50999e7de82",
+    "model/textures/left_tex.png": "0f3be62e5539d072d93eeb65d6f069b054adbd7b5ba8f8de07eef5f5db5bd094",
+    "model/textures/rear_original_tex.png": "2202888af614fad7ec853d8247fe1c4e096e5fd38bd5cdd1edefb56a18e5bfff",
+    "model/textures/rear_tex.png": "460d2adb758a359e73364eaae741fce231f3b221301b8f5709daac374d0e803f",
+    "model/textures/right_tex.png": "7ae760875c5155e25670a5b646ee734e518e44bf9bafd277e677df330c659639",
+    "model/textures/top_tex.png": "4344d679cf5d514ec9fd56ecfec570beb3f977dd71bce5f8ff79dc6ce4616462"
+  }
+}

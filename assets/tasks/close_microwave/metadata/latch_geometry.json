@@ -1,0 +1,53 @@
+{
+  "source": "model/visual.usda",
+  "source_sha256": "21b172aaf0f69d3f72f983eea153e143e12c26eaa404f4a517ab6a5ee8c9093c",
+  "hinge_origin_m": [
+    -0.213,
+    -0.1265,
+    0.012
+  ],
+  "slot_entry_y_m": -0.11209999999999998,
+  "hooks": [
+    {
+      "prim": "door_latch_0",
+      "tip_local_m": [
+        0.34299999999999997,
+        0.0314,
+        0.0582
+      ],
+      "extent_local_m": [
+        [
+          0.339,
+          0.0134,
+          0.0522
+        ],
+        [
+          0.347,
+          0.0314,
+          0.0642
+        ]
+      ]
+    },
+    {
+      "prim": "door_latch_1",
+      "tip_local_m": [
+        0.34299999999999997,
+        0.0314,
+        0.1648
+      ],
+      "extent_local_m": [
+        [
+          0.339,
+          0.0134,
+          0.1588
+        ],
+        [
+          0.347,
+          0.0314,
+          0.1708
+        ]
+      ]
+    }
+  ],
+  "provenance": "Hook tips from USD mesh extents; slot entrance approximated by white front surface. This plane predicts about 2.83 degrees and does not determine the calibrated contact onset. Runtime engagement follows the user-specified final 10 degrees; normal tip travel is mapped to 17 mm equivalent closed compression. Socket spring profile and equal load sharing are assumptions."
+}

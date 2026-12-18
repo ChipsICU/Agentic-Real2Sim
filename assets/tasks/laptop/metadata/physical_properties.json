@@ -1,0 +1,97 @@
+{
+  "joint": "lid_hinge",
+  "positive_opening_axis": [
+    -1,
+    0,
+    0
+  ],
+  "effective_odd_resistance_nm": {
+    "nominal": 0.95625,
+    "interval": [
+      0.9,
+      1.0125
+    ]
+  },
+  "effective_even_load_nm": {
+    "nominal": 0.39375,
+    "interval": [
+      0.3375,
+      0.45
+    ]
+  },
+  "opening_applied_effort_nm": 1.35,
+  "closing_applied_effort_nominal_nm": -0.5625,
+  "force_lever_arm_m": 0.225,
+  "gravity_m_s2": 9.80665,
+  "links": {
+    "base": {
+      "mass_kg": 1.08,
+      "com_m": [
+        0,
+        0,
+        0.00515
+      ],
+      "inertia_diagonal_kg_m2": [
+        0.004565798100000001,
+        0.009692108100000001,
+        0.014238810000000003
+      ],
+      "collision_size_m": [
+        0.328,
+        0.225,
+        0.0102
+      ],
+      "collision_center_m": [
+        0,
+        0,
+        0.0051
+      ]
+    },
+    "lid": {
+      "mass_kg": 0.36,
+      "com_m": [
+        0,
+        -0.1125,
+        0.0023999999999999994
+      ],
+      "inertia_diagonal_kg_m2": [
+        0.0015193848,
+        0.0032281548000000007,
+        0.00474627
+      ],
+      "collision_size_m": [
+        0.328,
+        0.225,
+        0.004599999999999999
+      ],
+      "collision_center_m": [
+        0,
+        -0.1125,
+        0.0023999999999999994
+      ]
+    }
+  },
+  "hinge_inertia_kg_m2": 0.0060777084,
+  "assumptions": [
+    "Lid mass 25% of measured total, base 75%; operational prior, not identified or measured.",
+    "Uniform rectangular slabs determine COM/inertia and coarse box collision; shell thickness split inherited.",
+    "Nominal closing force is midpoint 2.5 N; uncertainty endpoints change odd/even terms together.",
+    "Effective odd term approximated as rate-independent dry friction only at slow speed; static threshold set equal to kinetic level as an unmeasured prior.",
+    "No measured velocity: viscous damping and high-speed behavior unidentified; no fitted neural mechanism.",
+    "Constant measured net load approximated over model 0-135 degree range; measured range endpoints unspecified.",
+    "Runtime mechanism torque subtracts native gravity contribution to avoid counting gravity twice.",
+    "Calibration gate fixes base to world; free-base lifting/tipping and object contacts are not validated."
+  ],
+  "closed_dimensions_m": [
+    0.328,
+    0.225,
+    0.015
+  ],
+  "joint_limits_deg": [
+    0,
+    135
+  ],
+  "total_mass_kg": 1.44,
+  "status": "Imported source parameters; no new force or dynamics validation in this integration.",
+  "runtime": "Static preview disables physics; the identified mechanism is not implemented in this scene."
+}

@@ -1,0 +1,10 @@
+# RoboTwin-style collection profile; execution backend remains Isaac Sim 6.2.
+task_name: peg_insertion
+backend: isaacsim
+embodiment: split_aloha
+scene_config: env_cfg/peg_insertion.json
+episode_num: 2
+seed: 20261129
+max_attempts: 64
+physics_only: false
+save_path: data/datasets

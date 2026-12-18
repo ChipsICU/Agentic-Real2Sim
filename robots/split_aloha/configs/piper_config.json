@@ -1,0 +1,86 @@
+{
+  "description": "Photo-based Piper visual asset; dimensions in metres, joint angles in degrees.",
+  "photo_pose_deg": [
+    0.0,
+    12.0,
+    -30.0,
+    0.0,
+    23.0,
+    0.0
+  ],
+  "jaw_half_travel_m": 0.008,
+  "camera": {
+    "model": "Orbbec Dabai DC1",
+    "geometry": "assets/piper/cad/manifest.json",
+    "mount_part": "M-COMA-340012-B",
+    "description": "Native STEP dimensions; bracket placed by the mating flange face and two coaxial mounting holes.",
+    "mount_alignment": "STEP mating plane and mounting-hole axes",
+    "connector": {
+      "port_native_mm": [
+        12.87,
+        1001.049,
+        120.184
+      ],
+      "cable_exit_native_mm": [
+        -1.0,
+        983.9,
+        120.184
+      ],
+      "description": "Underside USB plug retained from STEP, with photo-fitted right-angle rubber elbow and silver retaining tab."
+    }
+  },
+  "cables": {
+    "main_radius_m": 0.002,
+    "ribbon_radius_m": 0.0009,
+    "ribbon_pitch_m": 0.0019,
+    "description": "One continuous black braided camera power cable, from the base-side supply to the camera connector.",
+    "braid_radius_m": 0.00015
+  },
+  "cable_ties": [
+    {
+      "name": "TieNearShoulder",
+      "body": "link2",
+      "x_m": 0.07,
+      "cable_y_m": -0.019
+    },
+    {
+      "name": "TieNearElbow",
+      "body": "link2",
+      "x_m": 0.216,
+      "cable_y_m": -0.029
+    },
+    {
+      "name": "ForearmTie",
+      "body": "link3",
+      "x_m": -0.137,
+      "cable_y_m": 0.045
+    }
+  ],
+  "warning_label": {
+    "body": "link5",
+    "axial_range_m": [
+      0.059,
+      0.077
+    ],
+    "radius_m": 0.03025,
+    "panels": [
+      {
+        "name": "WarningLabel",
+        "angles_deg": [
+          22,
+          95
+        ],
+        "material": "WarningWhite"
+      },
+      {
+        "name": "NoticeLabel",
+        "angles_deg": [
+          22,
+          -42
+        ],
+        "material": "WarningYellow"
+      }
+    ],
+    "description": "White warning retained; yellow notice adjoins its 22-degree edge on the +X teach-button face, above the button."
+  }
+}

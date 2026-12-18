@@ -1,0 +1,31 @@
+{
+  "videos": {
+    "video1": {
+      "sha256": "e4b62afcbde944a28b534baa7c8ba0f535240e81330bfe083b79bedd6eab84af",
+      "registered": 115,
+      "sampled": 5
+    },
+    "video2": {
+      "sha256": "54c976cc7ced27f006387a73b9f0afbbcb3ee336455b5a597a97a4fbc7d02f1d",
+      "registered": 139,
+      "sampled": 5
+    }
+  },
+  "points": 1089635,
+  "textured": 634615,
+  "instances": 66,
+  "boxes": 1339,
+  "floor_z": -0.3996191918849945,
+  "start": [
+    0.30005204455335077,
+    -1.563575636341061,
+    0.6588617926278594
+  ],
+  "start_gap": 1.0545116662979126,
+  "sha256": {
+    "semantic_map.npz": "c2720a3d84648e97182887d4a176800ba33d0f02b15f5ee64b11f98a77bf0d52",
+    "instances.json": "0c731e1aa3d4efe80ca6ae9109eccd57ba7376887f34ab7509e65050a3c551b1",
+    "camera_projections.json": "d0d3ee388cdcf8b4daf2e248f193da9482c77fe1dc2c9b51e013280dbffa2126",
+    "world.npz": "1629d166f7a7895b38b61f8b0814d7f67b62bb82031567d91e03e9eb7e8db4ba"
+  }
+}

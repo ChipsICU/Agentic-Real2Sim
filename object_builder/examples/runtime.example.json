@@ -1,0 +1,28 @@
+{
+  "launcher": "../../.venv-isaac62/runtime/python.sh",
+  "model_site": "../../.venv-isaac62/model-site",
+  "generator": {
+    "root": "<path-to-EmbodiedGen-source>",
+    "sam_source": "<path-to-sam3d-source>",
+    "sam_weights": "<path-to-local-sam3d-weights>",
+    "moge_weights": "<path-to-local-moge-model.pt>",
+    "dinov2_source": "<path-to-local-dinov2-source>"
+  },
+  "agent": {
+    "base_url": "https://ugq.ai/v1",
+    "model": "gpt-6.1-sol",
+    "critic_model": "gpt-6.1-sol",
+    "key_env": "OPENAI_API_KEY",
+    "timeout_s": 120,
+    "max_tokens": 12000,
+    "max_invalid_replies": 3
+  },
+  "external": {
+    "enabled": true,
+    "max_calls": 24,
+    "max_tools_per_request": 6,
+    "timeout_s": 20,
+    "max_bytes": 4000000,
+    "max_text_chars": 24000
+  }
+}

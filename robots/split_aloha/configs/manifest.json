@@ -1,0 +1,4736 @@
+{
+  "format": "split_aloha_portable",
+  "visual_entrypoint": "assets/SplitAlohaPreview.usda",
+  "physics_entrypoint": "assets/SplitAlohaSim.usda",
+  "config": "configs/aloha_config.json",
+  "piper": "assets/piper/Piper.usdc",
+  "external_model_dependencies": [],
+  "runtime": "Isaac Sim 6.2; extra Python dependencies installed with scripts/install_deps.sh",
+  "validation": {
+    "standalone_usd_dependencies": true,
+    "dependency_entries_checked": 52,
+    "local_python_modules": true,
+    "relocated_resource_closure": true,
+    "rebuild": "passed",
+    "relocated_static_verification": "passed",
+    "relocated_camera_ui_save_and_capture_frames": 8,
+    "relocated_physics_frames": 90,
+    "relocated_live_rgbd_updates": 45
+  },
+  "camera_pose": {
+    "camera_l": {
+      "translation_m": [
+        0.025,
+        0.0,
+        0.0
+      ],
+      "rotation_xyz_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "camera_f": {
+      "translation_m": [
+        0.025,
+        0.0,
+        0.0
+      ],
+      "rotation_xyz_deg": [
+        -10.0,
+        0.0,
+        0.0
+      ]
+    },
+    "camera_r": {
+      "translation_m": [
+        0.025,
+        0.0,
+        0.0
+      ],
+      "rotation_xyz_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "536e4dfab1c00ff06bd7a9ffe58ff176cc1f76178201a3941c0fc2b51cbae234"
+    },
+    {
+      "path": "README.md",
+      "sha256": "f9510ba4e45737da06a0ac655704030460ecce79be830f8ca55128ab90086b7b"
+    },
+    {
+      "path": "assets/SplitAloha.usdc",
+      "sha256": "3fca96b682b5fab98eb8a8a1752e88cb36bb7f3b2ef7d60b8d4d3dce0dac64d4"
+    },
+    {
+      "path": "assets/SplitAlohaPhysics.usdc",
+      "sha256": "49c567802871b0fe56869287acb6388527eb1386d91a09a35a17e25ac29b1b94"
+    },
+    {
+      "path": "assets/SplitAlohaPreview.usda",
+      "sha256": "01c60b6e28ad5d5b3df4c91c94f2c43da00ce2f4c4faf111924d9e9b39ec16ff"
+    },
+    {
+      "path": "assets/SplitAlohaSim.usda",
+      "sha256": "10bfdc59b6d985d1bcb02c0822e4ccc232e52d17b4870b7904feb407b36c9bb5"
+    },
+    {
+      "path": "assets/cad/assembly_inspection.json",
+      "sha256": "9587b8d175f5c6fc97da4a769c3547d888659839fa010270c37b15065f124466"
+    },
+    {
+      "path": "assets/cad/manifest.json",
+      "sha256": "e9b104fe66b3fce25478a792831c49a96e96198d4a0adae12574a81212149e07"
+    },
+    {
+      "path": "assets/cad/part_000_000.npz",
+      "sha256": "c3eb4ccadb7a5e7b04d571e515f530068ab93dbb119e865aebbbb4b9d75a205d"
+    },
+    {
+      "path": "assets/cad/part_000_001.npz",
+      "sha256": "50f4c76cdbfb94c4f5b7c3dbc37084faee31e368de2ed82d8352fe86e1c38ff9"
+    },
+    {
+      "path": "assets/cad/part_000_002.npz",
+      "sha256": "1deb52aefde1c81713b888ba7e1a0b8126bd0c903fa75e27bb2dfc7e94ea6a45"
+    },
+    {
+      "path": "assets/cad/part_000_003.npz",
+      "sha256": "18cc5029ae4cd67ed91b0d9d8228236051af7fc15c824048cb48d2dfe8a4be3e"
+    },
+    {
+      "path": "assets/cad/part_000_004.npz",
+      "sha256": "c4d7a067f8d597e3a6766b8df08d3a662111774993b445aa07be3a7cd3d5d859"
+    },
+    {
+      "path": "assets/cad/part_000_005.npz",
+      "sha256": "bf529e389192f5444797067ff357755da304b913d094d8aa93705a95729a3e2a"
+    },
+    {
+      "path": "assets/cad/part_000_006.npz",
+      "sha256": "05102a6da9f8e1088320445f2747359b6d6b4017d7a53de96cf3b3cf5d870bac"
+    },
+    {
+      "path": "assets/cad/part_000_007.npz",
+      "sha256": "5e9da085b3f8a7d416be80a684789e3d59338849399c7b6f748b2e5fc8fbf421"
+    },
+    {
+      "path": "assets/cad/part_000_008.npz",
+      "sha256": "403ec1a0f88c7df1fcd02c763d8dd0e5c07b37a2b239cb90535e6021243012de"
+    },
+    {
+      "path": "assets/cad/part_000_009.npz",
+      "sha256": "c094cca6e01f5bafa7770684b8d5706d2f181dd24782db7aa4038450644ff72b"
+    },
+    {
+      "path": "assets/cad/part_000_010.npz",
+      "sha256": "19947dae7536cb357aa2462e044aa5942038aa8986a3f6bc89f818bc9c183daf"
+    },
+    {
+      "path": "assets/cad/part_000_011.npz",
+      "sha256": "4cda311a14687e2167d73b0144b491a020b79a60802e00e9307be60513506e00"
+    },
+    {
+      "path": "assets/cad/part_000_012.npz",
+      "sha256": "d9c31464fb3f07e099d0430d691467aeac413f482f6ce16833b3728bb00c9d2a"
+    },
+    {
+      "path": "assets/cad/part_000_013.npz",
+      "sha256": "59213093f6dc16e6aef1478b86dbc0c8ff1a3bf9ee85c4f7f3a4cfa8db68a86a"
+    },
+    {
+      "path": "assets/cad/part_000_014.npz",
+      "sha256": "28c61da5f3b777eef44ad7e9bd022644e3ce703988c2ef9ab587cbd09f1f77c8"
+    },
+    {
+      "path": "assets/cad/part_000_015.npz",
+      "sha256": "cb73eec64ac51b5ea751d637be3ad6a3c7be5d55546f9f2fc406571124250ef3"
+    },
+    {
+      "path": "assets/cad/part_000_016.npz",
+      "sha256": "5fb8a1df36a0cc19094b0e1fbe9b03a735685dc841a460000ea4617a73aa037f"
+    },
+    {
+      "path": "assets/cad/part_000_017.npz",
+      "sha256": "1f530144cc1a23f9edd824e1c3fe9edaafe80b77f70958e14cec0774030782bb"
+    },
+    {
+      "path": "assets/cad/part_000_018.npz",
+      "sha256": "4c4750a7054521c5f497a72483591ccfb296e7fed7cbf0b3b4434ce83a442319"
+    },
+    {
+      "path": "assets/cad/part_000_019.npz",
+      "sha256": "36ca06a4e04a5b7ad4421b1a74bf4cb831e19469e71e81b722a5a2d0e6370df1"
+    },
+    {
+      "path": "assets/cad/part_000_020.npz",
+      "sha256": "1fccbf9125f0b41206e51e6a1e8eece7fa50bdbd54664b3f336b73ab5e3d6dda"
+    },
+    {
+      "path": "assets/cad/part_000_021.npz",
+      "sha256": "d600b60a009f9a81dc40917e1136fa8720154bf60ac8db83bbf6f7dcb2492bd5"
+    },
+    {
+      "path": "assets/cad/part_000_022.npz",
+      "sha256": "e034e438a89b6d84f031ad35beee8dabb9ac77dabb5f205037c8222c1b3c7434"
+    },
+    {
+      "path": "assets/cad/part_000_023.npz",
+      "sha256": "421801a29f4f805fb60efaa86ed1dbdd436ddb89f473989db25f8844ac2fafa9"
+    },
+    {
+      "path": "assets/cad/part_000_024.npz",
+      "sha256": "8e2a9158779cd59196ae95e77ef597c960a12b1f024b235bf27a865f55c30f4e"
+    },
+    {
+      "path": "assets/cad/part_000_025.npz",
+      "sha256": "35d21eda02e913c4de92bb6e3774425bb59f59becb19ef02cc003a8121d9c853"
+    },
+    {
+      "path": "assets/cad/part_000_026.npz",
+      "sha256": "41619497f12accea1299302e1954d591bea374409b95c142088314cd153ee876"
+    },
+    {
+      "path": "assets/cad/part_000_027.npz",
+      "sha256": "c41f094aa6eb82fd9c1081903859fcb5251628a19842b2d351fc1867dd8de184"
+    },
+    {
+      "path": "assets/cad/part_000_028.npz",
+      "sha256": "302f643e0326cfc43491c35256c1021184115c8b6dfc4df42bf14b89a4dec820"
+    },
+    {
+      "path": "assets/cad/part_000_029.npz",
+      "sha256": "fe903bc98dbc3cbff20bb2fb7f35a390bb83593ba81c7a1ad055dbd2643b219a"
+    },
+    {
+      "path": "assets/cad/part_000_030.npz",
+      "sha256": "de1f206abfdd1fd3b95f3600c4a474a250462a750785481bf3965de9c7a19bf0"
+    },
+    {
+      "path": "assets/cad/part_000_031.npz",
+      "sha256": "90f53f4c0475a68c4fcdf8b57f7a2a51d73c7aa619ae456e4a3b1d3fd204a3d0"
+    },
+    {
+      "path": "assets/cad/part_000_032.npz",
+      "sha256": "48e06fffc7b21b773e01ecc9978e828ff6d9f84455e46be720a62790c132d60a"
+    },
+    {
+      "path": "assets/cad/part_000_033.npz",
+      "sha256": "4ea928966bae4a4db2dd592e361684660c54b49d5e3c17a93e9175c292187808"
+    },
+    {
+      "path": "assets/cad/part_000_034.npz",
+      "sha256": "a39ce3f1f6e010ceba37202976f2db59d4c5dc02a5b45ba16f6eff7264b62ee5"
+    },
+    {
+      "path": "assets/cad/part_000_035.npz",
+      "sha256": "a710e5a3f098cc5b9e51f2fe29897f730c83ff6e09a50350facd7657e700982f"
+    },
+    {
+      "path": "assets/cad/part_000_036.npz",
+      "sha256": "ca8b4af4d24bab48832b65c954656f5183a92b4fef0f0293bee991733fb98993"
+    },
+    {
+      "path": "assets/cad/part_000_037.npz",
+      "sha256": "b73c75752ba74e99552d3a3047cc2b6bf16507d2fd100aa38d647c052658db24"
+    },
+    {
+      "path": "assets/cad/part_000_038.npz",
+      "sha256": "3bc86be47c80a0e6b55846224e0ec706cbf25dabd0e6384047f00eccc0562b09"
+    },
+    {
+      "path": "assets/cad/part_000_039.npz",
+      "sha256": "464dff24a056dab04f68a9ec47680eee866ec8e4b08e7e4a33853a46449e98c7"
+    },
+    {
+      "path": "assets/cad/part_000_040.npz",
+      "sha256": "7d7fbc5f6fc637a3d5ec2a45f8b997ec20275f5d87b3846789da39f2729ec454"
+    },
+    {
+      "path": "assets/cad/part_000_041.npz",
+      "sha256": "1173bafc3d1e0f258f1d911844a15ad59069dea89f8d90c0766bbd7626ea294f"
+    },
+    {
+      "path": "assets/cad/part_000_042.npz",
+      "sha256": "e4f115841cf58b4c7f75af545a2712e8ccc5a3c36af938cdb54f3766d0d78711"
+    },
+    {
+      "path": "assets/cad/part_000_043.npz",
+      "sha256": "59ebbf4efc2352900604ac1ba823fb34bf19e1d5c415e5c61a7b92ffae62ce03"
+    },
+    {
+      "path": "assets/cad/part_000_044.npz",
+      "sha256": "69ad1819a3df69881b7754b3058ec45a03634afe9379061a7eb3ef4d3ddeca4d"
+    },
+    {
+      "path": "assets/cad/part_000_045.npz",
+      "sha256": "f6d9eb64214eebc20140e65d4211ba16c5c31b254e98e70b87a6eb28442675c6"
+    },
+    {
+      "path": "assets/cad/part_000_046.npz",
+      "sha256": "4f6aa0e564977330f0d79f2b31ab4e91f3952993eff949d91f8d2e75498e11b7"
+    },
+    {
+      "path": "assets/cad/part_000_047.npz",
+      "sha256": "290fbe234454a544765652d52e4f131e4d898e2897c57494e2acf408c64a415d"
+    },
+    {
+      "path": "assets/cad/part_000_048.npz",
+      "sha256": "35a639b456f0513198b4392f7418cefad78496e4342f6789643865016d428bd8"
+    },
+    {
+      "path": "assets/cad/part_000_049.npz",
+      "sha256": "7d174d25c900406b80cb02c5a062b8072f85a8272eefd256a201022b2c55cf40"
+    },
+    {
+      "path": "assets/cad/part_000_050.npz",
+      "sha256": "0ae453a4b5dca8fdcf6415b9653bbeab32622eca1a11f4de8f0ad9dba82de265"
+    },
+    {
+      "path": "assets/cad/part_000_051.npz",
+      "sha256": "e76274b181d7fc1203457ad62861efe180b5314acdbf592a00b8eb7417b944dc"
+    },
+    {
+      "path": "assets/cad/part_000_052.npz",
+      "sha256": "1ba24568716af5d7f861aef8d61e7bbec9050a0b55b88cdd66a1edff8a9bbaad"
+    },
+    {
+      "path": "assets/cad/part_000_053.npz",
+      "sha256": "407250460c849c55252c754b1110e87e90f650bd780b9eacab589617ee825059"
+    },
+    {
+      "path": "assets/cad/part_000_054.npz",
+      "sha256": "2a40906439297fe8fb98da29b853ed31e80bd56a992e829d8482edc7c82ecfdd"
+    },
+    {
+      "path": "assets/cad/part_000_055.npz",
+      "sha256": "4b0e6c847a646a4e0cd87dacc7809b3a8a0a49c52ef69490fbea01680d9222fb"
+    },
+    {
+      "path": "assets/cad/part_000_056.npz",
+      "sha256": "2740c40a01878a04eda195ccd03f3cb3a5958f0e9a42e6672dd0100952a9cf63"
+    },
+    {
+      "path": "assets/cad/part_000_057.npz",
+      "sha256": "50a2e06d75dfac39d80db99a32fde25df691d378229008dad711d8d6239bd263"
+    },
+    {
+      "path": "assets/cad/part_000_058.npz",
+      "sha256": "6156f9e9ffd4aa08469df054bf3a0522e64e14e57d9b78efb2e89977aa5e9782"
+    },
+    {
+      "path": "assets/cad/part_000_059.npz",
+      "sha256": "68664775b8d4cff950d328c749e73cfe5838acfead612b5d58388d84817927ca"
+    },
+    {
+      "path": "assets/cad/part_000_060.npz",
+      "sha256": "3635efc52bd01709b99cb657825c4d4d49af9cf44a28069c7f2b9997295f548f"
+    },
+    {
+      "path": "assets/cad/part_000_061.npz",
+      "sha256": "d0c6bdb05382cc0844abbbec99054b606ae3d911e2a9b959b815fb39e8ac8470"
+    },
+    {
+      "path": "assets/cad/part_000_062.npz",
+      "sha256": "a5c43ef79a83ed07527f2d906139a308f273e0d91d4c8731bb8c08aec6068cbe"
+    },
+    {
+      "path": "assets/cad/part_000_063.npz",
+      "sha256": "f5c47e619f5d2f7d191674424781685c34cb57c36eb54fcd0c6e23b318d27785"
+    },
+    {
+      "path": "assets/cad/part_000_064.npz",
+      "sha256": "1106dd4e6ee2e78f909765718072ed4192805796ad706bac770201cda163df63"
+    },
+    {
+      "path": "assets/cad/part_000_065.npz",
+      "sha256": "962da5d2005b58bf060167c87a73cf04edf8d860fc9b1bbf60636850fa877d69"
+    },
+    {
+      "path": "assets/cad/part_000_066.npz",
+      "sha256": "afd4ed7711354ecbd2f607567f3701caa5780cdfc3877c935f023cfb34024e44"
+    },
+    {
+      "path": "assets/cad/part_000_067.npz",
+      "sha256": "b3b1a7f6158596dbfb8185d70681f77f3af902fa572881a17e4cc44ad68a75c6"
+    },
+    {
+      "path": "assets/cad/part_000_068.npz",
+      "sha256": "a0b9c2918eefe169274d9fa8f6a7ec1edce2e9eec6d07936d3f11e7c2dfd5be8"
+    },
+    {
+      "path": "assets/cad/part_000_069.npz",
+      "sha256": "06540f672de68d3fe2d6fc154743e069db11f159b3876f1e59ededcd40f2f2c2"
+    },
+    {
+      "path": "assets/cad/part_000_070.npz",
+      "sha256": "3b5da43215e9a826e519a3c78d4d5fec2c658d672e9bbb8c96fd786d13cb1dcf"
+    },
+    {
+      "path": "assets/cad/part_000_071.npz",
+      "sha256": "91cc05386715792a846ece8b37d8772c711b83759a2bab276523213cfee6c0ee"
+    },
+    {
+      "path": "assets/cad/part_000_072.npz",
+      "sha256": "fad63e46d0df9594f03c7749d2d66fc92b3e375455e314fe9c2c8f1f8c08b265"
+    },
+    {
+      "path": "assets/cad/part_000_073.npz",
+      "sha256": "8cfe76eb7025208ce6257aa955a06d8bc370825578baf39cad1ea66b62f465c1"
+    },
+    {
+      "path": "assets/cad/part_000_074.npz",
+      "sha256": "f2f7241db0ba00165f4972fefba4c50e67e9a61e6c457d65e35b38a27293f691"
+    },
+    {
+      "path": "assets/cad/part_000_075.npz",
+      "sha256": "1e30028d5d31242cfdd8daeb95e09a1ba68cc5a6a71591d938fd4624d517bd09"
+    },
+    {
+      "path": "assets/cad/part_000_076.npz",
+      "sha256": "136e58ad046719d4d4a704a5828b69a1124e25d895423497c008000fd88b1b47"
+    },
+    {
+      "path": "assets/cad/part_000_077.npz",
+      "sha256": "f3dfb630efd50fdfbf45f89e2e07374563e021b66ada71ba32bed4c1fc8a7f54"
+    },
+    {
+      "path": "assets/cad/part_000_078.npz",
+      "sha256": "a60ef33a8bd980b79f79e990f09a5a89d53df6d5cdb8a39bd7de144e783195c3"
+    },
+    {
+      "path": "assets/cad/part_000_079.npz",
+      "sha256": "ecaf979cb0f8b26eacd68f216a708fb80d7b5608fd98eafb337098d6f1d784fd"
+    },
+    {
+      "path": "assets/cad/part_000_080.npz",
+      "sha256": "c46a9faf910417f1ab4242a5ca0ec4e8f55027243700748cf49a7863196cd718"
+    },
+    {
+      "path": "assets/cad/part_000_081.npz",
+      "sha256": "dd53a0b0b2716e0e094a45b30760374d69fe61904bd6799aee8463e1193138db"
+    },
+    {
+      "path": "assets/cad/part_000_082.npz",
+      "sha256": "62a995be146d80035b6f3c67cb76bfd9c2c10518b462cb9ae42ac662a0582471"
+    },
+    {
+      "path": "assets/cad/part_000_083.npz",
+      "sha256": "3b291a46fcc97362587d1c56ab90069bbea5f775289b793cec2f1dbb68358a90"
+    },
+    {
+      "path": "assets/cad/part_000_084.npz",
+      "sha256": "f9e0b12f11bbe614946d23249db0a95332d308392f11eb5153c4bd5e485de89d"
+    },
+    {
+      "path": "assets/cad/part_000_085.npz",
+      "sha256": "2ff67733bcbdd38e117f56d078f3a83a864eb2d666091602ada2961dd3a2a44f"
+    },
+    {
+      "path": "assets/cad/part_000_086.npz",
+      "sha256": "7c2175448771a966aad080f45286e7498207034977e3a1a3845902fd28fe89b2"
+    },
+    {
+      "path": "assets/cad/part_000_087.npz",
+      "sha256": "d336f6ac2e66de3072983135c6b3a760e5d2fe72aea598cd3097b7c38bc18b74"
+    },
+    {
+      "path": "assets/cad/part_000_088.npz",
+      "sha256": "280c0723c7d04155539198ba71497699cf449511f933d10d1ee23db9c551f4c0"
+    },
+    {
+      "path": "assets/cad/part_000_089.npz",
+      "sha256": "9d31e46e6758dc17291249023ddcd060cbeb04e83b7d1a1a4bb0efa5d1e803b8"
+    },
+    {
+      "path": "assets/cad/part_000_090.npz",
+      "sha256": "5f962eb90fe96da9878181950ebde7e1a31acf03ef945e780b6e8f25c202dcfa"
+    },
+    {
+      "path": "assets/cad/part_000_091.npz",
+      "sha256": "dc26069a747adbe9704dc1304e7191d6df2139a466fa8084672a9bd236192e8b"
+    },
+    {
+      "path": "assets/cad/part_000_092.npz",
+      "sha256": "30b70b44970e5ada2b2b43ccdeccd910b413f52d2814247b89376fa7a6786a88"
+    },
+    {
+      "path": "assets/cad/part_000_093.npz",
+      "sha256": "25b4f069352e33f3bffecca137a742121cfbaa796e2a326196c6706a0e054182"
+    },
+    {
+      "path": "assets/cad/part_000_094.npz",
+      "sha256": "8010178bae9db73bacc0ab253d8ac944737d07643dde46cd619dcd1c2a921158"
+    },
+    {
+      "path": "assets/cad/part_000_095.npz",
+      "sha256": "3dd1bb172ac4694ef990da280924db7c79bcc719a332a070863434a0aad313af"
+    },
+    {
+      "path": "assets/cad/part_000_096.npz",
+      "sha256": "ad5477eb60b580948a36c71d5fcbde97ab91d7f836a903f245faeaebfa02b3bd"
+    },
+    {
+      "path": "assets/cad/part_000_097.npz",
+      "sha256": "a85116fa6f56461a2271caaf18c7e31fd09a10d4bf15e5a66a04d53eb3e2d807"
+    },
+    {
+      "path": "assets/cad/part_000_098.npz",
+      "sha256": "182007bf8fc02d1a3738464f2952f5ca6eaddd4f8a7f72a3bd83dcc9c95cee4f"
+    },
+    {
+      "path": "assets/cad/part_000_099.npz",
+      "sha256": "f2251437490d93bf87b85b919984bfafb76c11002e2747ce5e7bee758f21f0fd"
+    },
+    {
+      "path": "assets/cad/part_000_100.npz",
+      "sha256": "dbaa34440af963361b8003988920bbfd01d969b519b728aae84673df71cb5667"
+    },
+    {
+      "path": "assets/cad/part_000_101.npz",
+      "sha256": "b546ead94b92161e83c4731000222bb6976fc0f3cc78952e73243ead58376735"
+    },
+    {
+      "path": "assets/cad/part_000_102.npz",
+      "sha256": "680d94838d3ff3d465e818c6aa0378b339d09fcc05034ca49aa75578f8be9a44"
+    },
+    {
+      "path": "assets/cad/part_000_103.npz",
+      "sha256": "6ce1b964fe0964eb8aae57c58508c60bc5a2000eb27471599f8a1411a1117691"
+    },
+    {
+      "path": "assets/cad/part_000_104.npz",
+      "sha256": "c7a511a5fad4e8932825cc60ae8270c14df2f6a9f02d41cab035d9c363072519"
+    },
+    {
+      "path": "assets/cad/part_000_105.npz",
+      "sha256": "78e280a3282fc8fdef04696b0ad40bf052771a5538be29785eaa0951be45ded1"
+    },
+    {
+      "path": "assets/cad/part_000_106.npz",
+      "sha256": "8564626028b28363bdb98dfa1a404a480d17ea082915336b6e8dc0f48e83234f"
+    },
+    {
+      "path": "assets/cad/part_000_107.npz",
+      "sha256": "be9d1b57e4def7e2eb3831c54e0a1ed42f6f3be7832831ba05b8e86cdae5c6c1"
+    },
+    {
+      "path": "assets/cad/part_000_108.npz",
+      "sha256": "6c3a42e072280d568a7506ae6339a19c700ff4b1928693047d33429ff0502a72"
+    },
+    {
+      "path": "assets/cad/part_000_109.npz",
+      "sha256": "e3ed771714e9cf8cef5daa8c433ac88ae918c7ad03bfe52d4dade928b08a9a29"
+    },
+    {
+      "path": "assets/cad/part_000_110.npz",
+      "sha256": "a04ab5092798a61509742f193379731ebd5de7a9db3f8a2008e14cb1b7f1edb8"
+    },
+    {
+      "path": "assets/cad/part_000_111.npz",
+      "sha256": "cb60d5a75695eca3a64274d7df8068e600df30fdfc39c28737c730ee72134a49"
+    },
+    {
+      "path": "assets/cad/part_000_112.npz",
+      "sha256": "c3617b7bc6c9b2db7b27885f1974fec7c149ce357a224c3c3c44ce00528f442a"
+    },
+    {
+      "path": "assets/cad/part_000_113.npz",
+      "sha256": "9222e848fd9c39737458fb8c9a547b1b2d5e794e71ae24aaa359066e11fb61a0"
+    },
+    {
+      "path": "assets/cad/part_000_114.npz",
+      "sha256": "13d2f43850454c7409a127306daf816be0024ed8569c7538d64cb44bc61ec0fa"
+    },
+    {
+      "path": "assets/cad/part_000_115.npz",
+      "sha256": "e5af34c084f2fbcf3df9325a3432e50cd466f75786dfa2682788e74853471bb5"
+    },
+    {
+      "path": "assets/cad/part_000_116.npz",
+      "sha256": "b98d33555cc83bf6414706aa708031be50e8626c1a8c125fbdfc9fa11b00cfe7"
+    },
+    {
+      "path": "assets/cad/part_000_117.npz",
+      "sha256": "8f56993df323f93e726f830174b47357264e5776778d3bed019c42abd11fc9eb"
+    },
+    {
+      "path": "assets/cad/part_000_118.npz",
+      "sha256": "33dbf6c6faca0133e31564e3089c6cc259e5082273cf89d7910e4f48de59e577"
+    },
+    {
+      "path": "assets/cad/part_000_119.npz",
+      "sha256": "f540aa2a173d2b0c4d3f9d45d443e17405d6722b63788694009c607fe36137b9"
+    },
+    {
+      "path": "assets/cad/part_000_120.npz",
+      "sha256": "ff6387a5c2e4ac2885c02c5029fba3bf983628787f8b48c85920fe53f1efe990"
+    },
+    {
+      "path": "assets/cad/part_000_121.npz",
+      "sha256": "07622027ce3db883ddd500561d9ece4d42bce1983ff260bc37f78d2c262285b3"
+    },
+    {
+      "path": "assets/cad/part_000_122.npz",
+      "sha256": "e26590de406d2bdd84d1d52fabae863806490f550a23d8d31e460cf365b30e42"
+    },
+    {
+      "path": "assets/cad/part_000_123.npz",
+      "sha256": "8cb43cedec97781b20fb50602e9948895406b983f674107bb944eeda0d79aa16"
+    },
+    {
+      "path": "assets/cad/part_000_124.npz",
+      "sha256": "f30187a74beb726499e510d8ceaa52457d5fb652caa77bf063fb80a09036e8a4"
+    },
+    {
+      "path": "assets/cad/part_000_125.npz",
+      "sha256": "db290a75f5f98ba2dc7ecbd99dfaa5934545f1ce5a48d01d4ad3841757f50d0b"
+    },
+    {
+      "path": "assets/cad/part_000_126.npz",
+      "sha256": "b959ce04c51ba7e9387259f98abbbcca8c797f03d39f1d227dd39a2617bc9bcb"
+    },
+    {
+      "path": "assets/cad/part_000_127.npz",
+      "sha256": "8a4c8e4c46ed043db783aef5bdafe8761388216b9bf0a1264e8f4cfa5da90870"
+    },
+    {
+      "path": "assets/cad/part_000_128.npz",
+      "sha256": "39e6d1e5f12ad7543a4e8a68490ada3a42eae754d79637fad8195567ae614c79"
+    },
+    {
+      "path": "assets/cad/part_000_129.npz",
+      "sha256": "9759cb396ca164acebecbc31310fe98a736e62d9d71a3ccc9b83fb20cf7622cc"
+    },
+    {
+      "path": "assets/cad/part_000_130.npz",
+      "sha256": "1bbd76d8e08020c859e0c26a442ae959ac655ad02855e6d3accc4915e1e8b5a3"
+    },
+    {
+      "path": "assets/cad/part_000_131.npz",
+      "sha256": "5a45390f29d352cc5a492642e848002babf5ac53818a0cc497d4318dc8837d4c"
+    },
+    {
+      "path": "assets/cad/part_000_132.npz",
+      "sha256": "4c9a3441d5627d5115fb3802dd10af7736923e2aae1d19a999d4026af3d4c312"
+    },
+    {
+      "path": "assets/cad/part_000_133.npz",
+      "sha256": "2774852690a48262f1affdd109359491ac77abd60fc3ea9a3c8f293591de5977"
+    },
+    {
+      "path": "assets/cad/part_000_134.npz",
+      "sha256": "846dcb09330f4e5ddafa12609a86a06371f417fc941970a0d76931590c9f1ee1"
+    },
+    {
+      "path": "assets/cad/part_000_135.npz",
+      "sha256": "86f5f55f7d46f3b7d1d890c56473aca5994097f2c991ae2147e80a56a6fc458d"
+    },
+    {
+      "path": "assets/cad/part_000_136.npz",
+      "sha256": "dbb682677d455ddbd1e672662a47c66a2e40565ca87c730e02e1b1d50f6517f4"
+    },
+    {
+      "path": "assets/cad/part_000_137.npz",
+      "sha256": "4b800daa2fab8b932a869f2fbe68fed51ddf3ae4563cdc4b3b553f1eb861a262"
+    },
+    {
+      "path": "assets/cad/part_000_138.npz",
+      "sha256": "048c0a1cd854cca9412d641c199cf87aa7153e9925bcb50935817d5d7a96f69e"
+    },
+    {
+      "path": "assets/cad/part_000_139.npz",
+      "sha256": "ec392ffcbbdbd344625458e26409ff8a4210a33341516bafde7003bb03a3f940"
+    },
+    {
+      "path": "assets/cad/part_000_140.npz",
+      "sha256": "b8d04dfcfea8047f0a0af78c87052e55e088e94dd20460e6b28f0f25e9ca7f41"
+    },
+    {
+      "path": "assets/cad/part_000_141.npz",
+      "sha256": "b45e608662fac452aa334db7041ffbc09d4feb75fd0dc490df6e373b2934b765"
+    },
+    {
+      "path": "assets/cad/part_000_142.npz",
+      "sha256": "d0b16775b64a75cb3b030d7742ca07ad343e892128c1578f8cc256f1246400b1"
+    },
+    {
+      "path": "assets/cad/part_000_143.npz",
+      "sha256": "dc28e97d2a24daecfa0f54baedd25b6fe5f126ea2d086be3d029c215f62f6770"
+    },
+    {
+      "path": "assets/cad/part_000_144.npz",
+      "sha256": "ea1efeb6c6e5c6fcbd37853b20ddeabaab055d354b49c3d0dbfb3b1ca8a6fc6c"
+    },
+    {
+      "path": "assets/cad/part_000_145.npz",
+      "sha256": "a4fbe3a9c4b7d5495b5eed2d9cc0db629ed50753a20249233208d1ed98f0a108"
+    },
+    {
+      "path": "assets/cad/part_000_146.npz",
+      "sha256": "b2f2aa2e98f431e552d662feea42510c23f923436a76633dada8699653bf2ea0"
+    },
+    {
+      "path": "assets/cad/part_000_147.npz",
+      "sha256": "16b617d46e39e7d6ee88ac775cb4846637825d057c47203c0f2acee87d5c8ec3"
+    },
+    {
+      "path": "assets/cad/part_000_148.npz",
+      "sha256": "496499b52f1664f96343e07d43dffa262492e277703bc2f7047235d9b9805c67"
+    },
+    {
+      "path": "assets/cad/part_000_149.npz",
+      "sha256": "616b2104852c21914b49ef32cbc83e6993df9f2cb9d6ae732665703ee9743782"
+    },
+    {
+      "path": "assets/cad/part_000_150.npz",
+      "sha256": "7bcdea38934f6e78bd1a8345610ded1d25ce7b36563c2719c05e8beabcdd8426"
+    },
+    {
+      "path": "assets/cad/part_000_151.npz",
+      "sha256": "0de877ed75808283a63def90018f90180c6f589bcbca1ce6abf7d8880030da9f"
+    },
+    {
+      "path": "assets/cad/part_000_152.npz",
+      "sha256": "416867d4e412364dadfbcb9b963916ce19148ab4ee25a06345be910cdfcf4903"
+    },
+    {
+      "path": "assets/cad/part_000_153.npz",
+      "sha256": "ced7f92ff23904a7f787af8420910d11308568e8258f6bc9aaa1676b6567f12d"
+    },
+    {
+      "path": "assets/cad/part_000_154.npz",
+      "sha256": "f731d981025fb23662ff7c83b6abf5294ab72a71b8490d771cc3f62d1c5e6c5a"
+    },
+    {
+      "path": "assets/cad/part_000_155.npz",
+      "sha256": "8fdf5946cc9946111907030116dbb3d24f8f23e25e0b6bdc280ef207aaf4288c"
+    },
+    {
+      "path": "assets/cad/part_000_156.npz",
+      "sha256": "504bcf7948f75650ff238cfc63379b8de1f8a245c0f3d509f8ce7fc2cf2b92b3"
+    },
+    {
+      "path": "assets/cad/part_000_157.npz",
+      "sha256": "9636607b0d4af49891c65b1d1e09ab8052cb49bba4e23585e8dfb8f4ad240840"
+    },
+    {
+      "path": "assets/cad/part_000_158.npz",
+      "sha256": "921c1767c7950ccc4cd9c8fd919ee189dba9fc7dab5fa7116f236dc70dc4a33b"
+    },
+    {
+      "path": "assets/cad/part_000_159.npz",
+      "sha256": "df6752a62ab90d96333f3b61ed87b8c990ab93fe2b2d9be10501eeb09bd6e815"
+    },
+    {
+      "path": "assets/cad/part_000_160.npz",
+      "sha256": "aa8f1fbf60b123533c6855584f16062bf182500546427dcbd685f3eb677a55a7"
+    },
+    {
+      "path": "assets/cad/part_000_161.npz",
+      "sha256": "8fe779cc04d4887848264dd4826ee405d934e96758679c3a675d95b84c37d7e6"
+    },
+    {
+      "path": "assets/cad/part_000_162.npz",
+      "sha256": "76e7c17c8b565346e1cd50edbd5b4e0b3fb11b489f706e92677563a892f493c8"
+    },
+    {
+      "path": "assets/cad/part_000_163.npz",
+      "sha256": "92ac7fea9f792e19784ed6b85f88e494a5fa6322161a2bdcc9269d7e47b607f4"
+    },
+    {
+      "path": "assets/cad/part_000_164.npz",
+      "sha256": "9f4bb30dac59a7df429fd0ea586c6455c77004f40f0b40d2685491d48b92482e"
+    },
+    {
+      "path": "assets/cad/part_000_165.npz",
+      "sha256": "af40c4510a947b461c6ae8fcb428d53400875a8d60ea444a6378e70609751696"
+    },
+    {
+      "path": "assets/cad/part_000_166.npz",
+      "sha256": "15e3f71f2b45426d1fe49c8cb9b8ef0f379a2c922a563932b222e1f017bb30e1"
+    },
+    {
+      "path": "assets/cad/part_000_167.npz",
+      "sha256": "430f3c8abc6d1a989a12b0183f23db8e44dff226c6525170cfa85e406ad6a3d5"
+    },
+    {
+      "path": "assets/cad/part_000_168.npz",
+      "sha256": "71f4e25fe47ac97b12a7db77c86ee750157e8d07757cdb1c3ccac016c225444b"
+    },
+    {
+      "path": "assets/cad/part_000_169.npz",
+      "sha256": "69bbee5309c8878298dedd7c86e54eb3cf9f6f4f6469e92704a42af9ff984fc6"
+    },
+    {
+      "path": "assets/cad/part_000_170.npz",
+      "sha256": "d47c8cd8483b6709fe199498540e82c82bf26298de03818bcac192a216fb7c0c"
+    },
+    {
+      "path": "assets/cad/part_000_171.npz",
+      "sha256": "d1910a763c7f5798202460694bd9bcf0b2f2b07bc28d41ef64865810c11db47f"
+    },
+    {
+      "path": "assets/cad/part_000_172.npz",
+      "sha256": "7b508646e31c7ca6f197cd723b4d323c6f1bbdeffef8e3b60a354624eddbef34"
+    },
+    {
+      "path": "assets/cad/part_000_173.npz",
+      "sha256": "b86b93cb1b6e6ac10a3346cda59a5b9ec6ca1116ea589b66c10fd3c98a11ecda"
+    },
+    {
+      "path": "assets/cad/part_000_174.npz",
+      "sha256": "12d05697c6666ee8b9858eb4b656c971bd58bfdaf240a71a7d4dcbe023fd370f"
+    },
+    {
+      "path": "assets/cad/part_000_175.npz",
+      "sha256": "eb6bb6c764e45bc5677bce5ff1b4bb81f4d2a680728cec7a34a909fda4bb5463"
+    },
+    {
+      "path": "assets/cad/part_000_176.npz",
+      "sha256": "adbbfc3d2336e7034a062316d2b9297feeb2d96486a58e8738d6b03ef28894ce"
+    },
+    {
+      "path": "assets/cad/part_000_177.npz",
+      "sha256": "7c1ca69f24b7a074e17f1d1cdc0c1260b881a2d66a0563c2af9f232a508b234b"
+    },
+    {
+      "path": "assets/cad/part_000_178.npz",
+      "sha256": "4f56b990e769530a9493773ff308032a68ec5f9fb8b8de14b887627e298d201e"
+    },
+    {
+      "path": "assets/cad/part_000_179.npz",
+      "sha256": "5eca3cb764163db4c2f4465e4b68639dfcf8e7fa32fbffbc4ef84164ec461df7"
+    },
+    {
+      "path": "assets/cad/part_000_180.npz",
+      "sha256": "d7244535a73ee76e74a845c4c267040696a3721a3d9eea3f7634cc72912f9d24"
+    },
+    {
+      "path": "assets/cad/part_000_181.npz",
+      "sha256": "8253760a58f94df6bdf59a9a02646e00712bde5ca52ff449067c85a113155465"
+    },
+    {
+      "path": "assets/cad/part_000_182.npz",
+      "sha256": "333d70e90b4fcc6369c7741c5456a07d7f6f503b150085035629bcf3aa4b16fb"
+    },
+    {
+      "path": "assets/cad/part_000_183.npz",
+      "sha256": "6c6389a94a69eac8078c660984fa0ed105b09bc9fa3ff5f0be57fb3aacb44c7b"
+    },
+    {
+      "path": "assets/cad/part_000_184.npz",
+      "sha256": "f916b4f08ce9f35d4fbd04416935b3fd29b25147da6d7d969f34c7d0dc16d19b"
+    },
+    {
+      "path": "assets/cad/part_000_185.npz",
+      "sha256": "c32ce411236c32bb5dce9b3a68171cd60fb67d580bf3730513e047a9cc0988ea"
+    },
+    {
+      "path": "assets/cad/part_000_186.npz",
+      "sha256": "78529a92536449ddf9b072c9e99363907e7d05dfba2cb0bf103f08607094b5d8"
+    },
+    {
+      "path": "assets/cad/part_000_187.npz",
+      "sha256": "459e39a83afdc70c9c920008a85f737de07330fe37f82a3e719bbc36b51c5834"
+    },
+    {
+      "path": "assets/cad/part_000_188.npz",
+      "sha256": "d10c2511bff1cd939331792f7df9fac0d6cd2cdf6712945bc421ca35e35cd572"
+    },
+    {
+      "path": "assets/cad/part_000_189.npz",
+      "sha256": "7078bae4c4a975ba78ebf10a511f791c0f5cb602ba8682c3aa8875e277706b16"
+    },
+    {
+      "path": "assets/cad/part_000_190.npz",
+      "sha256": "0f3b8d2d26b3196d12a11cc139a89645ddc366673496be3bc58d93d118a1d5d0"
+    },
+    {
+      "path": "assets/cad/part_000_191.npz",
+      "sha256": "7b1c99502c8d45f9d07b07579a4550e751f565635f9b7e468e4ea13257e72e12"
+    },
+    {
+      "path": "assets/cad/part_000_192.npz",
+      "sha256": "7ae904a25f10f8837fe116eacc205b1a7dfcef45b112d6a16250674cc71d897e"
+    },
+    {
+      "path": "assets/cad/part_000_193.npz",
+      "sha256": "4bdb779a6c4504956ab9621c7348e89e64de65ccf56362ecd1e2766f9cf65858"
+    },
+    {
+      "path": "assets/cad/part_000_194.npz",
+      "sha256": "8e58ba73b4b9478480445ea165667313b3646182ffdd82f1ded18d1980ac71e3"
+    },
+    {
+      "path": "assets/cad/part_000_195.npz",
+      "sha256": "1649f6806639f1e197c9ab75c93c141e92c3835eaaea2095d0a85544cead9bef"
+    },
+    {
+      "path": "assets/cad/part_000_196.npz",
+      "sha256": "b5318a28b8f8a0071c59578c641fe239ba766cafdcca6ee046cad8922096cffb"
+    },
+    {
+      "path": "assets/cad/part_000_197.npz",
+      "sha256": "e5230e8c54088b134c399ecaafed2ed0da9a700ffd98711bf55d7b67cb777f69"
+    },
+    {
+      "path": "assets/cad/part_000_198.npz",
+      "sha256": "fe70b143ddd17bf43d25360fea2f852b98ceab835af4d9759e5d15b5e37d383f"
+    },
+    {
+      "path": "assets/cad/part_000_199.npz",
+      "sha256": "7437cdfa4a0126f93305a8dacec066a83fd0e7087e2a8ce5f9fe41f1ef9804b6"
+    },
+    {
+      "path": "assets/cad/part_000_200.npz",
+      "sha256": "2f43ecc6add336ba6a6d0fb69859fbc4c327bd7f4899558842ea744c59e1f9d8"
+    },
+    {
+      "path": "assets/cad/part_000_201.npz",
+      "sha256": "57a0134c3c19693be94ca8f73a5fd9a303a96b210482a91b1e390c859f486b3d"
+    },
+    {
+      "path": "assets/cad/part_000_202.npz",
+      "sha256": "4944878016a1100702021f5fb929897188c281df5e21b7c6dbbf263c2768dff2"
+    },
+    {
+      "path": "assets/cad/part_000_203.npz",
+      "sha256": "39f6744536c59c6f7817467ebdbc3f6d05865713b68585637cbec1eaab267ca7"
+    },
+    {
+      "path": "assets/cad/part_000_204.npz",
+      "sha256": "0cb0f039539ca0ab754dcace6d944317daf834f98eca643947a2718e4814de88"
+    },
+    {
+      "path": "assets/cad/part_000_205.npz",
+      "sha256": "e2f7880e5e77bcba69fa18bed57b8b8cfeb861d9b40ae0c18d389323280b4f4f"
+    },
+    {
+      "path": "assets/cad/part_000_206.npz",
+      "sha256": "fcdefdea6ea8da2576c5d990fd689f580ef7800d49d5d766895ab7e716aee8a6"
+    },
+    {
+      "path": "assets/cad/part_000_207.npz",
+      "sha256": "0c5911dad8c63c747d044b15f8948051753d95a6e9de1234618977e3da00caad"
+    },
+    {
+      "path": "assets/cad/part_000_208.npz",
+      "sha256": "5ed1ce83b7261630d89404cf05d41a61076d054b885d379c50b4554ae077e862"
+    },
+    {
+      "path": "assets/cad/part_000_209.npz",
+      "sha256": "cf54a017014342d1854e0802fe6950aacece8c1d964089f8ac5fedf49aabb2d2"
+    },
+    {
+      "path": "assets/cad/part_000_210.npz",
+      "sha256": "c17acc0d2e7a514feeb61bc0500ec36afe078d54742f386b491a75f83dca3d84"
+    },
+    {
+      "path": "assets/cad/part_000_211.npz",
+      "sha256": "5b0ca8d62465475f47906e80ec76ee1a7e671a719b2b3fb53d43b6098a7f9e62"
+    },
+    {
+      "path": "assets/cad/part_000_212.npz",
+      "sha256": "bd66b61761fec9920d43226d9ea9b3f42547a8a253d7946184765dea4a77e839"
+    },
+    {
+      "path": "assets/cad/part_000_213.npz",
+      "sha256": "a3801c9424a4fa8c7d29eb89500a3e80235fc4b7f62c373deae0c58233755829"
+    },
+    {
+      "path": "assets/cad/part_000_214.npz",
+      "sha256": "3ef1a3a72a8ac410086f73e54562dcc0df33e08e4656a2a0221d0ee46485d8da"
+    },
+    {
+      "path": "assets/cad/part_000_215.npz",
+      "sha256": "6e9ba50f4d32f3043d086bfe41d9c1cd5897531343a554c81a1f7a6e053f62dd"
+    },
+    {
+      "path": "assets/cad/part_000_216.npz",
+      "sha256": "d026dab7924ccd04334c5f7e1bfeae12601518b7d178d9402526e3f0f8332ca1"
+    },
+    {
+      "path": "assets/cad/part_000_217.npz",
+      "sha256": "411ffc1e08c823af47bd3f353e2a2095b3f5854802701bba2b6d042d6d10bb03"
+    },
+    {
+      "path": "assets/cad/part_000_218.npz",
+      "sha256": "cc77609ff5f7213c36c114de896750a259d9488c5022ccdba350a71c304c92ff"
+    },
+    {
+      "path": "assets/cad/part_000_219.npz",
+      "sha256": "61a27609369285ac44bde51db20f37ec88bf88340d98d8883c4a7f64c4d7ba88"
+    },
+    {
+      "path": "assets/cad/part_000_220.npz",
+      "sha256": "c0c543b9db9a7afb3b1b83497a788c64ce665f6cb743991987e3ade1deeb43fe"
+    },
+    {
+      "path": "assets/cad/part_000_221.npz",
+      "sha256": "6890523e174d171c02b4ef84f001abc17842f30d0e2002fb679fe8a9476e0e3b"
+    },
+    {
+      "path": "assets/cad/part_000_222.npz",
+      "sha256": "2b047a4ef75c94fca2692c9bd6a0e2e0e01328bb7c37ac72aef5fb3e80670239"
+    },
+    {
+      "path": "assets/cad/part_000_223.npz",
+      "sha256": "54d6d59f36866eff1ef4f7d1f0e3ee24af2b80a7dc452ff8e2865662b8484e6f"
+    },
+    {
+      "path": "assets/cad/part_000_224.npz",
+      "sha256": "04f4d9e68d18da1aa9d1cab89e887ee349307d4636846719ac77b1614a831baf"
+    },
+    {
+      "path": "assets/cad/part_000_225.npz",
+      "sha256": "85a5948b31f50b86c6769652683913a98c94ec9269dc0a07f4a238bc97a87d3b"
+    },
+    {
+      "path": "assets/cad/part_000_226.npz",
+      "sha256": "9ed1bbd12bcb8292a97555736bfbb272dd43624d197477eab929968d1a1d933e"
+    },
+    {
+      "path": "assets/cad/part_000_227.npz",
+      "sha256": "b07b08b55f8bb838ca7d7f984db1127de0916c6e8be7f8fcf92cd0c2b65e7674"
+    },
+    {
+      "path": "assets/cad/part_000_228.npz",
+      "sha256": "d6e476fd1ecaf567b7dd6de5f0daaaf464988aa530b96e0573a13533d831573f"
+    },
+    {
+      "path": "assets/cad/part_000_229.npz",
+      "sha256": "4cd76ee4d9e8a8e26038207702df4bbd39254982760ef618d3c51ba8c1f52db1"
+    },
+    {
+      "path": "assets/cad/part_000_230.npz",
+      "sha256": "e57d77e5f6d8ba27833cb1ad68fa0d8ecb6a04caddf0f3b5bd22a137b293a54d"
+    },
+    {
+      "path": "assets/cad/part_000_231.npz",
+      "sha256": "51e890521a980a2b038353dd12ff3a8bae40647b2738ba496f8f349ca3653615"
+    },
+    {
+      "path": "assets/cad/part_000_232.npz",
+      "sha256": "495be7a57be2b7e047e2b3b04041df05cb882be156e7e683bd3a4a7f9a8c2e51"
+    },
+    {
+      "path": "assets/cad/part_000_233.npz",
+      "sha256": "55a729884fa8de7725a8efbc95cf31466e442c0dca18bb7ff1ac102d3cdb6da2"
+    },
+    {
+      "path": "assets/cad/part_000_234.npz",
+      "sha256": "3875631b56a6e8016c0fccd141ae869b2a1bdbf5e7e676c7c5b1607aab748861"
+    },
+    {
+      "path": "assets/cad/part_000_235.npz",
+      "sha256": "adeb8b10c6d983661ec8f92325963555000cc66fb705ef8d4fbdff936e04f7aa"
+    },
+    {
+      "path": "assets/cad/part_000_236.npz",
+      "sha256": "0c5ecc621290e2298302e0a127e937bc95ca1e4f391d6c0c922c773265599ce0"
+    },
+    {
+      "path": "assets/cad/part_000_237.npz",
+      "sha256": "cc294cfcccb609cd7bff0a6eea0af74ffe78abd47c8095c79093b46a56eb809a"
+    },
+    {
+      "path": "assets/cad/part_000_238.npz",
+      "sha256": "39b72405fa320cc120564559d92e99d7fd2ecc0e80c5d067cdffb5fa5647aecf"
+    },
+    {
+      "path": "assets/cad/part_000_239.npz",
+      "sha256": "4d93c7aa8d8cef2edccb268da8b684aad3d5c3e11e4132cd6754699025373c3f"
+    },
+    {
+      "path": "assets/cad/part_000_240.npz",
+      "sha256": "6663978d96e23dcfdc52c7d33f395b590f7f94b2acce493c4e228d1c92074777"
+    },
+    {
+      "path": "assets/cad/part_000_241.npz",
+      "sha256": "c6c5259e13236cd5156b6e8801003da48196e57612c41fe50e7184b12e681191"
+    },
+    {
+      "path": "assets/cad/part_000_242.npz",
+      "sha256": "233dc6a9ff239dfee5664b90d53bfcced6bc011da3ad002356bbf73b9683d8c9"
+    },
+    {
+      "path": "assets/cad/part_000_243.npz",
+      "sha256": "70cdd9e2aac7ce1d67d91b7a5ca53ce7ee505af6230e4fc021b82ea8402c4a7a"
+    },
+    {
+      "path": "assets/cad/part_000_244.npz",
+      "sha256": "d89a8b162b544b14f0d31b23b61ccb19db17d9755df531e4b7be32e211f14325"
+    },
+    {
+      "path": "assets/cad/part_000_245.npz",
+      "sha256": "a134d0e5774bad7fdbd8e313e73b108c0d1085095b5680d944dde695c6e39659"
+    },
+    {
+      "path": "assets/cad/part_000_246.npz",
+      "sha256": "0480020a80b401560930d70972f367019586ec0da83dfef79257480d4f7301b0"
+    },
+    {
+      "path": "assets/cad/part_000_247.npz",
+      "sha256": "25a062f86e651688aeb0aee4ae5e5f945419bae7eb1dd6da38b338f925abc908"
+    },
+    {
+      "path": "assets/cad/part_000_248.npz",
+      "sha256": "2fee93700991fc336e558051758151f608cf939c689f76ba7e73be606b944ed8"
+    },
+    {
+      "path": "assets/cad/part_000_249.npz",
+      "sha256": "6a14a4b91cfc6494f74a12a088acdf78948e3fda8efd59b7c5f3f9cd298a988f"
+    },
+    {
+      "path": "assets/cad/part_000_250.npz",
+      "sha256": "865cc3e270dac2cd6bb1a94d21bb01a7d34042c397f7644bbce6769591e5253c"
+    },
+    {
+      "path": "assets/cad/part_000_251.npz",
+      "sha256": "5f96a99403557f37c9bace0138a9333ff34d271075d4e3d30ef66822c06757da"
+    },
+    {
+      "path": "assets/cad/part_000_252.npz",
+      "sha256": "3a3c9117a3fc768084ecb51517082bb5e88ec3c4c8b368d66feb0d828e55c3bb"
+    },
+    {
+      "path": "assets/cad/part_000_253.npz",
+      "sha256": "57591298c3813dbb4a42c2e3d7fba37ae6157231ba4ef3548c60ccf5b46e9324"
+    },
+    {
+      "path": "assets/cad/part_000_254.npz",
+      "sha256": "e7073350b10741c6c97e9b4606ecf99ae1f3c209a074102bf0769e6b3a4cdd51"
+    },
+    {
+      "path": "assets/cad/part_000_255.npz",
+      "sha256": "bbe2668f3019edee009446fc2d6847eedc0ddf1815a0cfa90c1b40820785672c"
+    },
+    {
+      "path": "assets/cad/part_000_256.npz",
+      "sha256": "8516949eb2ae6d8fd2a6810c543b3573e4634ccc2f358d5f21a7c5175fd41f52"
+    },
+    {
+      "path": "assets/cad/part_000_257.npz",
+      "sha256": "e3b758de33765c5c70941e88a16d2c193965e3f4d961ccfa0e0a5d7b757ff43b"
+    },
+    {
+      "path": "assets/cad/part_000_258.npz",
+      "sha256": "65d61a92e4e3fb28d98a150432d73525305787c62a547fcf784f060cb5ab1056"
+    },
+    {
+      "path": "assets/cad/part_000_259.npz",
+      "sha256": "938b86cca15b1d0427a81cbc1d2a56def61efa9e401c6fe32c4fc3063337c42c"
+    },
+    {
+      "path": "assets/cad/part_000_260.npz",
+      "sha256": "c3f85c97b69394581b82603d7d3376a82f5f872d7fd5acd8d269ed7e97352f07"
+    },
+    {
+      "path": "assets/cad/part_000_261.npz",
+      "sha256": "57e28ea0ac052955cb16ec21fd9bd114a3f92f3c1771b2dd7dfcc1fc80d6589e"
+    },
+    {
+      "path": "assets/cad/part_000_262.npz",
+      "sha256": "bb44baf97a77aac1f9a4bdbcfe04b6e5ff88f317517bdd711e0f887e717a491d"
+    },
+    {
+      "path": "assets/cad/part_000_263.npz",
+      "sha256": "079180a880107bb36ea87f281b0e7c85762165af476d572ed534138fc7491ca8"
+    },
+    {
+      "path": "assets/cad/part_000_264.npz",
+      "sha256": "3b6c1c33adecf06622343ed19503036d8dc2e6ed2d45a97060631bd58a935702"
+    },
+    {
+      "path": "assets/cad/part_000_265.npz",
+      "sha256": "bd1e895cb4e4352aa99136c32328bdc6ca1a5575c53403e3af053b0564963b0b"
+    },
+    {
+      "path": "assets/cad/part_000_266.npz",
+      "sha256": "385fcefe166286c7fb499d990fe74d45afc6037e727dd2131d20942df7d3b6ca"
+    },
+    {
+      "path": "assets/cad/part_000_267.npz",
+      "sha256": "7df8e18e5a803629b022133e80006c5f50db491b77d470650543bf64fb54cc33"
+    },
+    {
+      "path": "assets/cad/part_000_268.npz",
+      "sha256": "85108811fd22d33604a041d7d03b1b1d98171aa8cc8131ba30fb0a9c456be2bc"
+    },
+    {
+      "path": "assets/cad/part_001_000.npz",
+      "sha256": "e5885a4f46bc587dfc525f6599d939f1eddc0006af3ebc434051995aec417f1e"
+    },
+    {
+      "path": "assets/cad/part_001_001.npz",
+      "sha256": "8a9709bcab75c5dc1daaaa459381f14632805799f9b5eb698a165851345bc12e"
+    },
+    {
+      "path": "assets/cad/part_001_002.npz",
+      "sha256": "a4ae0358a7b9e2931c59679b20e2478b4ef14318538543af68a352bc9e8043dc"
+    },
+    {
+      "path": "assets/cad/part_001_003.npz",
+      "sha256": "898c6af19305b5955843935a9d189ff2aa894ef52b77e0e4fac98248018a7f0f"
+    },
+    {
+      "path": "assets/cad/part_001_004.npz",
+      "sha256": "719b570735ba0ab434b36d19443ad47baf407a67df53aaa809be3553a8fe1257"
+    },
+    {
+      "path": "assets/cad/part_001_005.npz",
+      "sha256": "029097f292da4a32aaa0e756d93f4a0116d991a29ac165577a1279583a393af0"
+    },
+    {
+      "path": "assets/cad/part_001_006.npz",
+      "sha256": "bef11451349e659e0c3d1dd5c3d6d1040f5920ff7aad96f6b7504291a461ecac"
+    },
+    {
+      "path": "assets/cad/part_001_007.npz",
+      "sha256": "0f362cdbe31f1693a87f634843201747461e526ff2f2eb22923256873ac8a170"
+    },
+    {
+      "path": "assets/cad/part_001_008.npz",
+      "sha256": "07717b66eb6bed178e59860b2008a933e4c337a7ce4e2db6841cbaa984a784a8"
+    },
+    {
+      "path": "assets/cad/part_001_009.npz",
+      "sha256": "d913eca65e954de096226a2eabfbd6e900a77e40338aa0f515ee10a049f71173"
+    },
+    {
+      "path": "assets/cad/part_001_010.npz",
+      "sha256": "bf634e3a567b7a20f4e1d1553c4dd95f8e744672c0e4fe7340b7cdd4a56c1706"
+    },
+    {
+      "path": "assets/cad/part_001_011.npz",
+      "sha256": "7982b657e46b6aa46dc81d5b64b0568a31f0a02234bd12544b09e3c1cb8557f8"
+    },
+    {
+      "path": "assets/cad/part_002_000.npz",
+      "sha256": "ad9296b51ea179c6c446cccad83d704ffa4e8b00af6d6953ef0c169034de278c"
+    },
+    {
+      "path": "assets/cad/part_002_001.npz",
+      "sha256": "8751752a41b7e8da87eaf16270f914a7f0160739ed9004d9c5f3c827cbb25867"
+    },
+    {
+      "path": "assets/cad/part_002_002.npz",
+      "sha256": "92bdf7913508bb62519b948acf1b241215aac477e09e480a153629e5e710263f"
+    },
+    {
+      "path": "assets/cad/part_002_003.npz",
+      "sha256": "a0a5725d8e37301151121827b8809f136a055780cd0f71f0b879be15ac606fe4"
+    },
+    {
+      "path": "assets/cad/part_002_004.npz",
+      "sha256": "ee01d9f04f8197c8c0d87eca8d13aa8eddbae617505b1401e3c6ca30299a9b96"
+    },
+    {
+      "path": "assets/cad/part_002_005.npz",
+      "sha256": "ccf4a1f725e63da0734a30fda530cd8f8cb783753ec00d2bf17ecc34208a9b0f"
+    },
+    {
+      "path": "assets/cad/part_002_006.npz",
+      "sha256": "fe4af2c44ec3bda30db99d2865c0048c0ab91c900e6aeca2da965ecaedf83eaa"
+    },
+    {
+      "path": "assets/cad/part_002_007.npz",
+      "sha256": "a022befd4acb3d7686bef8bf6c33e5f144007ae3ae965861af9cc76bdc16b6b3"
+    },
+    {
+      "path": "assets/cad/part_002_008.npz",
+      "sha256": "4bf17fcc5763e0ad9c206308974d5dcbf4b4ba047fee527ad676d247da6cc0d3"
+    },
+    {
+      "path": "assets/cad/part_002_009.npz",
+      "sha256": "912bc73051ef13a29c21c13f63fbf160e9029256c0d12d725bd7893fcf148afb"
+    },
+    {
+      "path": "assets/cad/part_002_010.npz",
+      "sha256": "fec67796d61b56c724ba624c89b3773fb7e5adeaae1dc95be02e4121bc324304"
+    },
+    {
+      "path": "assets/cad/part_002_011.npz",
+      "sha256": "97034d99ba5e7a29a8ccbd817ab231a40539ff6b4619560644fcdd8bbf32fde9"
+    },
+    {
+      "path": "assets/cad/part_002_012.npz",
+      "sha256": "c5025716e29126ac5daf053e1d0229307ce5fb85ad15338ea87c8776a64394aa"
+    },
+    {
+      "path": "assets/cad/part_002_013.npz",
+      "sha256": "88d89b68726ab5586286278142a7854c74e4a0f70718d8fb99056096f6c99014"
+    },
+    {
+      "path": "assets/cad/part_002_014.npz",
+      "sha256": "280708b667231a53381f4b54ed947cbdfc828abb4f3e80e08d617ae26095be7d"
+    },
+    {
+      "path": "assets/cad/part_002_015.npz",
+      "sha256": "8e1b618b240f24ad1132f5692ceb5b6ae4f692fa415d0229aeeebe6304bcdded"
+    },
+    {
+      "path": "assets/cad/part_002_016.npz",
+      "sha256": "d79dc67761f81f90da44b9568fb36afe83bc8f1a9bf28eec25ad0b954751fce4"
+    },
+    {
+      "path": "assets/cad/part_002_017.npz",
+      "sha256": "29baad3a43198d09252306d9bf8ae460df743e9b1ac362cb4390935595d99272"
+    },
+    {
+      "path": "assets/cad/part_002_018.npz",
+      "sha256": "38596dde9e82cf1e742bce985c52e882f54b4056f22549cca2a381b8c1cfdf7b"
+    },
+    {
+      "path": "assets/cad/part_002_019.npz",
+      "sha256": "c916376542f44a837aa31713a8c1e6f62a679173ebe07cd2043e366225e76940"
+    },
+    {
+      "path": "assets/cad/part_002_020.npz",
+      "sha256": "70a300157c3efa8abd36991622a721d853f2084722147cf6d2cdafd0f38f8eeb"
+    },
+    {
+      "path": "assets/cad/part_002_021.npz",
+      "sha256": "02d93610a6ba77309d2a4a298aefebae2390c9819bcba5918268f1f2b5cff653"
+    },
+    {
+      "path": "assets/cad/part_002_022.npz",
+      "sha256": "d2cb893fc68d40df0a9cefc28c524c8de302489552fc0dcc8bdc4b5424427288"
+    },
+    {
+      "path": "assets/cad/part_002_023.npz",
+      "sha256": "a30034594e380bab96a552042c6d17fa612fbc5868864df15afb1e1c5db262ee"
+    },
+    {
+      "path": "assets/cad/part_002_024.npz",
+      "sha256": "643065941d74b041c167f11e9e5e1f40bf4f6cdd637a4304571367885a8d97f7"
+    },
+    {
+      "path": "assets/cad/part_002_025.npz",
+      "sha256": "4736d6def4f1b5dbf315bf193529c66f0c971be36544480c5d914dd808e0f7cd"
+    },
+    {
+      "path": "assets/cad/part_002_026.npz",
+      "sha256": "8b07b27db7e0d4a45eba41181828d9295f17d999acac465de5e787bd10f19366"
+    },
+    {
+      "path": "assets/cad/part_002_027.npz",
+      "sha256": "e1a0a916cec9db5190a0fcdaa2cb3cf8bda18026f862bd3263840d0b12d44aaa"
+    },
+    {
+      "path": "assets/cad/part_002_028.npz",
+      "sha256": "64b21691c69bb3a887e811bc667905d4d0cc2c5ba0c81120a48d50422cb39c24"
+    },
+    {
+      "path": "assets/cad/part_002_029.npz",
+      "sha256": "60cdaefd3eac6e4a9b3cb9ed02ada87429cacb67b9ac5ffe507c9915732c8bb1"
+    },
+    {
+      "path": "assets/cad/part_002_030.npz",
+      "sha256": "ae5d1c2ae9d87ffdf59f73087ad58e0124d88a63d7e22087b2bbf51d03f87f9c"
+    },
+    {
+      "path": "assets/cad/part_002_031.npz",
+      "sha256": "0af0dcbc543838e5430b49e83848c0743de03345e93c5dec9e6cf7fd7836d248"
+    },
+    {
+      "path": "assets/cad/part_002_032.npz",
+      "sha256": "0f1bf3fe53b3d0e09682ad1884baa0715dd77ecd0743ea4155a61a6b79cfea56"
+    },
+    {
+      "path": "assets/cad/part_002_033.npz",
+      "sha256": "0fc96229ded671e34b7d8bc3613ecf5dda93942eb9eefc081d4689171e967cc7"
+    },
+    {
+      "path": "assets/cad/part_002_034.npz",
+      "sha256": "24fa04e39526e2e72eaf097947c2bd5e9116a77dfb94084b36281c2d3bdc0045"
+    },
+    {
+      "path": "assets/cad/part_002_035.npz",
+      "sha256": "82d760274b3ed95e3b2cf3ffb3feaceb1a7bceec7724ba2212d107b387e355cc"
+    },
+    {
+      "path": "assets/cad/part_002_036.npz",
+      "sha256": "7a2a1fa9f75b517b33e3743562b61d338637661fc14ba61405280e54a9f7eea6"
+    },
+    {
+      "path": "assets/cad/part_002_037.npz",
+      "sha256": "d2b1f820b2def6231643451e6e9a58bbdcf892e2996bd04207bb6675566392a1"
+    },
+    {
+      "path": "assets/cad/part_002_038.npz",
+      "sha256": "4c1b72b1e1a72ecb8188cbfb44608fd4d2365b82b56d737c3edf947cac9b02fb"
+    },
+    {
+      "path": "assets/cad/part_002_039.npz",
+      "sha256": "fddc0b616fcd512a7a9aac75007dff336fa3f58053f755ac836b413cd70b4136"
+    },
+    {
+      "path": "assets/cad/part_002_040.npz",
+      "sha256": "6cd91a9cb084baa72b80105bd809aadfaeef6bd62c6b1202dc49edff806d531e"
+    },
+    {
+      "path": "assets/cad/part_002_041.npz",
+      "sha256": "6bed93d51cf4c8f1d0add0d437b2dfd768b9bb20ecd31d3d56c4d1eaa59266cb"
+    },
+    {
+      "path": "assets/cad/part_002_042.npz",
+      "sha256": "46d60368b40a88bd544b7833dc0fcf5dfa5eb19b58b1bf49ca8c38a2cea6c06a"
+    },
+    {
+      "path": "assets/cad/part_002_043.npz",
+      "sha256": "dc7d1c80b01940e07575d1774fb8dbe8c1d3197c213d9d843fccb20a399ea0b6"
+    },
+    {
+      "path": "assets/cad/part_002_044.npz",
+      "sha256": "d974dcb09622a85cb1db8b07a66b5d66496d0f97570bcd0b42de7877a6c3d8d0"
+    },
+    {
+      "path": "assets/cad/part_002_045.npz",
+      "sha256": "447801992b3157ef710332d51a0ea9063610222547b08035fa4a92e489e946f5"
+    },
+    {
+      "path": "assets/cad/part_002_046.npz",
+      "sha256": "bd9aac4dc55e8b2f91d4248a020fd42f11fbdb6d07a76ce5018ea52195cdf0e1"
+    },
+    {
+      "path": "assets/cad/part_002_047.npz",
+      "sha256": "332ac1ed14cf86c86e746ff51b06c05feca2d58ebe401b1c4931967fd61d51f9"
+    },
+    {
+      "path": "assets/cad/part_002_048.npz",
+      "sha256": "b95adfe21d674493f07d8fc34669ec5597851140080d96885c280d33a45b1362"
+    },
+    {
+      "path": "assets/cad/part_002_049.npz",
+      "sha256": "f4815190aeceb302864f682b2bb999e8f27f77a369740e59649f3bd269a0580c"
+    },
+    {
+      "path": "assets/cad/part_003_000.npz",
+      "sha256": "7a920913965365cdd28817f24c2d0c75e9454e948495e7f8350b373fcad49a3e"
+    },
+    {
+      "path": "assets/cad/part_004_000.npz",
+      "sha256": "fc40516b116cf910350e583108e6fff50469da5b4e23cc4b48b10b4592ae3084"
+    },
+    {
+      "path": "assets/cad/part_004_001.npz",
+      "sha256": "eb0d922729f59324f639d13110c798f684923ab95b0d85c11ea327edb1298ff4"
+    },
+    {
+      "path": "assets/cad/part_004_002.npz",
+      "sha256": "40bf2f0983e934f77c152cde29d43f2b502ce739e0bb37a7190098dab2c72889"
+    },
+    {
+      "path": "assets/cad/part_004_003.npz",
+      "sha256": "8e18d4de765f740fa5faa75e00ace68369cffdbb0287554b4ba010c1c5a9c934"
+    },
+    {
+      "path": "assets/cad/part_004_004.npz",
+      "sha256": "3d89644da0ff379b0fc8c9e3fa7ab8e85d8e59fa95e1c97152e14074805d8783"
+    },
+    {
+      "path": "assets/cad/part_004_005.npz",
+      "sha256": "5ed9937fd02b6c8a09ab4b3b303495e6da873d3ca3339505744ca1e061c95fac"
+    },
+    {
+      "path": "assets/cad/part_005_000.npz",
+      "sha256": "17b63927217eb3a56024eaa45cfdc97bb9e4ab6b2c54d5ffdbe1f2d369348be8"
+    },
+    {
+      "path": "assets/cad/part_005_001.npz",
+      "sha256": "d2003dfff87abf9ebb68b4a945ec977c25d377373d89780ea01019630bc1db81"
+    },
+    {
+      "path": "assets/cad/part_005_002.npz",
+      "sha256": "f46a25ef5eb7302571cc041ab5ec5c11077fff32eab7d4ac5e5c2858f1b1c71b"
+    },
+    {
+      "path": "assets/cad/part_005_003.npz",
+      "sha256": "08caaaeb63a3bfbbd4119025995ddf6c92edcafc8ad3604644b099fd101d62ff"
+    },
+    {
+      "path": "assets/cad/part_005_004.npz",
+      "sha256": "883fcc68f6b457c7489245dd93ba3ce4869617050e2b596e12631da89ae6bcc2"
+    },
+    {
+      "path": "assets/cad/part_005_005.npz",
+      "sha256": "ae9450f16519f27cd03188aebc3691435178c4a2126ddb010f38a7459ab42134"
+    },
+    {
+      "path": "assets/cad/part_005_006.npz",
+      "sha256": "bd8acc674e147ea71d6fa0d196926619acba2532c5967e537b9a1883ae567cdb"
+    },
+    {
+      "path": "assets/cad/part_005_007.npz",
+      "sha256": "9d043b9372722329e639cb2423a87c77df70b3cb3901e4e4dce97b27b675032c"
+    },
+    {
+      "path": "assets/cad/part_005_008.npz",
+      "sha256": "bf0cf67a688bcbd602630c9f3357062562d32e27dd461b55bc27a4ee40bd9963"
+    },
+    {
+      "path": "assets/cad/part_006_000.npz",
+      "sha256": "1ebcd63ae84e5e4c86350d6a56ebd06161b7d6cc96d3ec71ee6dbf600a868ab2"
+    },
+    {
+      "path": "assets/cad/part_007_000.npz",
+      "sha256": "9df20be780caca4caea45d2c62fbc5d46f7736947a8ee5d09891984f4bdc4274"
+    },
+    {
+      "path": "assets/cad/part_008_000.npz",
+      "sha256": "f9145a07736dcde34f9cb147d398ef11539b7826759ac7b4e80706a4939c48ba"
+    },
+    {
+      "path": "assets/cad/part_008_001.npz",
+      "sha256": "93a45bc028393783dd2feb56299d8c8d60027c18cb8817ddc6c2f5ec3f109214"
+    },
+    {
+      "path": "assets/cad/part_008_002.npz",
+      "sha256": "0be84964e0509d1d5f2683a55581d3fee571ca11830f28ea7de00530366ad689"
+    },
+    {
+      "path": "assets/cad/part_008_003.npz",
+      "sha256": "cfb5776e57160ca760521537db561091633d50d5709c92ba60ad4720183e36bb"
+    },
+    {
+      "path": "assets/cad/part_008_004.npz",
+      "sha256": "45681003e0ad26e366b0dd0cace41310e6f981ca58ff9098be60543fa914705c"
+    },
+    {
+      "path": "assets/cad/part_008_005.npz",
+      "sha256": "39c479f07a54b81af64ab43c038d53a782abf368bb98fe7adb134a776668f2fd"
+    },
+    {
+      "path": "assets/cad/part_008_006.npz",
+      "sha256": "9f381e57d9fc90bc3aad8a00feadd642fb929bc99da94dbea7b71abbe193a5e1"
+    },
+    {
+      "path": "assets/cad/part_008_007.npz",
+      "sha256": "62a90beddfcf419ab44d67d5e0086212f3673b6bf26f355c35bcebc0f94b5bd5"
+    },
+    {
+      "path": "assets/cad/part_008_008.npz",
+      "sha256": "35fc16f0670cdff68e9f9be594b18268143ff52f9ca030a61102efa1f5996d34"
+    },
+    {
+      "path": "assets/cad/part_008_009.npz",
+      "sha256": "c63c4637e0747385e0268d3e911b24b93712127ae30e7bb3cd419a43fa783047"
+    },
+    {
+      "path": "assets/cad/part_008_010.npz",
+      "sha256": "5db98f803c071eef9ce051e0cff3802e4e0546f7e9401c648614768bf7942bde"
+    },
+    {
+      "path": "assets/cad/part_008_011.npz",
+      "sha256": "ec09c156f8ff50e2bf762127e7d4704ad0688b21ead33ad52c7f310dc5fda117"
+    },
+    {
+      "path": "assets/cad/part_008_012.npz",
+      "sha256": "b2fdc1a8bbe8d12619ea17afc7304df9c648fabed1de9473a17c9e7a418a2610"
+    },
+    {
+      "path": "assets/cad/part_008_013.npz",
+      "sha256": "5fa7f7ecb96163d5062480fa0f351063a8c7e5483fec53540f1a66e9e1c8a1da"
+    },
+    {
+      "path": "assets/cad/part_008_014.npz",
+      "sha256": "f6c146533acd4e47179d3f873bc14c9dad51f3a9af99ef72cecfb6f4059308d0"
+    },
+    {
+      "path": "assets/cad/part_008_015.npz",
+      "sha256": "44c38b9fbe8bf2e65518b6c97344b720a3189acf4bdbfccbfd1732804f18dfc9"
+    },
+    {
+      "path": "assets/cad/part_008_016.npz",
+      "sha256": "2a7a3167a831a7dc607cd93b3a981d96d746e23cbddfb400d8144a8cecf3e9d8"
+    },
+    {
+      "path": "assets/cad/part_008_017.npz",
+      "sha256": "df6c9299820548dc927e3fe82a10501c075cede53443eede0a9d0564910d99a3"
+    },
+    {
+      "path": "assets/cad/part_008_018.npz",
+      "sha256": "13e6295a1599bcfe92d0a9dfdb74abe9b7be018f93ac778c8a96e4f2fe8bcdd9"
+    },
+    {
+      "path": "assets/cad/part_008_019.npz",
+      "sha256": "6849e72dc5e1386eca2e77ddb243c31311f5d519a2b72c9c762e5977ea54eb0e"
+    },
+    {
+      "path": "assets/cad/part_008_020.npz",
+      "sha256": "867ff0e1cb38e8d05f1d4e87b97538f2b7c70767d8e14c99f1e67e96402e6f7e"
+    },
+    {
+      "path": "assets/cad/part_008_021.npz",
+      "sha256": "9d6dcd881f935868153d3795d3ac36091e573eb2a7d1929f240c83e89235edb4"
+    },
+    {
+      "path": "assets/cad/part_008_022.npz",
+      "sha256": "fe2c7c9b676146524c320652534caa0b74b59a2a1edc4f25792865cc00deaf15"
+    },
+    {
+      "path": "assets/cad/part_008_023.npz",
+      "sha256": "a5280da3b209ac0556c31c537d9b7a51b859cab12fe307c5d47259b391ca5e3d"
+    },
+    {
+      "path": "assets/cad/part_008_024.npz",
+      "sha256": "0f5d1377d546afa7065ebc48671fbbb309d8b3cfb2a1c49b4bee43491e00e34b"
+    },
+    {
+      "path": "assets/cad/part_008_025.npz",
+      "sha256": "80e127bac335ff6a672b4aebe5817bfcedd97f77e397b4b4237f891b9f67d12d"
+    },
+    {
+      "path": "assets/cad/part_008_026.npz",
+      "sha256": "5f65cc5e42131fe76be95f38125e7e62aee67173fa07ef15f32618856564d02e"
+    },
+    {
+      "path": "assets/cad/part_008_027.npz",
+      "sha256": "2ee656234faf553e0ecd76404bb7154943d83cc700519259739dd07a33d6b971"
+    },
+    {
+      "path": "assets/cad/part_008_028.npz",
+      "sha256": "e24dbf5177892ce4aede388450187f03cfd16929f02175cd9eee4e4a3c7caf22"
+    },
+    {
+      "path": "assets/cad/part_008_029.npz",
+      "sha256": "508287b4fd731238f438a139391eba25cde63b1d3439d6f9b21fffc2d4849c15"
+    },
+    {
+      "path": "assets/cad/part_008_030.npz",
+      "sha256": "bb922dd1d5b99db33398e859c9ef9c9e9cbc900f2cf4e50f991dd8d36ced1f89"
+    },
+    {
+      "path": "assets/cad/part_008_031.npz",
+      "sha256": "cfcafea61847ab09af5b8d68ee7da91a2864e2f2e172f20d6c4bc90fc74bb06d"
+    },
+    {
+      "path": "assets/cad/part_008_032.npz",
+      "sha256": "c319bc20cf1613af8f491fd70c5a526076937ba753ee5384ab266860e2571223"
+    },
+    {
+      "path": "assets/cad/part_010_000.npz",
+      "sha256": "0021f90927d1eed6f785eb79c924ac2c9b4e7807eba3716d34c9a85487072cd1"
+    },
+    {
+      "path": "assets/cad/part_010_001.npz",
+      "sha256": "a92ff55285e6dc717285bd284e328d342c0a58c4c15ecced8bd1b75931c1939b"
+    },
+    {
+      "path": "assets/cad/part_010_002.npz",
+      "sha256": "a92ff55285e6dc717285bd284e328d342c0a58c4c15ecced8bd1b75931c1939b"
+    },
+    {
+      "path": "assets/cad/part_010_003.npz",
+      "sha256": "a639ed463791a6264e86dfcd5f205cf90557a0d0d063df2c35f7127e4822d503"
+    },
+    {
+      "path": "assets/cad/part_010_004.npz",
+      "sha256": "4a59258bbeaa0305ed11859bf89e2a8a92da3961c2dde8afef24f15811c99216"
+    },
+    {
+      "path": "assets/cad/part_011_000.npz",
+      "sha256": "a76ea183d503cb4af429d48e8c6dba81c0b1f82cfae1de2181d37adb24ec618a"
+    },
+    {
+      "path": "assets/cad/part_012_000.npz",
+      "sha256": "a4910dfb832f0705ca054f576d39f9d9ad821221d8347ba0b0b8452b16552049"
+    },
+    {
+      "path": "assets/cad/part_013_000.npz",
+      "sha256": "55c4cb50942cca060c7017f09017b4ae1c745ec3c714be9c1c8e02f6ff54f342"
+    },
+    {
+      "path": "assets/cad/part_013_001.npz",
+      "sha256": "fb0e114d362b65a2a92c7f01ba5a74104eee1fa59a5b91be299d9356b31016ad"
+    },
+    {
+      "path": "assets/cad/part_013_002.npz",
+      "sha256": "f373fd414357df35d3ea9791e33eb3d63cd7bcdd40f946a64161baa4326604a2"
+    },
+    {
+      "path": "assets/cad/part_013_003.npz",
+      "sha256": "043c1702af28efbb5dbf5a6b875cac48e61a6fba735b939861ccbb48b12e11dc"
+    },
+    {
+      "path": "assets/cad/part_013_004.npz",
+      "sha256": "c429e0d8242455c154598f55fcf213bc2132bd319f83afe6a405cd9e93c0fd67"
+    },
+    {
+      "path": "assets/cad/part_013_005.npz",
+      "sha256": "bf93143bba0f31f63fbddfe90a651cdd34348efdc4fc27565f8a083d069647b2"
+    },
+    {
+      "path": "assets/cad/part_014_000.npz",
+      "sha256": "a16dfc50d2074f0967046084468f440f4f3c8386f2ab3522e5ee0957722bc766"
+    },
+    {
+      "path": "assets/cad/part_015_000.npz",
+      "sha256": "16763a322f47b5f35448fd3eeb2384b680a445e7fa9a206678800eeac1267acd"
+    },
+    {
+      "path": "assets/cad/part_015_001.npz",
+      "sha256": "e73dfeb37109efa00bd9390122db219a3be2414a6038c258eb4cc30bc72af426"
+    },
+    {
+      "path": "assets/cad/part_015_002.npz",
+      "sha256": "425bcd57af80f287b600d27549be32b48bc5f15e9cd4878e604dc25ee3b6db49"
+    },
+    {
+      "path": "assets/cad/part_015_003.npz",
+      "sha256": "7594cd575a599b36c1f310d820068f12b331b6d634c6e53b1814813accd54e7d"
+    },
+    {
+      "path": "assets/cad/part_015_004.npz",
+      "sha256": "c67ebaa6f44672610b01ed3d2e094072b1c73712d599774e5afd933ecbb1e78d"
+    },
+    {
+      "path": "assets/cad/part_015_005.npz",
+      "sha256": "b37608c7a9c710a5a720dfd43964aeb61f1995fbea702e135348aba7ab65ab65"
+    },
+    {
+      "path": "assets/cad/part_015_006.npz",
+      "sha256": "129110aa57f031ca53f20cf9ca5f2db0d67805df2c5f7d39b41db524a8133fc7"
+    },
+    {
+      "path": "assets/cad/part_015_007.npz",
+      "sha256": "59a13f510fc076e692436cc319bb78c1728c320bb609d066de2e97a5a8c95db6"
+    },
+    {
+      "path": "assets/cad/part_015_008.npz",
+      "sha256": "215ff12c739e2c5dc1fa2b9ed7ef4f5cd8a269faa90b48de1d6644545bb4de5d"
+    },
+    {
+      "path": "assets/cad/part_015_009.npz",
+      "sha256": "57550a1aee1a1d66da49eaac65235f3f6a23fc772750380e6c6cddca6275c453"
+    },
+    {
+      "path": "assets/cad/part_015_010.npz",
+      "sha256": "642be1a058df7a185e1c5e5e5e9846373224bf9863df5653fc179a247e4759d4"
+    },
+    {
+      "path": "assets/cad/part_015_011.npz",
+      "sha256": "91aabdd8869a24535ed9151f69bcc2067cc5245d82b04c76048ab83853d1971b"
+    },
+    {
+      "path": "assets/cad/part_015_012.npz",
+      "sha256": "3c305d69ec09b2621a4c68256f424a91fa2540ecf77f28ac6bc69d4f4062e5f5"
+    },
+    {
+      "path": "assets/cad/part_015_013.npz",
+      "sha256": "82a2957178dff9f4b58bdb1d8a86e5c8eac4ee4dcfcb4b800ee94cec928141ec"
+    },
+    {
+      "path": "assets/cad/part_015_014.npz",
+      "sha256": "43cae874b76b4a0453ceb1c0ec644331674c7a98f2ac7155d3c035c0de56e516"
+    },
+    {
+      "path": "assets/cad/part_015_015.npz",
+      "sha256": "1c97d87f58a4f371ebd3d9a2192d3969a27d1280d77e611aeaf8f6cc6151147d"
+    },
+    {
+      "path": "assets/cad/part_015_016.npz",
+      "sha256": "18dbd043b427f937c23e9d846c592b763f25c722e290ba3d296568d6504a58c7"
+    },
+    {
+      "path": "assets/cad/part_015_017.npz",
+      "sha256": "9cf6f05fa00964dba2d669617e7a224c7ffe7a5bb472e64d95916b1fb643b1c7"
+    },
+    {
+      "path": "assets/cad/part_015_018.npz",
+      "sha256": "bcc6380f84f38cbbbfb5fabeadd7532bfcd18eeb71b39f5156328bdf5b2f51ec"
+    },
+    {
+      "path": "assets/cad/part_015_019.npz",
+      "sha256": "555be7cdbf957c21cfe79f2e21f4180264d419ad66e576d3b44ab9bffde8c968"
+    },
+    {
+      "path": "assets/cad/part_015_020.npz",
+      "sha256": "192e644e0366bbe58b5ee2147c952ab21c39c0defdd30cd718e79cf887b78686"
+    },
+    {
+      "path": "assets/cad/part_015_021.npz",
+      "sha256": "04b9508876fa27051e50368f33bb82ae1d4ed1dfd262035392fe1430d68eec27"
+    },
+    {
+      "path": "assets/cad/part_015_022.npz",
+      "sha256": "4389c93247db3c07435605fb5c6fa95ce6621a15328b948cd0d643a83cc3af09"
+    },
+    {
+      "path": "assets/cad/part_015_023.npz",
+      "sha256": "87a8e0713ab6cabbb4096be6a53ff96b0d1fc0e8a029e147f6e669f6fe6dac5b"
+    },
+    {
+      "path": "assets/cad/part_015_024.npz",
+      "sha256": "47541a5d8918eee2d9768fd8d5abea25b02a007c5b877d3aa62bdde84033a1d3"
+    },
+    {
+      "path": "assets/cad/part_016_000.npz",
+      "sha256": "fb55548edd846d668e716a17c1cacf7971e63d006a1b0624d9e043ee12c516d7"
+    },
+    {
+      "path": "assets/cad/part_017_000.npz",
+      "sha256": "4ce4e0511f699f70696bee4f7e38d8150391bf27d5440f5508bd8bc679e9eb05"
+    },
+    {
+      "path": "assets/cad/part_018_000.npz",
+      "sha256": "16b6a94b73611fca192431de3e766ac405a2125cd676765014aeeb10f7cb651c"
+    },
+    {
+      "path": "assets/cad/part_019_000.npz",
+      "sha256": "3f811e1f4f399a4584bd142417626bafc1eaf2db5edc34d6ebf64a63758f47e1"
+    },
+    {
+      "path": "assets/cad/part_020_000.npz",
+      "sha256": "2d966c332b7bbd2eb72d06e7d51d34f0e73de7942ba48f8e5f6c14008118faed"
+    },
+    {
+      "path": "assets/cad/part_021_000.npz",
+      "sha256": "64e38c841ae90494c29380bacb4286ce793e01759fabad33b3f523e55745da34"
+    },
+    {
+      "path": "assets/cad/part_022_000.npz",
+      "sha256": "ad2406e87b40eac88eda2f31b246096d534fbbf08f17b74b4e70bb70bbfc7404"
+    },
+    {
+      "path": "assets/cad/part_023_000.npz",
+      "sha256": "3202fe639ca53b62e2a03f3a3b2def31d8ebf4c45ed16722ea74de7a5cbe8b0e"
+    },
+    {
+      "path": "assets/cad/part_024_000.npz",
+      "sha256": "30f5037ed8ddd4a4417716fe917456bb2cd5109c78e3b45c5184bc576964752b"
+    },
+    {
+      "path": "assets/cad/part_025_000.npz",
+      "sha256": "85bdcfc0c57b9ea2192a8bd959ea6e4bf38f56ab945c10a42c0c8c420d69a6c6"
+    },
+    {
+      "path": "assets/cad/part_026_000.npz",
+      "sha256": "da51be81bb564c24983be3bc46e25945806b08e645098d73cf3aa249a6ddcd24"
+    },
+    {
+      "path": "assets/cad/part_027_000.npz",
+      "sha256": "9290345b8e349ba187188445ecd21664f873710c2ba1d68b6be6355f144dad92"
+    },
+    {
+      "path": "assets/cad/part_028_000.npz",
+      "sha256": "3b4ffddc7866af5ed45c9c76c0354cea6bc860a179f33ad1847debda5ba3d4d2"
+    },
+    {
+      "path": "assets/cad/part_029_000.npz",
+      "sha256": "48cafa1dac16a41b26c9d4175aab3ad79a19d390ce7ee3f90114b352ede364f2"
+    },
+    {
+      "path": "assets/cad/part_030_000.npz",
+      "sha256": "28d136e2538d434150711e63f0bd6d131d097f45b1095039c65d997eb6414851"
+    },
+    {
+      "path": "assets/cad/part_031_000.npz",
+      "sha256": "58e22c996fcbe697e262f3260f3158606a2767c5be6ab232c8d70acfde1a4502"
+    },
+    {
+      "path": "assets/cad/part_032_000.npz",
+      "sha256": "7afb19bc335ea126f53f11034d5a64646bdf61909c93a25b971e21138b23eb3f"
+    },
+    {
+      "path": "assets/cad/part_033_000.npz",
+      "sha256": "0f8df2fd5814b49989fe9dbb2aeabf08792fe13dd7c4bf8dc57830578b35e8f3"
+    },
+    {
+      "path": "assets/cad/part_034_000.npz",
+      "sha256": "977a66dea5b3ebbceb1802a0295775b8ae1890ef829e8786a3252a319fc901d9"
+    },
+    {
+      "path": "assets/cad/part_035_000.npz",
+      "sha256": "d00d4185dcf2588762a74786c5d1e37ab83b4c6683e5912377824ec5daddf8c5"
+    },
+    {
+      "path": "assets/cad/part_036_000.npz",
+      "sha256": "9564b746bf85618e73a1c5366082c1529d6f13344eb706a7c46a40d2d5795995"
+    },
+    {
+      "path": "assets/cad/part_037_000.npz",
+      "sha256": "68366c37465094312fad81034f35425f12ee4e84d3111153148aa6f792450853"
+    },
+    {
+      "path": "assets/cad/part_038_000.npz",
+      "sha256": "2df86a21227b7b882170d32bbad7b6404cb1ebcf07b1bfd58a83a3ce5c8fc0af"
+    },
+    {
+      "path": "assets/cad/part_039_000.npz",
+      "sha256": "004838a581617f80a1bdab2c4c426b9f4de0665f3168b36495863bf77caf71d2"
+    },
+    {
+      "path": "assets/cad/part_040_000.npz",
+      "sha256": "0cc7bf795839a222656d77a0e29e2202520a3b5a89c8084bcbad9166e89b1677"
+    },
+    {
+      "path": "assets/cad/part_041_000.npz",
+      "sha256": "77f3e6bd1b8284672abaa65a92fc4a5d1f7bf8e450054142eee37124c8feefdf"
+    },
+    {
+      "path": "assets/cad/part_042_000.npz",
+      "sha256": "d19d56541a46d948124e73fc8126db5e686dfbbf369fec5493590979877bb307"
+    },
+    {
+      "path": "assets/cad/part_043_000.npz",
+      "sha256": "9ae819baa8070b309c23cd7d35b28c1f1ee0e91323ca82c1a8599e914022914a"
+    },
+    {
+      "path": "assets/cad/part_044_000.npz",
+      "sha256": "45a086c3a6445350fb82133590d62e4d0ed282713856a49eec973c6ca49445c8"
+    },
+    {
+      "path": "assets/cad/part_045_000.npz",
+      "sha256": "3822d62020342408330723ca9be8d2fec7e32e5031c52e967bef2d31ddd3447a"
+    },
+    {
+      "path": "assets/cad/part_046_000.npz",
+      "sha256": "eacfdb6a4fd94c188960b3428b9a506fe3698514ec34e9a4fa4f63be9c493892"
+    },
+    {
+      "path": "assets/cad/part_047_000.npz",
+      "sha256": "0caacf64af05816ab745597df6780ab0401e8f6cac6a1ca690f52de937707eca"
+    },
+    {
+      "path": "assets/cad/part_048_000.npz",
+      "sha256": "58d6075dd1f97cf6db6fb6b016c9e25bc2105619aab4eddeb385a286b62db083"
+    },
+    {
+      "path": "assets/cad/part_049_000.npz",
+      "sha256": "431b60e18d71e574b0b9df56804eab1bfabe10deb06edb28fd37fdc8ea38970f"
+    },
+    {
+      "path": "assets/cad/part_049_001.npz",
+      "sha256": "9fbc6218c337df7f872913465f2d5e7c79ab8a7f10052c7af29d9e1f31f31eab"
+    },
+    {
+      "path": "assets/cad/part_052_000.npz",
+      "sha256": "6bc977f70897427eb7dc43731002a720545fc181aee3ebfc1fd452bbb1225995"
+    },
+    {
+      "path": "assets/cad/part_053_000.npz",
+      "sha256": "7d92aaf93fa16cb23bac0b6b1cb716209e2dd38888ce015cdd14b8b5b7da5cbe"
+    },
+    {
+      "path": "assets/cad/part_054_000.npz",
+      "sha256": "4dc01c57d87d2138eb364cacc07fb4447c2111ba553d7f5802fa33bed1acbbe2"
+    },
+    {
+      "path": "assets/cad/part_055_000.npz",
+      "sha256": "3fb574f324c4ba41b8fe1ba4f8c34a1cb1949e81b9bd4abde1614383ed8291a6"
+    },
+    {
+      "path": "assets/cad/part_056_000.npz",
+      "sha256": "0ea019442e27bfe85883eb8c8c19cc042ad8211a96c3a068c52e429157f1bc6f"
+    },
+    {
+      "path": "assets/cad/part_057_000.npz",
+      "sha256": "7864d28fbabbf59c2cd893fe49d8bfdac842d56cdd88b6a503ed836334e69b86"
+    },
+    {
+      "path": "assets/cad/part_058_000.npz",
+      "sha256": "dda18ceeaaafbf7c92b5a343b1a4eeda6097857f67547f255bd872f5537b599f"
+    },
+    {
+      "path": "assets/cad/part_059_000.npz",
+      "sha256": "1ef2eeac0e4f6f321df1c29c8c37d096addd3323e8d06282dd5fc9b7a3ce6a10"
+    },
+    {
+      "path": "assets/cad/part_060_000.npz",
+      "sha256": "0da0939264f9ed95791c0412ced6b54fbdaf9ba53fab2ef1a2cc1e154ee4fd66"
+    },
+    {
+      "path": "assets/cad/part_061_000.npz",
+      "sha256": "d5acff74faaab5b28d135d7d429859fe8672c27b3bf8a7b00bbde3923e9a086a"
+    },
+    {
+      "path": "assets/cad/part_062_000.npz",
+      "sha256": "cf2da323394dfdf5fc898a62c8507e117f8d46e50bb45d21872d2ac270b191dc"
+    },
+    {
+      "path": "assets/cad/part_063_000.npz",
+      "sha256": "08b1c205ecc21e210216fb02a2a61d8c3e41e57bc0d8b97576aa5c8837d849dc"
+    },
+    {
+      "path": "assets/cad/part_064_000.npz",
+      "sha256": "f293dd0652bd2b0d13c621625f6831e0acad4fe031aa364f18d6921cacc23ab6"
+    },
+    {
+      "path": "assets/cad/part_065_000.npz",
+      "sha256": "9cb22bf7035aed733445099ea97d337fd0b5d330245648704fe1335d766eb246"
+    },
+    {
+      "path": "assets/cad/part_066_000.npz",
+      "sha256": "0aa162bd5e48e095e33f7596e0a4c1743a1a95337dd6fb0c9408edbfe85352e7"
+    },
+    {
+      "path": "assets/cad/part_067_000.npz",
+      "sha256": "812abc73d904bbfa24f820954077d525b001734e0d08883db7f0bcfbd49fbcce"
+    },
+    {
+      "path": "assets/cad/part_068_000.npz",
+      "sha256": "1e8b6b0cf7f6c94dbac7c0befa99860da0053d01288305135fc9a75fd31708c8"
+    },
+    {
+      "path": "assets/cad/part_069_000.npz",
+      "sha256": "e16e54ce9853947edc14e4b025154e89ab7832415f4e5163055390bd23a91317"
+    },
+    {
+      "path": "assets/cad/part_070_000.npz",
+      "sha256": "74f6e4759b7cea8c6620e5b926b966f6978466551144ed9cb54e83ad2ca652e0"
+    },
+    {
+      "path": "assets/cad/part_071_000.npz",
+      "sha256": "f8e60989a3b25e5b5938b3e5e472c71b8b8845ed99a52bf2535eb63206b638bf"
+    },
+    {
+      "path": "assets/cad/part_072_000.npz",
+      "sha256": "695c68f59955eacf00cda111acdf7f025837184ab5d773003d468983db6f60fa"
+    },
+    {
+      "path": "assets/cad/part_073_000.npz",
+      "sha256": "9d84e3e3cae9f0738916fd8001428cd16fd74de733cff514f537e9c2b31b914b"
+    },
+    {
+      "path": "assets/cad/part_074_000.npz",
+      "sha256": "f9fb2df84b160bff311d3c42c09ea287d34554c6ffcb17193ee38dd360fe648d"
+    },
+    {
+      "path": "assets/cad/part_075_000.npz",
+      "sha256": "2af93e98c38ce26d114427bf7252a6ee1663fe049df1bd690e8e80f770252e9a"
+    },
+    {
+      "path": "assets/cad/part_076_000.npz",
+      "sha256": "65094fabec7e224f109f6c28f8c01d73403cb723d62d9fbfbb1fb5d10d90fbec"
+    },
+    {
+      "path": "assets/cad/part_077_000.npz",
+      "sha256": "e831350d52f0cbe5c1f54fd0dd256d507d38a8583b84abb66f05632b457942cf"
+    },
+    {
+      "path": "assets/cad/part_078_000.npz",
+      "sha256": "e5ae61a3af5dd679946c1d4b87d58f65cbd18e1a4e71740a40bdebe29d462b41"
+    },
+    {
+      "path": "assets/cad/part_079_000.npz",
+      "sha256": "f4e22ffea52e0c9208b1092def7a79d5a455c1b74d70c0480922a335f6e0c762"
+    },
+    {
+      "path": "assets/cad/part_080_000.npz",
+      "sha256": "49369c993b0d47c76a0884b80b477022820591eedaca90c855725a5a3c259a53"
+    },
+    {
+      "path": "assets/cad/part_081_000.npz",
+      "sha256": "42a9f8ebf98c77fe4989f45a6cd621b0bb099fdacc5d0e74d3c38807f3a25269"
+    },
+    {
+      "path": "assets/cad/part_082_000.npz",
+      "sha256": "20207e23863093341525935f76a0bb2d2b59da3a3cd929f483bab59351287591"
+    },
+    {
+      "path": "assets/cad/part_083_000.npz",
+      "sha256": "4a7ec562428dbe0d737620b34ff7c3ba0ad6c9f32cf7b4b72eefb89c9754d9e9"
+    },
+    {
+      "path": "assets/cad/part_083_001.npz",
+      "sha256": "eb0fd78a281d60d8c1d4f7d94fd1989eb5bf530ad4ebf55007175b9b4129d7d7"
+    },
+    {
+      "path": "assets/cad/part_084_000.npz",
+      "sha256": "60259e0e0e661455c06b0f7ffde612d5e4c73cd99d4f250df440c2d0db59c44b"
+    },
+    {
+      "path": "assets/cad/part_084_001.npz",
+      "sha256": "47a0fc3cb3be598b910174331a5942473f02507096d02ef2138a8250990ed318"
+    },
+    {
+      "path": "assets/cad/part_084_002.npz",
+      "sha256": "507b5e10384e602f9452c4dd47dff4a112bd4435e9eb62ef557912e61819c82a"
+    },
+    {
+      "path": "assets/cad/part_084_003.npz",
+      "sha256": "a9a33e44a015bc12cf376510e4cecd5e762dc86ba5d7e7f06e7e4267308d08ba"
+    },
+    {
+      "path": "assets/cad/part_084_004.npz",
+      "sha256": "006cce07e2f5950f41400ee3e60cd0ccd1c5a5070a4e14364a73c51bbe5ae5a1"
+    },
+    {
+      "path": "assets/cad/part_084_005.npz",
+      "sha256": "d3cf725007dd73bdc04e68d01560eb1da6877e5c8008920cb92d4c55dc1b5c0b"
+    },
+    {
+      "path": "assets/cad/part_084_006.npz",
+      "sha256": "43daa74635aa9882838beec30af3e9224bf2304ab54e753e5b484306c0b5e609"
+    },
+    {
+      "path": "assets/cad/part_084_007.npz",
+      "sha256": "afc780dfdb2cb76a660b21031b3c5c66340176c231cc2c97ce9a21ca75fad705"
+    },
+    {
+      "path": "assets/cad/part_084_008.npz",
+      "sha256": "e24d7b941660a4767b2ab2beb43f315ab89615c22bbfc839ae8aaaae478ae35c"
+    },
+    {
+      "path": "assets/cad/part_085_000.npz",
+      "sha256": "b356a98f310fb74393b7f0ca1b7da5a930a4c952ec1c3181edeb67f06faec4d0"
+    },
+    {
+      "path": "assets/cad/part_086_000.npz",
+      "sha256": "6fea503513181add1bb789d68d6f6044a526b41bd6108e155df9be3c0fc4ac7d"
+    },
+    {
+      "path": "assets/cad/part_087_000.npz",
+      "sha256": "b507ea6981ca861edea8206f7b41631290b64b723472163b83ed6574dd49863f"
+    },
+    {
+      "path": "assets/cad/part_087_001.npz",
+      "sha256": "5f80bf9f4dd81acf5e3528a13fccb5791230f41714d40189669b756429c59766"
+    },
+    {
+      "path": "assets/cad/part_087_002.npz",
+      "sha256": "57946712ab9751cd05bdb65fcaf624f63dbb3ec09fec5df264420c2b255f1a11"
+    },
+    {
+      "path": "assets/cad/part_089_000.npz",
+      "sha256": "45a9821f478a931b52f1208d221f167ed770c38fb9f5049ececcff25aa036331"
+    },
+    {
+      "path": "assets/cad/part_090_000.npz",
+      "sha256": "cb32f95079c58bf80ccdde2456ce0ee5d35f7c57fb8bdd2d6def50360dc30c09"
+    },
+    {
+      "path": "assets/cad/part_090_001.npz",
+      "sha256": "079036882a92fc57dc55d0b94bab7f995e72ea7198a70606a3f3035c5c2fcdb3"
+    },
+    {
+      "path": "assets/cad/part_090_002.npz",
+      "sha256": "28b284d103f741ccde4e40724c2e3d3d3717291b2782a1d9468f1895ccbe435e"
+    },
+    {
+      "path": "assets/cad/part_097_000.npz",
+      "sha256": "58625d16bf6d62cd8ef9de86142f9419521a59dfdaba809e3e698916cba242fa"
+    },
+    {
+      "path": "assets/cad/part_098_000.npz",
+      "sha256": "7740c03b335a81b3e8ea8f772b4fe4f8ae49ba833039f68d0db15d9f0bd9f5ce"
+    },
+    {
+      "path": "assets/cad/part_099_000.npz",
+      "sha256": "899a494e33b8f814d9a3f5ce9e5da7da2fe9283f5ec94dd65d21e014987d72be"
+    },
+    {
+      "path": "assets/cad/part_099_001.npz",
+      "sha256": "444963c7194c81fd6487b1a18a5c2ae31480f25c8e8d93c8222d8a5906ba0fd5"
+    },
+    {
+      "path": "assets/cad/part_099_002.npz",
+      "sha256": "749f96a5187a3a857365e342e73c0a171497f675e14dc7876b9bdb62d0c10bf7"
+    },
+    {
+      "path": "assets/cad/part_099_003.npz",
+      "sha256": "a508abc3a6bc137ed8860dc01132e1a53fc27dc9dfb849ffe18dd677a4e249b5"
+    },
+    {
+      "path": "assets/cad/part_099_004.npz",
+      "sha256": "044f4cf4436b1a6db8a4f72d9f3762fea1daf2e3fcc4d369375d24d40361a49a"
+    },
+    {
+      "path": "assets/cad/part_099_005.npz",
+      "sha256": "753cf7a16e48f45d20da2b177187fd571ccc0beec9d44fc83de13c18069c697d"
+    },
+    {
+      "path": "assets/cad/part_099_006.npz",
+      "sha256": "4b6701139bc28c427779b6ce4968bdf03f2b5e47ea133a433b3e0f3068a59da3"
+    },
+    {
+      "path": "assets/cad/part_099_007.npz",
+      "sha256": "03a76298904fe930a02bd975d26d838682c899221857660594a3c8361dc357c0"
+    },
+    {
+      "path": "assets/cad/part_099_008.npz",
+      "sha256": "e596b500fe24188dad56ad3785401526b5c4a53b5214fdfdea2762abd314d57b"
+    },
+    {
+      "path": "assets/cad/part_099_009.npz",
+      "sha256": "aaad1242748fb4b60a7f077ec3bf52427f65ab3d17cfbaf860a3794dc1a68548"
+    },
+    {
+      "path": "assets/cad/part_099_010.npz",
+      "sha256": "7cb2f397c1aa9a3ebfc9ed432f9a721a7635c8a4257340adbb3c3af98e862a43"
+    },
+    {
+      "path": "assets/cad/part_099_011.npz",
+      "sha256": "cdfeca2bbebf205bd9563fcecb1408978dc49c1d4e349ba225c6e07848874ef4"
+    },
+    {
+      "path": "assets/cad/part_099_012.npz",
+      "sha256": "28cbaa66112815f51bf2f7636b59c4f71038e7f3aa48b21d388567f7003833a9"
+    },
+    {
+      "path": "assets/cad/part_099_013.npz",
+      "sha256": "890986e0920c95f933f1311bd8dd507c112c3bf6c33949ca53871d5284effff5"
+    },
+    {
+      "path": "assets/cad/part_099_014.npz",
+      "sha256": "ed954247f11d690e1cc49c80366d08aa3868ee0e77754fb0e9e0b3fdaf8b7e64"
+    },
+    {
+      "path": "assets/cad/part_099_015.npz",
+      "sha256": "015b67a88afd328c3575466386a3a7ee20812d4a0ea8826dd89265abfaeb91b6"
+    },
+    {
+      "path": "assets/cad/part_099_016.npz",
+      "sha256": "072b4f4705aa705d31194e16007fc3688ed4569be8abb0c5e1d97a66ce81e4c5"
+    },
+    {
+      "path": "assets/cad/part_099_017.npz",
+      "sha256": "33698a4960d761a5a1a027fbfc06a5297bc054276c4ba7f7c5e33c08eea0d6bc"
+    },
+    {
+      "path": "assets/cad/part_099_018.npz",
+      "sha256": "67dcd8265551b7741f7721922a32fea26ceca3bfc2023a1ae9252217a6471dad"
+    },
+    {
+      "path": "assets/cad/part_099_019.npz",
+      "sha256": "723908279029ba29b5a2493fbb36fe7f5a767d8abc248df95a6bbd0d8f73fe41"
+    },
+    {
+      "path": "assets/cad/part_099_020.npz",
+      "sha256": "6ae75776eb70677ccffef7137445a5d42baf7b3472dff0befdf16cb323c7fbb4"
+    },
+    {
+      "path": "assets/cad/part_099_021.npz",
+      "sha256": "aff787da0170aba4ac5ed1b06a060f61a6e855e36f904aba456ab49916ed29aa"
+    },
+    {
+      "path": "assets/cad/part_099_022.npz",
+      "sha256": "ae160e3ae7121dbf7a2cb4291406e932fc102029531d5bbdfd8207912739b06c"
+    },
+    {
+      "path": "assets/cad/part_099_023.npz",
+      "sha256": "f795f37c03900d0b8111a6de9aff8b9c74df41768192d2738cc3c11bd251edae"
+    },
+    {
+      "path": "assets/cad/part_099_024.npz",
+      "sha256": "3de246530c793d3afa503ac9772a7d95821a0ab7ec3079100112d801920ae283"
+    },
+    {
+      "path": "assets/cad/part_099_025.npz",
+      "sha256": "85f79d72f1562152994264d3d4df0732b74a0aa10d4b852d224bb488eeecbe12"
+    },
+    {
+      "path": "assets/cad/part_099_026.npz",
+      "sha256": "40a592ec8d30794a83a08103ae9e7d2fefa086c065129e7cfd21f6c27ba8e1c8"
+    },
+    {
+      "path": "assets/cad/part_099_027.npz",
+      "sha256": "5c07738162003709ba3b3050790eb90d190470a59d5e1da76f49466e4073c452"
+    },
+    {
+      "path": "assets/cad/part_099_028.npz",
+      "sha256": "00469fa2fc79527ed37e23a6cc10849a904822781a9d4539fc1af2e30409e2d8"
+    },
+    {
+      "path": "assets/cad/part_099_029.npz",
+      "sha256": "8c083b770568ed576c9d3a43182d57ea0ad12d21ca9115d33712254900f288ad"
+    },
+    {
+      "path": "assets/cad/part_099_030.npz",
+      "sha256": "9a5475ff209d1441d0ead0d90dcd5ec62b2498dec5262c40cd3df0ef51b110df"
+    },
+    {
+      "path": "assets/cad/part_099_031.npz",
+      "sha256": "189d2a2539b9899ce6f9f222781386bc6325b5d9b5efef4ff9de53de5dab48f7"
+    },
+    {
+      "path": "assets/cad/part_099_032.npz",
+      "sha256": "8dbb2c21839b95b412c0ded4e8c4d2791fc3660992012c11db73f48632ed35b1"
+    },
+    {
+      "path": "assets/cad/part_099_033.npz",
+      "sha256": "33a3cf13d5fb5c07ed935f8e00803826122ce10a17062949b842012f521d83cd"
+    },
+    {
+      "path": "assets/cad/part_099_034.npz",
+      "sha256": "685779bcaacebc3f5dac34305225679fbd5fb169efce54772ef95f3b5609fb7b"
+    },
+    {
+      "path": "assets/cad/part_099_035.npz",
+      "sha256": "76bbf17029c874899ac55c9f4cda915ec059dc65a8baa4b4aea74874f908bc1b"
+    },
+    {
+      "path": "assets/cad/part_099_036.npz",
+      "sha256": "74942cbac51bab4446547ba25bbd7d0d61d050ed2ff19f49659895211b3e9964"
+    },
+    {
+      "path": "assets/cad/part_099_037.npz",
+      "sha256": "77c6dd6f078d185d6e34b348e77bb38af76d6c663346829544b881efef4f3fe1"
+    },
+    {
+      "path": "assets/cad/part_099_038.npz",
+      "sha256": "9ec0e0ca99dfa2ac6a7d0d62138418fe94e04fcc3dfb00b55ac493b12d6cf137"
+    },
+    {
+      "path": "assets/cad/part_099_039.npz",
+      "sha256": "d04519f2a53abb665306c9322ad31fef122e6e355f7f84f3291f59ed6f17a1b1"
+    },
+    {
+      "path": "assets/cad/part_099_040.npz",
+      "sha256": "9c4956021dc8d3f68f080704aed9acd7c67c17853fdcc373f394fd212bcb8df2"
+    },
+    {
+      "path": "assets/cad/part_099_041.npz",
+      "sha256": "daaacbd47aa9341dd55afba38399afd1d459c1340524cd9176a493843d22ea56"
+    },
+    {
+      "path": "assets/cad/part_099_042.npz",
+      "sha256": "4bc005b0767976b88691a097271659ec506e342e9d4c05442ba8c0d22b2717ee"
+    },
+    {
+      "path": "assets/cad/part_099_043.npz",
+      "sha256": "f8255087fc5a19fdc2cfce5e0ed55918d5ba718679837207cbc508ee8d536c5c"
+    },
+    {
+      "path": "assets/cad/part_099_044.npz",
+      "sha256": "9cb6b3e0696b8c003ecea8ae20689de2d3650fa9d6e4ff574c4a13eab4b8cb04"
+    },
+    {
+      "path": "assets/cad/part_099_045.npz",
+      "sha256": "be174feff3b7a00067713f007be94a15b1fa33b234d1ba20b2a1f145361c2d47"
+    },
+    {
+      "path": "assets/cad/part_099_046.npz",
+      "sha256": "c971d41e454d95867de753ff0880162f025d269c1ac4b845c3c7b6fa04425ca5"
+    },
+    {
+      "path": "assets/cad/part_099_047.npz",
+      "sha256": "297c647c952cdb9a2278b83aec83b84377c1b44929693d42d0150f5e089dfcaf"
+    },
+    {
+      "path": "assets/cad/part_099_048.npz",
+      "sha256": "3b3400356620201e21faaf81fcaf8a353a654738ff9d25ddf1b9147b48f8335c"
+    },
+    {
+      "path": "assets/cad/part_099_049.npz",
+      "sha256": "df3088cca4895f28e173eeac9aaf02a51bf1f69b865eaa01ef59af3a6e41e6b7"
+    },
+    {
+      "path": "assets/cad/part_099_050.npz",
+      "sha256": "a5ee56a20e5c6b583005c8aa4e8ac43c554db567d0b0605177ab52df8ac9a3e3"
+    },
+    {
+      "path": "assets/cad/part_099_051.npz",
+      "sha256": "f9a03c809dc6290e7711f8330f24971e2f5fbd9964dfb4d67a92e415a5d7bde0"
+    },
+    {
+      "path": "assets/cad/part_099_052.npz",
+      "sha256": "f38d42982b86b9dca5475c74abb8c563b95d606f4d1e4eccee02523220f32e17"
+    },
+    {
+      "path": "assets/cad/part_099_053.npz",
+      "sha256": "06d1368ebb575710a5c736c06a0b431ceed15fb0bda08bcef7a60747cda59c71"
+    },
+    {
+      "path": "assets/cad/part_099_054.npz",
+      "sha256": "e8e03fb6dac41d67ab89d4dd0bb7428191aae0a2d9dc9da2e24f9a4bf619fb85"
+    },
+    {
+      "path": "assets/cad/part_099_055.npz",
+      "sha256": "6acfe858447115272f763731eb4f21ce4654451850eb5a71c3977b1a3477432a"
+    },
+    {
+      "path": "assets/cad/part_099_056.npz",
+      "sha256": "f5b648c809f8924cfb71e9db7243a1714dbedc74f0b443261c473079aef3fc59"
+    },
+    {
+      "path": "assets/cad/part_099_057.npz",
+      "sha256": "7134914205831b5a5d7ba9dac17319bbb9fb6849d20cd259fde09d192384e162"
+    },
+    {
+      "path": "assets/cad/part_099_058.npz",
+      "sha256": "c718990a00f96fab59598d1d3afadb91e52812f606c0e40a0da71a8ab200505f"
+    },
+    {
+      "path": "assets/cad/part_099_059.npz",
+      "sha256": "d2b2c4557a084d080c6416ae4115ccb636909fe04bdc9c0ecd359950f41a34ce"
+    },
+    {
+      "path": "assets/cad/part_099_060.npz",
+      "sha256": "da1856ee415b0cfb4e5000bf04c275c76e398fc415b9b56d597a816f46160172"
+    },
+    {
+      "path": "assets/cad/part_099_061.npz",
+      "sha256": "05abbab954465c66b68241849e46ef7edc43e0f157cd2e18b57c53f356b0d7cb"
+    },
+    {
+      "path": "assets/cad/part_099_062.npz",
+      "sha256": "ecd34fcb7425b546ffe66cb0c5d2d0e91ddf0f2b6d7d8ac1bbd890572dc98a5f"
+    },
+    {
+      "path": "assets/cad/part_099_063.npz",
+      "sha256": "b5358126b0f670ea6220fa2b13048e1747551da7eca37660e214ff2ead560941"
+    },
+    {
+      "path": "assets/cad/part_099_064.npz",
+      "sha256": "d6489e32f175d8b729d85fa346fedbfbf64363a53676b48d9569cea0e692084e"
+    },
+    {
+      "path": "assets/cad/part_099_065.npz",
+      "sha256": "ed63af53c8ebd9050a2bf334b553e3a67a706c78e5a1eca60202bc63c84095ec"
+    },
+    {
+      "path": "assets/cad/part_099_066.npz",
+      "sha256": "dfd6622a962f06a1683404c7ea2ff034ef6b02edada0c63d85c1d78373bf8bdd"
+    },
+    {
+      "path": "assets/cad/part_099_067.npz",
+      "sha256": "bde62d2bec79c705ce52076fb34f83a36972732410fca608ff190d6007bed97a"
+    },
+    {
+      "path": "assets/cad/part_099_068.npz",
+      "sha256": "992a6532ef413ddead377acb457d974c2b7a8363f797ffbb60b214963d9ad534"
+    },
+    {
+      "path": "assets/cad/part_099_069.npz",
+      "sha256": "0df3e0b5d8ac359cfa24ae84b15681eb4ff03ddc76c7585a8d24dda94449a10c"
+    },
+    {
+      "path": "assets/cad/part_099_070.npz",
+      "sha256": "abd6a1be147683e772263c151e095c15e074df7212856ddd7d33f8667f3a5c18"
+    },
+    {
+      "path": "assets/cad/part_099_071.npz",
+      "sha256": "8111e053aeb6057134f8549c00e782c3f9bd3e62b5451bf24e878e4b04b759d8"
+    },
+    {
+      "path": "assets/cad/part_099_072.npz",
+      "sha256": "c613602b05d1c11d5267a0f109427ce06ed3227c7e102f1ff220d0c367cf3088"
+    },
+    {
+      "path": "assets/cad/part_099_073.npz",
+      "sha256": "cb934db106f8698334fabef7cf4afe889a63b09967450eb178c02030ce26eeaa"
+    },
+    {
+      "path": "assets/cad/part_099_074.npz",
+      "sha256": "50eb1ed375486783dafc36889adcab0aa954d1205766a03aaa72ae2b0a66833b"
+    },
+    {
+      "path": "assets/cad/part_099_075.npz",
+      "sha256": "12a5373ea99e561f971287159f7b240dfe9fdad673622ebde29aa888bba240d7"
+    },
+    {
+      "path": "assets/cad/part_099_076.npz",
+      "sha256": "e83ff726ca93705ed9ffd5a8d4fffc8566eb35665fb3f9966c94396d505e9f93"
+    },
+    {
+      "path": "assets/cad/part_099_077.npz",
+      "sha256": "689f353f6d1ba1b1025d3f15b855b7438168e21dd88d2b66f0030df44d57f49b"
+    },
+    {
+      "path": "assets/cad/part_099_078.npz",
+      "sha256": "246d6796a26af58ac50e07b5cfb872b80d21cc45046bd68e17cced8284218217"
+    },
+    {
+      "path": "assets/cad/part_099_079.npz",
+      "sha256": "5106d95d42df01f366ad277b6db3627787f262f30fe93a8c92be50e23791a139"
+    },
+    {
+      "path": "assets/cad/part_099_080.npz",
+      "sha256": "b2fde1858eaf40a632382645c2011fefb8968b0a33e2ad0fa4e30761de6734c2"
+    },
+    {
+      "path": "assets/cad/part_099_081.npz",
+      "sha256": "8df09dedb17bbfb7af637e3e72a55474114d38b68ee16225e53f9c0707a716b3"
+    },
+    {
+      "path": "assets/cad/part_099_082.npz",
+      "sha256": "059f613ab1a9b9680e53edb509ec9fa4432c2dfae11c6dd0ea1bcaa1dcec0131"
+    },
+    {
+      "path": "assets/cad/part_099_083.npz",
+      "sha256": "d2f501c10cbfcc83204cf9de519003a5d25c95e58fb463e05e5ea2fb265f4be1"
+    },
+    {
+      "path": "assets/cad/part_099_084.npz",
+      "sha256": "dfeff874ced5d02b1d6f9fde0830bb4505620e86427ba6726ab88c1820ad2454"
+    },
+    {
+      "path": "assets/cad/part_099_085.npz",
+      "sha256": "35b0227551d7532abd0e9f7ef33a8fc8e77e5b01d330bc0c6d987a1aa64b8344"
+    },
+    {
+      "path": "assets/cad/part_099_086.npz",
+      "sha256": "a4f1d1c9cd2e1d37d9caed77b9f79eee86c67c8e4ee15d7e057a9a2b619ba3ec"
+    },
+    {
+      "path": "assets/cad/part_099_087.npz",
+      "sha256": "b16cab519362b3a5a0c4804f23e00840438ea8ae53ef4fc3c4255d74eee29b41"
+    },
+    {
+      "path": "assets/cad/part_099_088.npz",
+      "sha256": "45a88ef4c768b1d0f2d0d2da155fd3df248c2375f17b3f66543ec21fdf226b3b"
+    },
+    {
+      "path": "assets/cad/part_099_089.npz",
+      "sha256": "33c0cca4a5abccc8efad3b59a43ec34d0c30dcf156cff3372941d7e162912914"
+    },
+    {
+      "path": "assets/cad/part_099_090.npz",
+      "sha256": "4c0c6bde227542a4163ac6d8fb2ab5ed35df7e78bb9e9975b8a2b5a45bb59c71"
+    },
+    {
+      "path": "assets/cad/part_099_091.npz",
+      "sha256": "5a0707913999ba3a0f95d3e95d71534303208d01b5dff76f07c25bf2d6b728e3"
+    },
+    {
+      "path": "assets/cad/part_099_092.npz",
+      "sha256": "4c65dba82e320bf30a61adce62cbfd06f04cbdae531a4265c5be468ebae68983"
+    },
+    {
+      "path": "assets/cad/part_099_093.npz",
+      "sha256": "799982d56e475bc52937f17b59d648c46a4f84ef29120937b70d687cb7b3b552"
+    },
+    {
+      "path": "assets/cad/part_099_094.npz",
+      "sha256": "2b7e98ad9c323ffcb3d1265daf15913ac28ebde1e72626f4f8de1164355be911"
+    },
+    {
+      "path": "assets/cad/part_099_095.npz",
+      "sha256": "33f5ecde327c7b33a445fcd686356220dff97d5454439f614519dc265b41adf6"
+    },
+    {
+      "path": "assets/cad/part_099_096.npz",
+      "sha256": "ef421435eb6c76203a27ce4810173310963bd02cfcde69d697f974975ebd6b9b"
+    },
+    {
+      "path": "assets/cad/part_099_097.npz",
+      "sha256": "d5e283da0cd7baee8681779e31f9d42bee4fe4ae6293f32c2994e22fa7386f70"
+    },
+    {
+      "path": "assets/cad/part_099_098.npz",
+      "sha256": "b8df5316ac27b12f44bfb0c5cdee37ea87a038404cad5f376764981fbc5584c0"
+    },
+    {
+      "path": "assets/cad/part_099_099.npz",
+      "sha256": "f0899a847c72cc815e52a6b22d2367f5e7413c8a6191a4af48b35b631b44ec71"
+    },
+    {
+      "path": "assets/cad/part_099_100.npz",
+      "sha256": "35d82d83434c429948ceaba0ef9896c433a0e9ddff1e62854e03e65af1aeca82"
+    },
+    {
+      "path": "assets/cad/part_099_101.npz",
+      "sha256": "ed99df1670e898d2c399ac8cb8a571e61ad7de027e2b15bc5779183c90b0db08"
+    },
+    {
+      "path": "assets/cad/part_099_102.npz",
+      "sha256": "db351cdb7ffc33d0781bb40771f046ddce3ae39ed4cbc4abb8a23870e2146bcf"
+    },
+    {
+      "path": "assets/cad/part_099_103.npz",
+      "sha256": "3711aa6b2e3754fec19fb097268d15f3dea3e071290fd1324841b9acde45fb2f"
+    },
+    {
+      "path": "assets/cad/part_099_104.npz",
+      "sha256": "749322abc368ca9b2116c5c60d8f181ed29aa93a899c20136d206ce847c836f2"
+    },
+    {
+      "path": "assets/cad/part_099_105.npz",
+      "sha256": "364046102e9e4aaef9a42976139a98834a3f7b43f7b656001160f5d337890a6e"
+    },
+    {
+      "path": "assets/cad/part_099_106.npz",
+      "sha256": "674d6457840ee7cb9dad86d6d44f2a1258866fd6f79f92ade5dc187b2b6ba085"
+    },
+    {
+      "path": "assets/cad/part_099_107.npz",
+      "sha256": "f0133639b721a7fb56c1f7ef7ef1802f8f6fd55a6733cbc8268b32476023b2da"
+    },
+    {
+      "path": "assets/cad/part_099_108.npz",
+      "sha256": "1561900cdf047b1ddb3a7290a9397dbadefe8d3fd3f76c06feafe532c3099d87"
+    },
+    {
+      "path": "assets/cad/part_099_109.npz",
+      "sha256": "f6e84ac97dfd4323de686be766cb6cb711abf07723635d64046843ca1fa315ed"
+    },
+    {
+      "path": "assets/cad/part_099_110.npz",
+      "sha256": "d8e3e23e2db6329ea84d5f266ecd79ed42dec6a7df6787870b0b32929477c138"
+    },
+    {
+      "path": "assets/cad/part_099_111.npz",
+      "sha256": "941ea63445597b508bcb02195ade5e16c088472026e8474d3b46e2b53a80ac89"
+    },
+    {
+      "path": "assets/cad/part_099_112.npz",
+      "sha256": "2a251d769fbc658b35df72bbf7466ce88c3b87a806408d6826e2be649ff63d7e"
+    },
+    {
+      "path": "assets/cad/part_099_113.npz",
+      "sha256": "c7558437e35bd1a90eaeff7d2f0e8a4eb110e57a7633e049154fd4d14b77f15e"
+    },
+    {
+      "path": "assets/cad/part_099_114.npz",
+      "sha256": "277214799e2e8fe53852ace33d9a3b39d9e7eff747a8eb8eb197811644c48aec"
+    },
+    {
+      "path": "assets/cad/part_099_115.npz",
+      "sha256": "21aded72d8e5f67810b9e6030a067e02787663153d2d96a2bd485391dbd5c528"
+    },
+    {
+      "path": "assets/cad/part_099_116.npz",
+      "sha256": "0f9a37e010be5889643feeeab7c43025dc85fac06a984dc2f4028356c9ea7a32"
+    },
+    {
+      "path": "assets/cad/part_099_117.npz",
+      "sha256": "e304144fcf511798e4fa3151e15dc29948ab001b375917c72d4e1f7bda899092"
+    },
+    {
+      "path": "assets/cad/part_099_118.npz",
+      "sha256": "ff52a9da10e399a5b0b446691b6d91eacd3849e36a22f0b0b0595e3fcd985089"
+    },
+    {
+      "path": "assets/cad/part_099_119.npz",
+      "sha256": "0add7f9287c25e2785b2466b8c6cdc719211ead745da7ebf4df03a33fd5c0647"
+    },
+    {
+      "path": "assets/cad/part_099_120.npz",
+      "sha256": "d5af62de883d48191455db9c94d9ce179619e111b591ffacb9584071371684aa"
+    },
+    {
+      "path": "assets/cad/part_099_121.npz",
+      "sha256": "657e4c12cce1e135caabfde87490a4d13035cc89ae52890d2dd99eb34a4ced4e"
+    },
+    {
+      "path": "assets/cad/part_099_122.npz",
+      "sha256": "46ca23fb8128ea46cd4979b8dfc2e65c465676e5c9be6f4fe936c50465a9d4e1"
+    },
+    {
+      "path": "assets/cad/part_099_123.npz",
+      "sha256": "d9c4b30e6e026220b4de8b084a706949eb35ca283071185590d09b1938a0dbd1"
+    },
+    {
+      "path": "assets/cad/part_099_124.npz",
+      "sha256": "2b581df0dbde32de8951ab008dc38c4e1342c6cfc7cac24cd05cfdb6e2691e55"
+    },
+    {
+      "path": "assets/cad/part_099_125.npz",
+      "sha256": "9e1c4909e7333da1097511f02f47e052d6c10e535f9a954468e6b7d8219ecdde"
+    },
+    {
+      "path": "assets/cad/part_099_126.npz",
+      "sha256": "f357610cf41813b96458be91825b97498e768b75b2bbe7d75eb8cd5323793911"
+    },
+    {
+      "path": "assets/cad/part_099_127.npz",
+      "sha256": "f927181183873e04799f8df652ee781a03f9ed20b6b27e7357fdb9756efcaa31"
+    },
+    {
+      "path": "assets/cad/part_099_128.npz",
+      "sha256": "216def7b933327e3b1e834faf279a61859bc2b5335285b0bd35ad7b345bb924d"
+    },
+    {
+      "path": "assets/cad/part_099_129.npz",
+      "sha256": "31ab121307b552166c60add08ad8f507defd187b159c76e85bb623d2c46dc56f"
+    },
+    {
+      "path": "assets/cad/part_099_130.npz",
+      "sha256": "053fe612a74abe7d7c18f57fdbe0fdb8ff1fb2cff6970fe627c6fe216b0812c4"
+    },
+    {
+      "path": "assets/cad/part_099_131.npz",
+      "sha256": "06d8980a42cca1eda4c5cac55105a1123e79006236f8e8d58606958bacabf6f5"
+    },
+    {
+      "path": "assets/cad/part_099_132.npz",
+      "sha256": "a4fd184152d26079204edcc03df461553ec57ecc982bfab6d8195e8fdd2c62fa"
+    },
+    {
+      "path": "assets/cad/part_099_133.npz",
+      "sha256": "c92afc209c2a0dc6172c1828a2af461a656a3f6e93f50c67e1caee355aca5fbe"
+    },
+    {
+      "path": "assets/cad/part_099_134.npz",
+      "sha256": "0aa3c8c9275bf5ca5c05c11cedb9eff9497f46134ee0a02494301dd4969519ca"
+    },
+    {
+      "path": "assets/cad/part_099_135.npz",
+      "sha256": "ded7a207f9bdc2c237871edcdb7ac44642a41d5b43d17d482b7e5836035701b5"
+    },
+    {
+      "path": "assets/cad/part_099_136.npz",
+      "sha256": "434716e0d6a6810ca5e481ae2fe25e112663f1d1f9ac07d18b4f40c1351e5cbc"
+    },
+    {
+      "path": "assets/cad/part_099_137.npz",
+      "sha256": "310db38a761b1f678de980674702afa7d65ebcf4c37c02bf0c5a75b4fc73b976"
+    },
+    {
+      "path": "assets/cad/part_099_138.npz",
+      "sha256": "7b1339d2f1bc6ad12b3d55da4d970ef12d34c89ed010a0de962c971b7c09a952"
+    },
+    {
+      "path": "assets/cad/part_099_139.npz",
+      "sha256": "d2fe69dadc8534aa1491ba724bab2b66ab89e930b0e92d0b70644a4c31502e08"
+    },
+    {
+      "path": "assets/cad/part_099_140.npz",
+      "sha256": "2420b95a8e5e15588080a4b29d789dd8ef275b39b47b0e333628dd9d398fee2d"
+    },
+    {
+      "path": "assets/cad/part_099_141.npz",
+      "sha256": "ee869630746f417f284ace2b80c16176e31ea9860ca4d41f34c718ab5e18e279"
+    },
+    {
+      "path": "assets/cad/part_099_142.npz",
+      "sha256": "00585dcf5b0908b846660e322a809a8a32a9c45bb773cf3d9f59aac4583abd91"
+    },
+    {
+      "path": "assets/cad/part_099_143.npz",
+      "sha256": "f7bed8e7d1be8997552849ae22cc828d231be2516cd6a1d84d4023aecdebbb24"
+    },
+    {
+      "path": "assets/cad/part_099_144.npz",
+      "sha256": "fb3ed9c60e9644c38746d1d55b8c77528abf74e1164531e1f23cf45f1cdea022"
+    },
+    {
+      "path": "assets/cad/part_099_145.npz",
+      "sha256": "1e58271e510ac555b783f1032545cb0ea05d3109a02023b4be16025530bf5aef"
+    },
+    {
+      "path": "assets/cad/part_099_146.npz",
+      "sha256": "062724e76c5eb84d445a5e9ed8423b27387dafc98b6f8951f5550388c39a6637"
+    },
+    {
+      "path": "assets/cad/part_099_147.npz",
+      "sha256": "7cd7672c6e8e482da617cc14588eb4d597f2fbe0711f0c7d32b17247b8e2a1d5"
+    },
+    {
+      "path": "assets/cad/part_099_148.npz",
+      "sha256": "2730e5faf082b316f18e685ecb30f58ac92a34772637ef9f5a7a209b0d656df6"
+    },
+    {
+      "path": "assets/cad/part_099_149.npz",
+      "sha256": "e5b83463906dba6a3736b0012daba5d93b25c0a51c4b6e8bd35531bb8ecdb558"
+    },
+    {
+      "path": "assets/cad/part_099_150.npz",
+      "sha256": "e5b901372cde69fe88b4c530526286eec6dfef5800c5b962782f2e0fb45725fa"
+    },
+    {
+      "path": "assets/cad/part_099_151.npz",
+      "sha256": "012531d8e041397a7b9ee5803e7c26a4bb72d599e0bdd2a5a5554addeca6f621"
+    },
+    {
+      "path": "assets/cad/part_099_152.npz",
+      "sha256": "636d5079d66a950cc09e88f6333f1ff1b39f461f97ef3949d43b64b10ac3dd9d"
+    },
+    {
+      "path": "assets/cad/part_099_153.npz",
+      "sha256": "8870ff48178e71dc68a9fe0832ebc833a99778695d355b39a75b67b3227b4c2e"
+    },
+    {
+      "path": "assets/cad/part_099_154.npz",
+      "sha256": "c7875560b6737e4c7a275fdeb1960de8597e2a4afbdd6286838b927285fa5d5c"
+    },
+    {
+      "path": "assets/cad/part_099_155.npz",
+      "sha256": "de0509623c57af96807b6847594f9101f41e222ec904dff9221faa76ccda16ca"
+    },
+    {
+      "path": "assets/cad/part_099_156.npz",
+      "sha256": "5aa3528176cbd3df27cd53d529b534fc1a995f6055227380efbb72d236578a06"
+    },
+    {
+      "path": "assets/cad/part_099_157.npz",
+      "sha256": "f2c0c650235c20b880f2cc364c421c7e2928505ab3e141e9cc7d702ea82a551c"
+    },
+    {
+      "path": "assets/cad/part_099_158.npz",
+      "sha256": "4038644ae1acaaa541a9ef7daa66ee654a1eb41b5347f4adcbd6f49ebac43cb8"
+    },
+    {
+      "path": "assets/cad/part_099_159.npz",
+      "sha256": "a2b44576a8b6d753694d98e339c13bd51518e500165a8c2388bddb7356a89e4e"
+    },
+    {
+      "path": "assets/cad/part_099_160.npz",
+      "sha256": "4ea851887d9ef933c77b696a8ec3f703044af0c62380e7fa9dbf3614dd0d4c18"
+    },
+    {
+      "path": "assets/cad/part_099_161.npz",
+      "sha256": "b0423268c511df1ecef7aa9448b3143c3470cf94afbcde04bb7285ff112f159e"
+    },
+    {
+      "path": "assets/cad/part_099_162.npz",
+      "sha256": "89adcef9292a87999f572cd3ff8d1e3ba8a2f4e0e7d3951ca04ab04592263e46"
+    },
+    {
+      "path": "assets/cad/part_099_163.npz",
+      "sha256": "b9e5cd6d23a70b3449184a5eff34bacc20d78bc9a10e18823c331f65f22117f5"
+    },
+    {
+      "path": "assets/cad/part_099_164.npz",
+      "sha256": "4c44219eaa1acb23a5d7299f13e62a42851bbf0d5656206e3c7b7c8d58291d51"
+    },
+    {
+      "path": "assets/cad/part_099_165.npz",
+      "sha256": "3db5cead9a6fa01498fb00c34647f943c3b505d2a638de4c3005a2e54e31d473"
+    },
+    {
+      "path": "assets/cad/part_099_166.npz",
+      "sha256": "7e1c4cb397a023e07bbfe4d39ad26b3cec252563fefb5f6cdcdd8dabe73fda1f"
+    },
+    {
+      "path": "assets/cad/part_099_167.npz",
+      "sha256": "cf807b9914a818d5371700febf3f123de474ac3176c017b4d1442bb67651d709"
+    },
+    {
+      "path": "assets/cad/part_099_168.npz",
+      "sha256": "ae031535fa0205faa67d6c2a808260e31d69dabd117b836b88ec425d6faf0aa1"
+    },
+    {
+      "path": "assets/cad/part_099_169.npz",
+      "sha256": "6b020e118911b03c16ce579f2a9e4ecbf53282dadc759b37614893abac0a172a"
+    },
+    {
+      "path": "assets/cad/part_099_170.npz",
+      "sha256": "7c9058ecb12f0e71ac220e3bc37f5726870ef9011f310f959ab6181e105ebdbf"
+    },
+    {
+      "path": "assets/cad/part_099_171.npz",
+      "sha256": "921de957e6f3b344e9953210dacaa41084b7e98423573fe123d5d6f8a20bd45f"
+    },
+    {
+      "path": "assets/cad/part_099_172.npz",
+      "sha256": "f08a1b6a2c09ec46c605f57354f158ecb98cc6a74f2e623d6a2acce02d3a9cb9"
+    },
+    {
+      "path": "assets/cad/part_099_173.npz",
+      "sha256": "d2ba857a7d814a8d4cb7a881b488288d0f54b9603120c9cbeaf4baa1c340f5fe"
+    },
+    {
+      "path": "assets/cad/part_099_174.npz",
+      "sha256": "95d4366a5b6be073bac032fb07bebd5ef6a54c6edccd7d5b80a321cf76e1a786"
+    },
+    {
+      "path": "assets/cad/part_099_175.npz",
+      "sha256": "28324c55f57564561fbcd84883b091ddecf3c697bea1e01aa87d6484a2ca0ae1"
+    },
+    {
+      "path": "assets/cad/part_099_176.npz",
+      "sha256": "3ec6be1ecce09a2d4698d51a0d993f96adb840021414da4d404a2c2b049e11d5"
+    },
+    {
+      "path": "assets/cad/part_099_177.npz",
+      "sha256": "736b07a3129591104f58f68fec4d4b80dd405d786adf64a0b8292b09253f1baa"
+    },
+    {
+      "path": "assets/cad/part_099_178.npz",
+      "sha256": "c9348ac792749516874bead87fb6fbe70759ed0ba3d71f8509270a41df1f43bd"
+    },
+    {
+      "path": "assets/cad/part_099_179.npz",
+      "sha256": "cc0d499b1df49f943887f48ae55d79406df5cdb37f703fea4407fa4132c6580a"
+    },
+    {
+      "path": "assets/cad/part_099_180.npz",
+      "sha256": "6951f72cb30e9877f9a762e8bb67f01fcfb9e0be83627930f2c8344c390845fb"
+    },
+    {
+      "path": "assets/cad/part_099_181.npz",
+      "sha256": "d5f6e43126c839cd878a6f699ed6e30d8a4162905b8a4390cf3f40a0d34fece3"
+    },
+    {
+      "path": "assets/cad/part_099_182.npz",
+      "sha256": "a73378778ebf0a02c459c17c7eb2acc8f614b65c2a12b5293ef866e2aaa8f987"
+    },
+    {
+      "path": "assets/cad/part_099_183.npz",
+      "sha256": "52947bd9dc2699b30675f61f720242c412825a5300d41dd9e956d4826ab5b75b"
+    },
+    {
+      "path": "assets/cad/part_099_184.npz",
+      "sha256": "c2c52f3ad829280d6d56671127b0cf2b7f6a292042b0abc63e4dc599cbc7e7da"
+    },
+    {
+      "path": "assets/cad/part_099_185.npz",
+      "sha256": "cb2799c6877b77ead03bc1fa778cdd7a22035af4be8f6d54e2640c8fffd40949"
+    },
+    {
+      "path": "assets/cad/part_099_186.npz",
+      "sha256": "d0852505de0353eb4b80601c6c24d1789f5d06aabd877a01a418a9a33ec0285f"
+    },
+    {
+      "path": "assets/cad/part_099_187.npz",
+      "sha256": "5962fa04d345224af1f9a56e358ad886c4d0a01e24fb23fd93a73aabc8763e2b"
+    },
+    {
+      "path": "assets/cad/part_099_188.npz",
+      "sha256": "a6ac13acdc08b489169d19edb44aeaf6fb378eaff33b16e9e28903008f2a4549"
+    },
+    {
+      "path": "assets/cad/part_099_189.npz",
+      "sha256": "92b6fab760f9c253be2536861406e3dffde53a89d5aeaea54e1e5c834da5c0a3"
+    },
+    {
+      "path": "assets/cad/part_099_190.npz",
+      "sha256": "f59986ed3058a8a80ee27e0029d5b8f02e64f46480f6b8ceb3e62e14dd368c04"
+    },
+    {
+      "path": "assets/cad/part_099_191.npz",
+      "sha256": "d8c1e4a71204119fa58cfea12c75503d1c8150fa535554a3e4b08032a7316bc3"
+    },
+    {
+      "path": "assets/cad/part_099_192.npz",
+      "sha256": "c8109d085f591ea1bd7d8713ab086e8b2e396f145dd9ecf3f4b50ad42923eb84"
+    },
+    {
+      "path": "assets/cad/part_099_193.npz",
+      "sha256": "0f931c3256281930b1b6f182cfd227fc3642d7784ca6c99698bfb894485767d0"
+    },
+    {
+      "path": "assets/cad/part_099_194.npz",
+      "sha256": "3c75ea4097290783c5058b38687809c4aa0e86935076400a5a9fa7d876c7f5df"
+    },
+    {
+      "path": "assets/cad/part_099_195.npz",
+      "sha256": "373f1d00e0a12323db2a723b66e8dc33accb81a7b8bd801cc36f31ab415f05f4"
+    },
+    {
+      "path": "assets/cad/part_099_196.npz",
+      "sha256": "0bad19ccdc4f498dd05ba63c25d9806b22e23b4bbc0b9881fea8f9cdff7e5bcc"
+    },
+    {
+      "path": "assets/cad/part_099_197.npz",
+      "sha256": "dcb7590fb48961bcd4bf610c86705d679bacad924c15167bdbeb4b2817cfa4a6"
+    },
+    {
+      "path": "assets/cad/part_099_198.npz",
+      "sha256": "88b8d2b22b017d2bca6063c359dfc695f3b90803e296c226b2a3cb10e6be3c93"
+    },
+    {
+      "path": "assets/cad/part_099_199.npz",
+      "sha256": "e419165f063cdc26f4e9d15f9c00bff0b73427fa52c66041489a06974cc339d1"
+    },
+    {
+      "path": "assets/cad/part_099_200.npz",
+      "sha256": "dc317513bd33b3b935ed2de11f8a5873ac7cec2e11fe0fae292fe3604de10064"
+    },
+    {
+      "path": "assets/cad/part_099_201.npz",
+      "sha256": "f1ea51b7d76bcb87f1b936199c23cc4fa70ad41ffdeb070a0609d08bc8a140f5"
+    },
+    {
+      "path": "assets/cad/part_099_202.npz",
+      "sha256": "2ee0259faf642326d02a2ede227a73e765bf41f2fd42821a41ca4036d14a468f"
+    },
+    {
+      "path": "assets/cad/part_099_203.npz",
+      "sha256": "cf32b5a9412bf681b69338f77f43ac27a3ce91d7391455a22f2b38d8916c4310"
+    },
+    {
+      "path": "assets/cad/part_099_204.npz",
+      "sha256": "28851fa4a54d9dea49e73c5736f25e918afa8b9e6703fc4697800e4c81550bf1"
+    },
+    {
+      "path": "assets/cad/part_099_205.npz",
+      "sha256": "bb9248300099b2938575279a5f6b9d271948271946ba7175195a00de58a12893"
+    },
+    {
+      "path": "assets/cad/part_099_206.npz",
+      "sha256": "4aca8c4efc16187bf03f92ba07388de26b47bf503d1e2c50a087597d526eb2c5"
+    },
+    {
+      "path": "assets/cad/part_099_207.npz",
+      "sha256": "47f993e114b5814cd142bd38d221ea30280f176f76ddbd3c8ab1aaceed0f7665"
+    },
+    {
+      "path": "assets/cad/part_099_208.npz",
+      "sha256": "6f2a2340d5c54701c508c6d94fc20bc47db873ab6bc9f95cf076d88c4df6800e"
+    },
+    {
+      "path": "assets/cad/part_099_209.npz",
+      "sha256": "c26a2851437ba1ffad8294f3aee5034c476737105891db9e274acbb910bd971a"
+    },
+    {
+      "path": "assets/cad/part_099_210.npz",
+      "sha256": "688407fa5d8c1f5c412f07b6bc1841344458f67d83d5d22a071b101503baaaed"
+    },
+    {
+      "path": "assets/cad/part_099_211.npz",
+      "sha256": "e51c656387bda133ee7b3809822d6054c84f62df651b66b05c8b646a8d3c4361"
+    },
+    {
+      "path": "assets/cad/part_099_212.npz",
+      "sha256": "b9f810ab6a85ed9f34863fbd11d2d9565a96c1d8296cd9ba129ac971202cad36"
+    },
+    {
+      "path": "assets/cad/part_099_213.npz",
+      "sha256": "881879fe70f23cc0df09c70199bc4ae953fecb1c5d6927f22e5ceadf2eb746f1"
+    },
+    {
+      "path": "assets/cad/part_099_214.npz",
+      "sha256": "09e7810553766f9b2afad2caa0a6c172c6cf2febb5659372ab5f3d95279c4a5e"
+    },
+    {
+      "path": "assets/cad/part_099_215.npz",
+      "sha256": "b06526e20137127da846fd1499ab013ce89bef2ade8f3e38dbf0913a979af088"
+    },
+    {
+      "path": "assets/cad/part_099_216.npz",
+      "sha256": "94abb616ad418916999097447d58951452ff6ffae0ff1fc3aea96f0c7433eaca"
+    },
+    {
+      "path": "assets/cad/part_099_217.npz",
+      "sha256": "220d37ea1d3a3073e688be10cd64143da89beeec62ecb821b6cb9570aae33016"
+    },
+    {
+      "path": "assets/cad/part_099_218.npz",
+      "sha256": "3fced854454e85dbb50b02908d73b0ae60d8964493e0e18c4fff8e45c41af5a7"
+    },
+    {
+      "path": "assets/cad/part_099_219.npz",
+      "sha256": "e288b4a6bcd1796a32763daecb3906f289bf8cdaef4b73c3e2e2c1ace6533849"
+    },
+    {
+      "path": "assets/cad/part_099_220.npz",
+      "sha256": "302f77fd9e92b9e0fb7c51db09506b1b34bd61904c3d54b78fe7b1b1b553c542"
+    },
+    {
+      "path": "assets/cad/part_099_221.npz",
+      "sha256": "4497ad4e0f1f1b32bbee962b8de7b15f00e22b6502a1aaad2f4c664914d90b12"
+    },
+    {
+      "path": "assets/cad/part_099_222.npz",
+      "sha256": "30196f6d67aead073ec05992b141ccd31978b4ad9768843100ba19418103fa7c"
+    },
+    {
+      "path": "assets/cad/part_099_223.npz",
+      "sha256": "b9535f710c9c8e8816a0fd98f9f43aebcdcdab2b0cdc6589620aac5564d01e01"
+    },
+    {
+      "path": "assets/cad/part_099_224.npz",
+      "sha256": "516289d389d225f4140fdc2bbe63f0d08c71a8b4be785259fbb02118c9a48128"
+    },
+    {
+      "path": "assets/cad/part_099_225.npz",
+      "sha256": "0916c828b0c662fa3d1ef4d2c2c7158617ce7ab7b47cd3c302c4e60f1a0882a8"
+    },
+    {
+      "path": "assets/cad/part_099_226.npz",
+      "sha256": "75a690841510af863a5eaadd7e1dc7bcfc4dca87f2132da9370dcd7f51220dd8"
+    },
+    {
+      "path": "assets/cad/part_099_227.npz",
+      "sha256": "d236c08f9232a966248e3d10ca41de49aaea6bb5cec6ea898f5e6bbe965bd6de"
+    },
+    {
+      "path": "assets/cad/part_099_228.npz",
+      "sha256": "90e9ba51b07a8ee2f90178c309cb0ddf063fbabd816dc08f9841fedb553b1055"
+    },
+    {
+      "path": "assets/cad/part_099_229.npz",
+      "sha256": "0987376211c7dcecc4a7de54a6fef509e6c94a8ac2cd99b76c48d2e05980583a"
+    },
+    {
+      "path": "assets/cad/part_099_230.npz",
+      "sha256": "dace2b1389879bd1a3802be3eb7b9343329ac0f442393532b965920d4e42e732"
+    },
+    {
+      "path": "assets/cad/part_099_231.npz",
+      "sha256": "1cf0f33b14f172e7b8b5c24e7bfcb28c104d4c521de684c300ca703a7ef0e4d1"
+    },
+    {
+      "path": "assets/cad/part_099_232.npz",
+      "sha256": "ee3c57beafcb1de7b03a562a30ec95e2a449e61f2b90bbbd63f2fdc35e9b0158"
+    },
+    {
+      "path": "assets/cad/part_099_233.npz",
+      "sha256": "d3ba09a51a6269cae6dd6a39e2b195812793fc1a44b03f768965c37c08a24f03"
+    },
+    {
+      "path": "assets/cad/part_099_234.npz",
+      "sha256": "12afae71e632541756c1c8af78606be1638e6764aa19e179dd82b69297f0f1f5"
+    },
+    {
+      "path": "assets/cad/part_099_235.npz",
+      "sha256": "544c3c5ca3b240489ee06a203acc8418c809904155c4c7be88e1cbc6e9d2ae2f"
+    },
+    {
+      "path": "assets/cad/part_099_236.npz",
+      "sha256": "f4047d8e4e28e37025a96c7a3d5aa201caf936f4ce75890d5403881a9c42c029"
+    },
+    {
+      "path": "assets/cad/part_099_237.npz",
+      "sha256": "388c0aaa6cf9eb30e537b0c5f574514e1fc81de54a840c75c80d1b39877def70"
+    },
+    {
+      "path": "assets/cad/part_099_238.npz",
+      "sha256": "b53a52ce28bf3af424e8cd78e7d505a7939d3dc36596c39e70602e5438992763"
+    },
+    {
+      "path": "assets/cad/part_099_239.npz",
+      "sha256": "2c011fb4ad43e0ceabf2dc610cb5db0ea09b12b8efad8905687def09b53b1e0a"
+    },
+    {
+      "path": "assets/cad/part_099_240.npz",
+      "sha256": "367f746117e2f7cc5db9006010291c55291597479e8423030d8bc9ff594ee016"
+    },
+    {
+      "path": "assets/cad/part_099_241.npz",
+      "sha256": "a9584faf01575c22397e9c586e032bfa06f1b28b82d3aef21d33e5233d89edb7"
+    },
+    {
+      "path": "assets/cad/part_099_242.npz",
+      "sha256": "11fbbdf970fcf85cd0c661164cad3986ecab0de7bcb0390d13886069460e0a18"
+    },
+    {
+      "path": "assets/cad/part_099_243.npz",
+      "sha256": "b6e43d10c75339dbbb791ba616d31e0dbabeb8a03e18debdec73a2c0a9f7d33c"
+    },
+    {
+      "path": "assets/cad/part_099_244.npz",
+      "sha256": "e3e2510f21d017b368a4e5463e9e41602b251535fd0f07b06d2102552ea9f4c9"
+    },
+    {
+      "path": "assets/cad/part_099_245.npz",
+      "sha256": "2b1f5e0b42bc96bc886b00a93d912fc121ec48d28f67e163fcd5273d16aaa8a7"
+    },
+    {
+      "path": "assets/cad/part_099_246.npz",
+      "sha256": "59de7f566e1c451eab993ae7a6dae3e9ec277c3e04a9c230b009901af65b5dc0"
+    },
+    {
+      "path": "assets/cad/part_099_247.npz",
+      "sha256": "027d1ab2af4d9b667b85cc6df86f7d985228fede158ed3d5c69e0608c1917d33"
+    },
+    {
+      "path": "assets/cad/part_099_248.npz",
+      "sha256": "793d2ed34bb088c076007ac6165c0384ad8e25835bcdb5df34401eb9686ca88e"
+    },
+    {
+      "path": "assets/cad/part_099_249.npz",
+      "sha256": "4d75a5b74e8e928a762790d0da2edc677482932efe2593b6adfac302702d0a31"
+    },
+    {
+      "path": "assets/cad/part_099_250.npz",
+      "sha256": "621c3f2d521cf11101e13d9a77627aa57d7549897883feb55089fba5ee21881f"
+    },
+    {
+      "path": "assets/cad/part_099_251.npz",
+      "sha256": "652d5cd4bdface0bf120e2f8f9235a5351ecddf4ed313e9cb283d195a664b0ff"
+    },
+    {
+      "path": "assets/cad/part_099_252.npz",
+      "sha256": "5301d54074cca9050bcb0c5b84e7f8bb1bc8049f65079a813593099779758958"
+    },
+    {
+      "path": "assets/cad/part_099_253.npz",
+      "sha256": "282c4825b2abd86599f16ab784ba23503db47b535293e9119f2e1105c31a3c90"
+    },
+    {
+      "path": "assets/cad/part_099_254.npz",
+      "sha256": "67ca29ce4926e2673e45b278edd6ae4f2d246d38060bb0dbf8dfa7f0bbf1041e"
+    },
+    {
+      "path": "assets/cad/part_099_255.npz",
+      "sha256": "57ff16cb3c6e6289f4c935e410cf2daa142ebab7e076dfc1dcff4147c0a8822b"
+    },
+    {
+      "path": "assets/cad/part_099_256.npz",
+      "sha256": "a99ae7c62eaa588e1426158e790cc03bbfd51555296c2fcdf93e431b3d4d2283"
+    },
+    {
+      "path": "assets/cad/part_099_257.npz",
+      "sha256": "d943b2e40f2fa2dbc81d82679bd95e50b3309851166f86cc1fd9d0298bc7ea73"
+    },
+    {
+      "path": "assets/cad/part_099_258.npz",
+      "sha256": "07f4f456bab223f3cc69bad40dc3f099273a86834a47e54a328c360254bb8330"
+    },
+    {
+      "path": "assets/cad/part_099_259.npz",
+      "sha256": "bffd49f5c86a8921daaf0d1376ebcf2f2cb5753d5a8f195bc70081ed64b288f2"
+    },
+    {
+      "path": "assets/cad/part_099_260.npz",
+      "sha256": "e40588b9f67be217d32011d7828265d80b11efb2b77945d04a229c974dcd1d27"
+    },
+    {
+      "path": "assets/cad/part_099_261.npz",
+      "sha256": "18a77f900fdc8d7a2c3f36ea67b6e23b23859b84e4385dbaa035c2e6788044cf"
+    },
+    {
+      "path": "assets/cad/part_099_262.npz",
+      "sha256": "fce95e9555e42b3bfae2433c72781986b6e8f89f7a9589573e4431f6692a0e6b"
+    },
+    {
+      "path": "assets/cad/part_099_263.npz",
+      "sha256": "8ed94502bf12926a9580e93a04f4c25f36afdaa557d6f2180d08d2c59f69d88f"
+    },
+    {
+      "path": "assets/cad/part_099_264.npz",
+      "sha256": "090b3039781d8fc19ae07102ca240aac555ca58556f468a6638d4a1c3ab3d7c8"
+    },
+    {
+      "path": "assets/cad/part_099_265.npz",
+      "sha256": "437afbd8cf17b9859c5f8742907478f27aa5dc93b1d723a0f596cdd29da28ab6"
+    },
+    {
+      "path": "assets/cad/part_099_266.npz",
+      "sha256": "988715b44887610638368d8a8b5257419838f27e36aab009571af50e1627ec8a"
+    },
+    {
+      "path": "assets/cad/part_099_267.npz",
+      "sha256": "c8ee6a0dbb8cb711c3bb30d6a9a4cfce6bcdb1b90f9e5ecf50da7fc1a300ecef"
+    },
+    {
+      "path": "assets/cad/part_099_268.npz",
+      "sha256": "4aa19f25271ad3b8918ac77c171031c76e3d8081415506ab251ab238cc762caf"
+    },
+    {
+      "path": "assets/cad/part_099_269.npz",
+      "sha256": "75dbadd860544406c9c584b72bb20d5f649e1e636437cb7163ff1e0f1fa212ad"
+    },
+    {
+      "path": "assets/cad/part_099_270.npz",
+      "sha256": "2ba47714125ea46d939aa0e99b9a0880cf4a017c4110cfc93358f724cfa08a84"
+    },
+    {
+      "path": "assets/cad/part_099_271.npz",
+      "sha256": "04447c0c9eed884e6dbc14e31e99b4c7c101ccab5eb0949102cef5a6df3c2883"
+    },
+    {
+      "path": "assets/cad/part_099_272.npz",
+      "sha256": "0682e1151ca45242d0cd9fa3af376dc6660cf8fa4df5f89e0df91f2d3f5b75a2"
+    },
+    {
+      "path": "assets/cad/part_099_273.npz",
+      "sha256": "256d8f317edf07b96202de2757610c72ad3449e3bab3276b65ce1642f5325f58"
+    },
+    {
+      "path": "assets/cad/part_099_274.npz",
+      "sha256": "9334df19f3b3818753adbe297bcbddcd9ec34381036ea681c359bd726d1faeb5"
+    },
+    {
+      "path": "assets/cad/part_099_275.npz",
+      "sha256": "8e385bf5848e5f282a02f6aa8e4fdbd6c9c12776c1fd8d35162291f663e46253"
+    },
+    {
+      "path": "assets/cad/part_099_276.npz",
+      "sha256": "91e7df6f69a2a5922164fef8bf5fb0bf1a3871e32a044a4ba8b45586f41ffe35"
+    },
+    {
+      "path": "assets/cad/part_099_277.npz",
+      "sha256": "e48cf21232a9422b3a1bd283959f83f6f4de70cf6443055ade524c429f59657a"
+    },
+    {
+      "path": "assets/cad/part_099_278.npz",
+      "sha256": "6e2265824972853d45fc1dd6573c1b5ef18a3ddbb5e9acdc89e5a3751d5fe14b"
+    },
+    {
+      "path": "assets/cad/part_099_279.npz",
+      "sha256": "f2e33fe664cb20dbc8257bb5f408031cd255a07ba967d7e30f6ec6e7c64081c7"
+    },
+    {
+      "path": "assets/cad/part_099_280.npz",
+      "sha256": "f04c5684eb708ce57e247a14e90bd1956afeb6174b2e2edef27cf7c5a074c87d"
+    },
+    {
+      "path": "assets/cad/part_099_281.npz",
+      "sha256": "95bbaf712da766fd3bfa05eab17965e76c300ca420d6330f1e67b5c775d53932"
+    },
+    {
+      "path": "assets/cad/part_099_282.npz",
+      "sha256": "fdc6964b2ef647de6bd851c21473c08e3706ff3d9a4bf6d358ba892ac1e072c1"
+    },
+    {
+      "path": "assets/cad/part_099_283.npz",
+      "sha256": "a4ee32a67b46d5011ea6d494deb11593d15a1ff0544476b715bc199748889efb"
+    },
+    {
+      "path": "assets/cad/part_099_284.npz",
+      "sha256": "d7c3e4dadc4a3511fb7f6eb39098534e7351c9c29877a2ca05a1f2e9789613b6"
+    },
+    {
+      "path": "assets/cad/part_099_285.npz",
+      "sha256": "ec660669a289580b3bd976bd39f3eeb05eff513fd92a647bcad3cf9021efcfda"
+    },
+    {
+      "path": "assets/cad/part_099_286.npz",
+      "sha256": "a921b40ae4321742934a931155fcef21348d51fabba5c67bec21a92f9bf52920"
+    },
+    {
+      "path": "assets/cad/part_099_287.npz",
+      "sha256": "00f0bd3ce32dcdb4d18018fd78994669db30913a0690fe6018fd0fb467ff60d9"
+    },
+    {
+      "path": "assets/cad/part_099_288.npz",
+      "sha256": "24473bf2164ac3241996fa78b54711863ef404bcaf354656f5d05409e81b7885"
+    },
+    {
+      "path": "assets/cad/part_099_289.npz",
+      "sha256": "2605162d76614be49b75d3eabd8975d63baa96a6539b2ff7a7200f3517c85c3e"
+    },
+    {
+      "path": "assets/cad/part_099_290.npz",
+      "sha256": "0c477384cf09e6b688d514dcdf4b345b9afa75121e7ed412d33c9801a802ebd4"
+    },
+    {
+      "path": "assets/cad/part_099_291.npz",
+      "sha256": "97d483541722b8b7756ffaa003d029f81bdc9624c19a40ef00b7d3e615cf3756"
+    },
+    {
+      "path": "assets/cad/part_099_292.npz",
+      "sha256": "ecf3e5082cdf80ac22c79818a5b8462b0f0b2c7c2388fdd7e19883fdee61bf2c"
+    },
+    {
+      "path": "assets/cad/part_099_293.npz",
+      "sha256": "96e91c2b9686f214c32d680f9c94393c1f220fc71d9e0eb61bbfca94c2fe861c"
+    },
+    {
+      "path": "assets/cad/part_099_294.npz",
+      "sha256": "80db3757d26c41c5e1a039d6016ff878c9827fd83004b5c9e27963b0e6d3ca49"
+    },
+    {
+      "path": "assets/cad/part_099_295.npz",
+      "sha256": "d0f37b99368e3c59ccb36607c16f5cefe4a604e9bfadd7c299bd6a4cd88ba668"
+    },
+    {
+      "path": "assets/cad/part_099_296.npz",
+      "sha256": "d5b51c66028c90b2f045c76113782603eb490e6956c4c02385b81492cf4bc333"
+    },
+    {
+      "path": "assets/cad/part_099_297.npz",
+      "sha256": "5c4fe95dfe3d793f326cc96dd4383325fc892c9abd645179c1458acc595249d1"
+    },
+    {
+      "path": "assets/cad/part_099_298.npz",
+      "sha256": "8998c6847563dff1af4f70c69cddc38ea2a2cf9e32d17d51bf764627e38c9d39"
+    },
+    {
+      "path": "assets/cad/part_099_299.npz",
+      "sha256": "c489f41e2efb947214e80a1cc69bc8484e14fdf39c723c2a12b03083b994a88d"
+    },
+    {
+      "path": "assets/cad/part_099_300.npz",
+      "sha256": "579e4e1a3e29d8a41d7759a32d68634053a7fa548cd74b174c9646016e25d79b"
+    },
+    {
+      "path": "assets/cad/part_099_301.npz",
+      "sha256": "db50ea41ecd90cad28d7f2561492e5a55ce0e9bc44d1fcde467b34fb07318c82"
+    },
+    {
+      "path": "assets/cad/part_099_302.npz",
+      "sha256": "381944764e476f2f86d4751a8576754a6f56b9cb66e182fecc486f841bcbbb72"
+    },
+    {
+      "path": "assets/cad/part_099_303.npz",
+      "sha256": "75cb3bf13bf4f061ea217b6865f1e9ad8329a98f32ea7a93deb9078ec10d887c"
+    },
+    {
+      "path": "assets/cad/part_099_304.npz",
+      "sha256": "ff39de61fd2ee4fcfe66a6a154cfdaf3fe7758eab262cd9e574c1042fed3030d"
+    },
+    {
+      "path": "assets/cad/part_099_305.npz",
+      "sha256": "8e4d15ddd702d40bc5044134885f010ff687fc340edf3c395a73ab5db4956700"
+    },
+    {
+      "path": "assets/cad/part_099_306.npz",
+      "sha256": "fde5882e708ccd873a8aed11b78595b38e806006ed5d79f7d553fb8e153ce075"
+    },
+    {
+      "path": "assets/cad/part_099_307.npz",
+      "sha256": "388ff6a8d9913748a0850d8d6fa1499b432b9c83be4e813e1a74c0b4775e19db"
+    },
+    {
+      "path": "assets/cad/part_099_308.npz",
+      "sha256": "3c3db4aacea941bbec9c01ea32a63c47a15d3a7e0cdc7832cc2ce5335e079f8b"
+    },
+    {
+      "path": "assets/cad/part_099_309.npz",
+      "sha256": "8ca9625e5f4381d40a8a11b9fb51f842bc783ce9f2b708978281154b39094089"
+    },
+    {
+      "path": "assets/cad/part_099_310.npz",
+      "sha256": "f5b68bcaba58b2614d5efbcb9669f7d6977aaf314e505ce1993e392f61f0d233"
+    },
+    {
+      "path": "assets/cad/part_099_311.npz",
+      "sha256": "592658261a04dab15b1333822aad18390cac490bade8af539ce0e9870aa5e47d"
+    },
+    {
+      "path": "assets/cad/part_099_312.npz",
+      "sha256": "1c85a20db4a2e2ba1907df1a4aadb1204e487f6ca7525f2d8f2080fe675d8e5d"
+    },
+    {
+      "path": "assets/cad/part_099_313.npz",
+      "sha256": "5b35107e1626a8586a95ab6268e842478fa893b3e3f4b83ac3be5f09fbb78bf2"
+    },
+    {
+      "path": "assets/cad/part_099_314.npz",
+      "sha256": "f877867ebd499d6a8778935ee772393f184336f6e407a8fe2eb9af193979ef55"
+    },
+    {
+      "path": "assets/cad/part_099_315.npz",
+      "sha256": "f0e979cf7e2ce359db8b9c4e5447be35a3b983b9bb098dd6d26397f646ca4de7"
+    },
+    {
+      "path": "assets/cad/part_099_316.npz",
+      "sha256": "53d7349fb9099fd45ac1f583f745e0a393be467277e272ab59bf5084ac2c0882"
+    },
+    {
+      "path": "assets/cad/part_099_317.npz",
+      "sha256": "82b8d922fd0d6543496688a91e4f9911d00a32364d710a23465cc6ab6540e713"
+    },
+    {
+      "path": "assets/cad/part_099_318.npz",
+      "sha256": "05db9672617af039717e529201d1d2abba1a3ac17ab4170b3b91989ed8ea9be6"
+    },
+    {
+      "path": "assets/cad/part_099_319.npz",
+      "sha256": "9b5f9b8bf0c5eba7d5019ca213ea5f69df07c128e40334b79ba664d6feb64f10"
+    },
+    {
+      "path": "assets/cad/part_099_320.npz",
+      "sha256": "93ff225b213210e596de94115335442b214fc442b7f1ac40bb72d7f23335731a"
+    },
+    {
+      "path": "assets/cad/part_099_321.npz",
+      "sha256": "d9137319ca91b59d5e7e05099959ccb98349735df8ac2e79e668380a29871457"
+    },
+    {
+      "path": "assets/cad/part_099_322.npz",
+      "sha256": "5f0f537ad0f44e0265eb9a37c7f921112fb9785e9571e7da8bdf86f18ba246e4"
+    },
+    {
+      "path": "assets/cad/part_099_323.npz",
+      "sha256": "e7b5896304027b7a6ff15aa06e2bdd47bd44b716a0b91cc530347461b4f5de90"
+    },
+    {
+      "path": "assets/cad/part_099_324.npz",
+      "sha256": "22fabb16e1594f46f95e07b7dc9de2dc0c122453cab86b11e25e79641d3b547f"
+    },
+    {
+      "path": "assets/cad/part_099_325.npz",
+      "sha256": "df593a2025f80a4ea3ba9b6500e5b0938f294167709abbfe4554b886b1739dd7"
+    },
+    {
+      "path": "assets/cad/part_099_326.npz",
+      "sha256": "94ff80f3d723c0998f3ac6b26c54d89dde2f3a7d712c4eed2f781d0fa8d1c73f"
+    },
+    {
+      "path": "assets/cad/part_099_327.npz",
+      "sha256": "618b1ce0c59c5e5ff2e67b797b64696435db92bc104017c2562c82fd8da6a09a"
+    },
+    {
+      "path": "assets/cad/part_099_328.npz",
+      "sha256": "e67178dab6d34800f57e8ae43e81a8a718bf12483a5e190d14e78797b51f9d4a"
+    },
+    {
+      "path": "assets/cad/part_099_329.npz",
+      "sha256": "f98a727307db09dbffec89d842ffe9d903eac2072c57cea3ed79c28c4d6d541a"
+    },
+    {
+      "path": "assets/cad/part_099_330.npz",
+      "sha256": "3ed0f4d87668b6a330978987cb79e48b4ba22553a5373a800c557ef6235f7459"
+    },
+    {
+      "path": "assets/cad/part_099_331.npz",
+      "sha256": "de0b1f8ffbf702c19ec459e7c5fa7f90c4f26577f0eec4cf006885b321165d49"
+    },
+    {
+      "path": "assets/cad/part_099_332.npz",
+      "sha256": "92a19674e2a8ac670f06290d3ce6820d55888e379174c16faa55d131e854ca71"
+    },
+    {
+      "path": "assets/cad/part_099_333.npz",
+      "sha256": "6be98b65a44a7a58ea935171119e7a041ab8e15055400facb79b7493a67b349d"
+    },
+    {
+      "path": "assets/cad/part_099_334.npz",
+      "sha256": "596bf62e3f07d23dda2c234eec8f38db978166165b8ea17b03327854f98ae9b2"
+    },
+    {
+      "path": "assets/cad/part_099_335.npz",
+      "sha256": "9bfdce4a3ec91bd297f5021ecb2e542ba5afce7e753f999b5452dbba7efc80bd"
+    },
+    {
+      "path": "assets/cad/part_099_336.npz",
+      "sha256": "9a6e881646b4bddbe2b627bf4546909c4e41af21204f1022c0ed82a5961429a6"
+    },
+    {
+      "path": "assets/cad/part_099_337.npz",
+      "sha256": "6236041df31aa2a7d704ed85811c6f25cd26071ed26b2d3f3b79f2a956485217"
+    },
+    {
+      "path": "assets/cad/part_099_338.npz",
+      "sha256": "681220e0b3f54163875dc941c7d6b3dd0c3eaacfd117e4be6d588d767eb5631e"
+    },
+    {
+      "path": "assets/cad/part_099_339.npz",
+      "sha256": "fbb33f0972cf16fcaa1507a2b4c8601d42696e38bea1b524f2b532ed389fb940"
+    },
+    {
+      "path": "assets/cad/part_099_340.npz",
+      "sha256": "3b7f9f71ddc1576e1c176ea24dfb5ae1ff6025a650d160841e05cbcd46b29f4d"
+    },
+    {
+      "path": "assets/cad/part_099_341.npz",
+      "sha256": "1dd41a616ee29f12a8b9634a90a85d1ceb7ee2a10535c5f774d91fccaf68e04a"
+    },
+    {
+      "path": "assets/cad/part_099_342.npz",
+      "sha256": "e27a45f624d9eddbeca9d72fb89a04b8238736c675d44e7639e92e37478879de"
+    },
+    {
+      "path": "assets/cad/part_099_343.npz",
+      "sha256": "77714ec360171cf61d9892cd95b35d7811829e8b769f44fe6e3ddbc7b191718c"
+    },
+    {
+      "path": "assets/cad/part_099_344.npz",
+      "sha256": "e8f397af9c882b6eb347175be5ec6a667a4a6b645532197046b9232cdbffde6a"
+    },
+    {
+      "path": "assets/cad/part_099_345.npz",
+      "sha256": "d651adec0e6e895b310028bed0134c3b55d643c026156726ba2c76080bbe4e30"
+    },
+    {
+      "path": "assets/cad/part_099_346.npz",
+      "sha256": "289e234f95370f3956cb834ec83bebfaa602e104207db87c60f9c51adbbfceda"
+    },
+    {
+      "path": "assets/cad/part_099_347.npz",
+      "sha256": "29c2a93464822f7b1812360a1b10032c20f57552fd9babece419ac6e3d305824"
+    },
+    {
+      "path": "assets/cad/part_099_348.npz",
+      "sha256": "3733822da1d72fb4288d1f0cdcdc8fbeb088126f462f2f12946e905f643ea088"
+    },
+    {
+      "path": "assets/cad/part_099_349.npz",
+      "sha256": "7dc0abae7b283403ea41cff5e51a8fb4cdcac8631f37f968ef5224742c4de481"
+    },
+    {
+      "path": "assets/cad/part_099_350.npz",
+      "sha256": "d33d79d9d6812422c0861c0a2061acada0e793ddac80380cc7fff747f4c154a9"
+    },
+    {
+      "path": "assets/cad/part_099_351.npz",
+      "sha256": "1ee72db7783fc656672c42a8d82f7bdc4e810f3f2c12f675dfda5d8fe1a36aec"
+    },
+    {
+      "path": "assets/cad/part_099_352.npz",
+      "sha256": "e7298c733cc7a094f6ac23322074fe738c844be3e7b72fe08994b48c862dd123"
+    },
+    {
+      "path": "assets/cad/part_099_353.npz",
+      "sha256": "cf0a2ab949f1567c4c4207397b7dbbe6795732ff3db0e891e84c3539d8552163"
+    },
+    {
+      "path": "assets/cad/part_099_354.npz",
+      "sha256": "02d02eaf0fc5a4e4252bc2274db8aeac1bb82fb6f382fff71c66b6705e06be5c"
+    },
+    {
+      "path": "assets/cad/part_099_355.npz",
+      "sha256": "d223d55f18aa2d58c46a588cea2e90e74623757f2d506910e58fe9e230d0332c"
+    },
+    {
+      "path": "assets/cad/part_099_356.npz",
+      "sha256": "69bae8a6e93834266a2feb54e339bea9b18849eb0d063301779e06a3f7403be7"
+    },
+    {
+      "path": "assets/cad/part_099_357.npz",
+      "sha256": "ef14139ce01ba8c47267593e09b3be21bc54b6139d7a63a68dba1b9d14536aa0"
+    },
+    {
+      "path": "assets/cad/part_099_358.npz",
+      "sha256": "9d3f5e3e5df94b086c7c962e1220269c13c7fb4eb1f529835169e814cc784ce7"
+    },
+    {
+      "path": "assets/cad/part_099_359.npz",
+      "sha256": "9cc272dd6e40ea7e070202726e027552e81387aded6b31831dc994e07544c372"
+    },
+    {
+      "path": "assets/cad/part_099_360.npz",
+      "sha256": "ec29112e724df39420f5cc57155584c3ca0a8a211fa879df37b1d178e987596d"
+    },
+    {
+      "path": "assets/cad/part_099_361.npz",
+      "sha256": "7833eb3913f96fc9427d96904ea7d808ddd863aa75d115a70b4302766f90fc7e"
+    },
+    {
+      "path": "assets/cad/part_099_362.npz",
+      "sha256": "e3aaf82c18d3cb9055badee5d1e2f0f96da58c34ef982d7ff5b81b918a17903d"
+    },
+    {
+      "path": "assets/cad/part_099_363.npz",
+      "sha256": "dd720f43b0c18990449710598cb1d6cece86fae91c2d5bebb6c6e1bcaf57d309"
+    },
+    {
+      "path": "assets/cad/part_099_364.npz",
+      "sha256": "aeb20242a4a7475ee8e9659c46975452aebb29172172b37f0612d2384f9e96ec"
+    },
+    {
+      "path": "assets/cad/part_099_365.npz",
+      "sha256": "f8ddc96497d19601069a3ca3a3658e40fa870f9f006e0ebe99c69ded0372dc6e"
+    },
+    {
+      "path": "assets/cad/part_099_366.npz",
+      "sha256": "9c52f40d15b965461e881f6776e91b7fedc511b5870c292395776a736e6792fe"
+    },
+    {
+      "path": "assets/cad/part_099_367.npz",
+      "sha256": "67118da8af92a82be47218862dc86d22cda14964c0bf178e2d5a3a8725fa801b"
+    },
+    {
+      "path": "assets/cad/part_099_368.npz",
+      "sha256": "7c71e99513e5adfff49054ce9394362e281df9c69e0e0b7984dc892a6439b2a0"
+    },
+    {
+      "path": "assets/cad/part_099_369.npz",
+      "sha256": "51f79cb3282475740a26b3837d85196213f47b1543ac98946576a5b50e55f50c"
+    },
+    {
+      "path": "assets/cad/part_099_370.npz",
+      "sha256": "cee04d48f80a12aec77f444618997c5478c4cbe3e3f21bd40321ff1bb3af8ad7"
+    },
+    {
+      "path": "assets/cad/part_099_371.npz",
+      "sha256": "74ee7f09dfc121c065f1d71ba656371d93c44055e99e59140208e3f5a40d86ba"
+    },
+    {
+      "path": "assets/cad/part_099_372.npz",
+      "sha256": "49f398704f9c4baa6f566cea73c384199fa32d855c217a1dda7672b065d53939"
+    },
+    {
+      "path": "assets/cad/part_099_373.npz",
+      "sha256": "efbb0f8bc28a44ae17ef2de753e96ce8063f74fb64b832de709ade7a8835796c"
+    },
+    {
+      "path": "assets/cad/part_099_374.npz",
+      "sha256": "0fa7e8d25bb8c85b03c4a9e4303966fbd8155c1096971a91a67f9fb7cb830f56"
+    },
+    {
+      "path": "assets/cad/part_099_375.npz",
+      "sha256": "87dd6a735bb7c8675ecf69ffce452af355b93b9cea2e54d058971bc9f44f0acd"
+    },
+    {
+      "path": "assets/cad/part_099_376.npz",
+      "sha256": "8428c365b7cd18858e71a098fb8b1a6ad7cfa6e2a1b54f425e620359f704653b"
+    },
+    {
+      "path": "assets/cad/part_099_377.npz",
+      "sha256": "9e2c527c5b12eeb92016ab0434971230823a379c03f246497f73efa5dadbd650"
+    },
+    {
+      "path": "assets/cad/part_099_378.npz",
+      "sha256": "f9be44176c2aef81c6a7285f71bd73bbdd89525d9b30f1978831a3b820fb41cc"
+    },
+    {
+      "path": "assets/cad/part_099_379.npz",
+      "sha256": "d2bdf15f8f307b6f8532fd48029361d023eb44aa3f41e2a7e05510fe7a21a6bb"
+    },
+    {
+      "path": "assets/cad/part_099_380.npz",
+      "sha256": "0d374d53261bb4e23bf9338c8f4f180cb3ba91cd0427c658691bbd095f8da899"
+    },
+    {
+      "path": "assets/cad/part_099_381.npz",
+      "sha256": "811172b3b34c48377dc2a29ba6e9ca677adf55d79c74bba1b253e1af0670c03d"
+    },
+    {
+      "path": "assets/cad/part_099_382.npz",
+      "sha256": "f6b3baf9e82442bee6abbadc20a5d7dfcda679401203443d29563c4ab8971258"
+    },
+    {
+      "path": "assets/cad/part_099_383.npz",
+      "sha256": "1dfc904fc790aaddf46bdf7927a24e84c65ca1bb747e91946c6894f65b20cdf4"
+    },
+    {
+      "path": "assets/cad/part_099_384.npz",
+      "sha256": "e2740aec37baca42171b06617e4673f21660c4e73733c9b88842ae91c843b476"
+    },
+    {
+      "path": "assets/cad/part_099_385.npz",
+      "sha256": "5063634e910f54569460f7ce755a2f39f2c8f7603460cd0092ca484658db94fa"
+    },
+    {
+      "path": "assets/cad/part_099_386.npz",
+      "sha256": "b146b66b4e72f10504cf9e14721775cdcaa034e4a1c1a0a6c165342047fe8bef"
+    },
+    {
+      "path": "assets/cad/part_099_387.npz",
+      "sha256": "f81d2caa52e75a3bd96222d98af2aba32229c0ef94eefcf0b8c95d1e9ecc4ca5"
+    },
+    {
+      "path": "assets/cad/part_099_388.npz",
+      "sha256": "245b2d0803b43bf5413edb9572941b2bd82c6dc06039f2e0860177c67ca2af3d"
+    },
+    {
+      "path": "assets/cad/part_099_389.npz",
+      "sha256": "1fd2f847a787773e780c7a2f5329a266e74b6a525c3ce7927c58f813499e278e"
+    },
+    {
+      "path": "assets/cad/part_099_390.npz",
+      "sha256": "0cb42083a865d62b67e9d5dc0aa314d25d3c6bd8b81026e300d96377751661d8"
+    },
+    {
+      "path": "assets/cad/part_099_391.npz",
+      "sha256": "04faadc7b7161f80023af7d305df68df80da446d0b646a45dfbd2a2f44a0193f"
+    },
+    {
+      "path": "assets/cad/part_099_392.npz",
+      "sha256": "f0a3e5a66cfa39bc65d0e0cf7d6371102f0c0f19f15ff21d68d137d5035b658f"
+    },
+    {
+      "path": "assets/cad/part_099_393.npz",
+      "sha256": "2c4a6b80f16397d2d9140d1a31bd4dab3db80d99a9e12ffbb1f4af07008d0434"
+    },
+    {
+      "path": "assets/cad/part_099_394.npz",
+      "sha256": "981b84b9821c44ca5d76662bf1436f9092dc5d62e4559e2de404745d0e2df577"
+    },
+    {
+      "path": "assets/cad/part_099_395.npz",
+      "sha256": "8f1f971175ff3766d15d1ad4bd9639fe9452bc1406cf9031d4979891b066b425"
+    },
+    {
+      "path": "assets/cad/part_099_396.npz",
+      "sha256": "d09b6c02f9a9ef2bf278fba4b85b25051cceedff7bc85da5b31155770ed78801"
+    },
+    {
+      "path": "assets/cad/part_099_397.npz",
+      "sha256": "a05db9eaa6a3caf806a0ccc60e5db96ee510a7bb7665a557412be2aa97fb44b3"
+    },
+    {
+      "path": "assets/cad/part_099_398.npz",
+      "sha256": "6354f2cfe29e13be13d4056809dbd3109a397c32009587b889bb34e63c6e9410"
+    },
+    {
+      "path": "assets/cad/part_099_399.npz",
+      "sha256": "ca128ca070b1824bbf0fec17661fa4ab62c6935424e277b2337282c507fd7087"
+    },
+    {
+      "path": "assets/cad/part_099_400.npz",
+      "sha256": "09921186ade3ec8c929d1a0fcffdb0d541306651b908ec78b5671dd79cbaad84"
+    },
+    {
+      "path": "assets/cad/part_099_401.npz",
+      "sha256": "113cae4e9c3ccb7eb8a1257a1ac18ca71a629f89de72e7ab43f996a3ff338d8a"
+    },
+    {
+      "path": "assets/cad/part_099_402.npz",
+      "sha256": "578fd19b2b1b093c78e56439a4ae2893857357cbbcabcbcb787739c01625ffda"
+    },
+    {
+      "path": "assets/cad/part_099_403.npz",
+      "sha256": "f03f8f617237d49398c49e4ae3b2d8aac131fbe320cf3c2f8f9f4d03ba7146fd"
+    },
+    {
+      "path": "assets/cad/part_099_404.npz",
+      "sha256": "a80079be7196476b491e91190a249be451ee957e500df5ce1d14e5b8ea48edbe"
+    },
+    {
+      "path": "assets/cad/part_099_405.npz",
+      "sha256": "dd0b28ffead6a87c467d016538a55a32f58392e4120147a59013e1bc88b07905"
+    },
+    {
+      "path": "assets/cad/part_099_406.npz",
+      "sha256": "38a1844bdfb553573924270d29018b3f53be954b6b09aae7741b92057c18ffb1"
+    },
+    {
+      "path": "assets/cad/part_099_407.npz",
+      "sha256": "b7bc689e7fae44c9669bae3114d8380111c5f0df7c00c5b9817f82cb857d99a9"
+    },
+    {
+      "path": "assets/cad/part_099_408.npz",
+      "sha256": "99144ac97a1cfdfa251bfcfaf0ebf9d00ff48e64edabb7a23ed1ef1bb92a8856"
+    },
+    {
+      "path": "assets/cad/part_099_409.npz",
+      "sha256": "487df161fa507326537234e3369a47775cc0f3db96160d908f23027c7157cdfa"
+    },
+    {
+      "path": "assets/cad/part_099_410.npz",
+      "sha256": "ec76a0f17006b025a8014c889f9f3575da7e8afa5fbc8a42cb92acd92aaa4934"
+    },
+    {
+      "path": "assets/cad/part_099_411.npz",
+      "sha256": "b004858594630b5edbf55ab74a09cfa8d7f21fcd85f2635be6439d90c89193b6"
+    },
+    {
+      "path": "assets/cad/part_099_412.npz",
+      "sha256": "8b58bcefb757652f088d0bd3f9072f4201fb975665848d49687afb62ed351109"
+    },
+    {
+      "path": "assets/cad/part_099_413.npz",
+      "sha256": "f829f0c977e6f29196ee9773313e4f9648bd591babd7d3f736194e3361afece4"
+    },
+    {
+      "path": "assets/cad/part_099_414.npz",
+      "sha256": "f0205c74c09c2e6a52a72bc56dd46b15bffe0b97b0e076a751e8d441cdef024c"
+    },
+    {
+      "path": "assets/cad/part_099_415.npz",
+      "sha256": "587139ad46358091146e064d49e7655604249b3c1d6be59efbde336f1f6bb048"
+    },
+    {
+      "path": "assets/cad/part_099_416.npz",
+      "sha256": "4ce6bd33c85fa745403124a8ab30632f99efc15160fdc262dd33fa0b56f2b880"
+    },
+    {
+      "path": "assets/cad/part_099_417.npz",
+      "sha256": "f1660f5b976b5fe04460c0ca23518a42f64f19504b9e51224b82cc3d15323834"
+    },
+    {
+      "path": "assets/cad/part_099_418.npz",
+      "sha256": "31b71f04225c65b4ec0e64505a7a259821ff83f89ea6b17d3fc905bf098883d2"
+    },
+    {
+      "path": "assets/cad/part_099_419.npz",
+      "sha256": "f10453276086e74a0958ce13440bcb0e0107cb0c2ccda5b227939e860f6603a5"
+    },
+    {
+      "path": "assets/cad/part_099_420.npz",
+      "sha256": "fd3c7861a9bc45d4ec7560a514c0368dec115f3f364bd588cce69bd1dacf88f8"
+    },
+    {
+      "path": "assets/cad/part_099_421.npz",
+      "sha256": "1df789337969d8e473c2b3c551b7c84757541fd98031d02f680bc6d91f6ef571"
+    },
+    {
+      "path": "assets/cad/part_099_422.npz",
+      "sha256": "dc42a47ea79cb8b1564cd3ac935beb1f4bf9149d22ca03c23aacdb51bb3e2165"
+    },
+    {
+      "path": "assets/cad/part_099_423.npz",
+      "sha256": "66e268e407ae5136342937d36696b4d21490a6da5a52698a80760fac3e1c03b8"
+    },
+    {
+      "path": "assets/cad/part_099_424.npz",
+      "sha256": "5344ea03eb6908d7744418ab198cd0caec68a99633b39f164060585f1f199e82"
+    },
+    {
+      "path": "assets/cad/part_099_425.npz",
+      "sha256": "b00a0315f7c598e75a7deafce4990281495a0041ac99774b9336244880ceb9e4"
+    },
+    {
+      "path": "assets/cad/part_099_426.npz",
+      "sha256": "24869557f366e0eedcafba11aeedd6e6b21d0d16aafeb8af62e1745a1976a098"
+    },
+    {
+      "path": "assets/cad/part_099_427.npz",
+      "sha256": "4a28f113bba76a0e7d127d8b285402c1fc314fdbb45ea3f545b436956daf23f3"
+    },
+    {
+      "path": "assets/cad/part_099_428.npz",
+      "sha256": "bf8bb9058f5f996d56d35207aae0da79ec7f53a173f4c4be7364abc64deca317"
+    },
+    {
+      "path": "assets/cad/part_099_429.npz",
+      "sha256": "2587ed1bb86f70b33125b656d419cdff227892f1afaead79e3b922600d05dfeb"
+    },
+    {
+      "path": "assets/cad/part_099_430.npz",
+      "sha256": "a8902f5cf15d57702f719bc255e73128e4b69c3efcb20f63773deed9f21daadf"
+    },
+    {
+      "path": "assets/cad/part_099_431.npz",
+      "sha256": "45a85643d64713442539079f30274cb178d9a65702fc934f1effb852605ad2e3"
+    },
+    {
+      "path": "assets/cad/part_099_432.npz",
+      "sha256": "239eace12fbf5cd73bb0ecf6a8705391f141ebc14e948c8f336374d5913f7cad"
+    },
+    {
+      "path": "assets/cad/part_099_433.npz",
+      "sha256": "899c1fa5ec817aafd5e2a529e55e171f24be5dc814eec29634f5431fccbf4018"
+    },
+    {
+      "path": "assets/cad/part_099_434.npz",
+      "sha256": "8d8037cfc26943b6ef539fc811724b1670538fb3e63c2201d9028d03554f388a"
+    },
+    {
+      "path": "assets/cad/part_099_435.npz",
+      "sha256": "46538a62049b89301947596f20a1befa7466ac1be0480e80c1eec377a924f2e8"
+    },
+    {
+      "path": "assets/cad/part_099_436.npz",
+      "sha256": "b04b0f945453de41483a7fc9dd8420c223e3d848c0d13b8bc690e48cd836d797"
+    },
+    {
+      "path": "assets/cad/part_099_437.npz",
+      "sha256": "ebfb7aa24fd56071701bdc9d31bb72c42cb1f066d6a2f487fb7211ee143c54d5"
+    },
+    {
+      "path": "assets/cad/part_099_438.npz",
+      "sha256": "c7046f8d5df648f075fe38bf2d52fdd4b09786487d85aef96307c1948f60bdac"
+    },
+    {
+      "path": "assets/cad/part_099_439.npz",
+      "sha256": "0c96f57d00f5e6037272cd5a34a88573d55631c621d7b5d3fac9cade97ae1d5b"
+    },
+    {
+      "path": "assets/cad/part_099_440.npz",
+      "sha256": "82bb950d706a76dfabe5c01128c1e392c5a96bdf0dfb5573089a253b75ddb1ee"
+    },
+    {
+      "path": "assets/cad/part_099_441.npz",
+      "sha256": "275468567d47371b48682276b34d5ae2d9c5e7ed1a3fc85df6d83d4bb7c8aa7a"
+    },
+    {
+      "path": "assets/cad/part_099_442.npz",
+      "sha256": "43dbda4e746380c14bf920c7a2c0819da3e13a4fcb13eaf5edf4c6600f5f4015"
+    },
+    {
+      "path": "assets/cad/part_099_443.npz",
+      "sha256": "c7c49553cbfc111453f2073ebef9282d57e207bc0789a656cc7a30c37d65defd"
+    },
+    {
+      "path": "assets/cad/part_099_444.npz",
+      "sha256": "6e719da49ec367b50056ea5c30965db1496062373ab4bb98605ebb68abe28d0e"
+    },
+    {
+      "path": "assets/cad/part_099_445.npz",
+      "sha256": "b13a545f577cbfa60b9fe870a7d4f95ddeebb18b0cdf8c774bbe408f40297c10"
+    },
+    {
+      "path": "assets/cad/part_099_446.npz",
+      "sha256": "484c60875e480709cd752c0a014ce181fb10780bf75cd2b0047cce0b7afdca9b"
+    },
+    {
+      "path": "assets/cad/part_099_447.npz",
+      "sha256": "e5e65e2a86e954d525acb61daabb85fa9d3fb69cb2321a6970519371f87cd65d"
+    },
+    {
+      "path": "assets/cad/part_099_448.npz",
+      "sha256": "ceace6253b55b5cebd1de17044a5dc02e3839547173ba2390b6446b0a5b4f095"
+    },
+    {
+      "path": "assets/cad/part_099_449.npz",
+      "sha256": "a9edb57e357b8c1444de6d4a0868ae2732823e08a384c1f239532f3e82fbcb7c"
+    },
+    {
+      "path": "assets/cad/part_099_450.npz",
+      "sha256": "7480976366e6b4708f36fd514cccc21d3808f0caa6bc53de2e231aba8ae1217d"
+    },
+    {
+      "path": "assets/cad/part_099_451.npz",
+      "sha256": "cc5be4987109c93514f0d4ad6bb3b6d64c12807cbff8b5f5eac4935219aa8406"
+    },
+    {
+      "path": "assets/cad/part_099_452.npz",
+      "sha256": "60cc15476013dadce8ea52e7ac3d1e5c217905a3480dff3a2e7d82d359039b24"
+    },
+    {
+      "path": "assets/cad/part_099_453.npz",
+      "sha256": "de1ffb74112e289c749fa28f3d481686126fd34ebb9f1bca88b0a45e74b1405d"
+    },
+    {
+      "path": "assets/cad/part_099_454.npz",
+      "sha256": "79b399e1d6919e6695b521057c05adad34380f6e8471322cf186923b4ef3ec39"
+    },
+    {
+      "path": "assets/cad/part_099_455.npz",
+      "sha256": "93e7139b634dccfc5ae5e0fdf071ffc91ebe7b4410015b3da70ab54b6b3d3dab"
+    },
+    {
+      "path": "assets/cad/part_099_456.npz",
+      "sha256": "895d09d8ad335d61b8540c3d62d6dc31530613b088210daf2410047d711034b2"
+    },
+    {
+      "path": "assets/cad/part_099_457.npz",
+      "sha256": "f15fbf40623c97f0e2dae68279b5ce41ea1c2e2011f9c2480b614862e6d70159"
+    },
+    {
+      "path": "assets/cad/part_099_458.npz",
+      "sha256": "37c02ef4d05cc5c296861e5f49a573b5d47b1cc83fe82e23324f1011cacb8aa3"
+    },
+    {
+      "path": "assets/cad/part_099_459.npz",
+      "sha256": "aec9bc1ff817119f6f34bfc7d54616f209d2178b2f741731dae8fee5ef80d1c0"
+    },
+    {
+      "path": "assets/cad/part_099_460.npz",
+      "sha256": "4e8d2b60a9f9c19cfbbfb8e7c6c223cc803b984f67bcd216c6a7b180dbb1429c"
+    },
+    {
+      "path": "assets/cad/part_099_461.npz",
+      "sha256": "6c813c77680ad51bb7faf73388a96c4d0316c854efa0f1801af7a2eb8947eb9e"
+    },
+    {
+      "path": "assets/cad/part_099_462.npz",
+      "sha256": "7383ce9278c1db0db7a9b6593c9f70b7c0153398885c23adf4b5e067ac7292ed"
+    },
+    {
+      "path": "assets/cad/part_099_463.npz",
+      "sha256": "eb713a807469e0c83c36ad8df5ba9df30836bbfc39fa7ceab5d343d515d790c2"
+    },
+    {
+      "path": "assets/cad/part_099_464.npz",
+      "sha256": "16df53c849e1cde1bf0e3f629255b18e23c0dead8a618b91608c7669a57e410c"
+    },
+    {
+      "path": "assets/cad/part_099_465.npz",
+      "sha256": "67283b9b263ce818b43595fc763d5d7f0a5c63d17221812aa058f376e288a232"
+    },
+    {
+      "path": "assets/cad/part_099_466.npz",
+      "sha256": "68601a9171fa4a09cc81ad73243f12c1c9b367cd8146938f74801c9dccd5c4f4"
+    },
+    {
+      "path": "assets/cad/part_099_467.npz",
+      "sha256": "eca28a597e768a0db32baf3837526312145fa6fd3b7c798b1ea929f21fe217d0"
+    },
+    {
+      "path": "assets/cad/part_099_468.npz",
+      "sha256": "b3e508d76d154bd9e235de018889f8b9937c9f8bfe874f7d37c8bb1da1cae2c2"
+    },
+    {
+      "path": "assets/cad/part_099_469.npz",
+      "sha256": "94db53c264409d33bc6f0267890ee8fe310416240932d3f89bc2482fce87bc50"
+    },
+    {
+      "path": "assets/cad/part_099_470.npz",
+      "sha256": "5ee74928719377fe0d02aceb22aa63e3e1f312a7b5e2dd8e3bf8e06920e950c2"
+    },
+    {
+      "path": "assets/cad/part_099_471.npz",
+      "sha256": "5692c7ed3435c6db4db32040a08250a6791224d7bb13170d22deab2ea98a90f0"
+    },
+    {
+      "path": "assets/cad/part_099_472.npz",
+      "sha256": "092f05bfdb2b4d04623088f110b41d9b5faee355063d27092eb5c0763656008b"
+    },
+    {
+      "path": "assets/cad/part_099_473.npz",
+      "sha256": "b6ce19c630bdbf50028fe310673e923a72caebae03512d5cc7e63f71c1bc6dd7"
+    },
+    {
+      "path": "assets/cad/part_099_474.npz",
+      "sha256": "704ba785664d4d1357c287fd3f057f8405100d39c47af10fff7f6b1bac94b0eb"
+    },
+    {
+      "path": "assets/cad/part_099_475.npz",
+      "sha256": "1e1e9abd57a380f8160efe661d94496a5e3667c8b61aa00e8498b6c0a7ecb303"
+    },
+    {
+      "path": "assets/cad/part_099_476.npz",
+      "sha256": "14e7f7429cb1b5f6518e4a25157da3abaeb0d6a65ac8b4f366c105d89359afb2"
+    },
+    {
+      "path": "assets/cad/part_099_477.npz",
+      "sha256": "866668a6830ea84b9ca5de81a05bc06bc29db76585243d024b0aa3d0444aaacf"
+    },
+    {
+      "path": "assets/cad/part_099_478.npz",
+      "sha256": "16e0a848799b225214cdaacfbf7ec5477bc92f501661097730b872ced46ed9d7"
+    },
+    {
+      "path": "assets/cad/part_099_479.npz",
+      "sha256": "ec9638a7c5b3eece87f34a16b034fed3e7f6c31d3bef841e38b58d61aa49770f"
+    },
+    {
+      "path": "assets/cad/part_099_480.npz",
+      "sha256": "badba84a8e0660ef9d67f393f596f6ca48941e60caaa44f9884f73f397fd4536"
+    },
+    {
+      "path": "assets/cad/part_099_481.npz",
+      "sha256": "d8a8f4810d9b44e024a894414e1c61ba11999efdac31dad2ab97d0169a9a07b6"
+    },
+    {
+      "path": "assets/cad/part_099_482.npz",
+      "sha256": "35e22cc90b2015a35c7c6c1dea6bff9c27817bf11451fae00b3784772c12d174"
+    },
+    {
+      "path": "assets/cad/part_099_483.npz",
+      "sha256": "e7e77e908b9c54e6e5890c240d4beec9a155c53bba8a5f986a60d70fe7f58f1a"
+    },
+    {
+      "path": "assets/cad/part_099_484.npz",
+      "sha256": "d0ec751f7ff66a80301bf9df9b2d306a6050ba4f00e01c3072ede8e74113ec8c"
+    },
+    {
+      "path": "assets/cad/part_099_485.npz",
+      "sha256": "91e88a67e33c90c0076a55dc9a936b499cfcf4b51f71966f7232ebea3327504b"
+    },
+    {
+      "path": "assets/cad/part_099_486.npz",
+      "sha256": "aa17594a0d2fc41b6b3d301f0a97a2bdf4bc824fc48342c71a2b7616bfb90940"
+    },
+    {
+      "path": "assets/cad/part_099_487.npz",
+      "sha256": "17bb4ebafa5d25ce1e2fda9b6b7411baa3f13782b067a3f1deadfb6b501894cd"
+    },
+    {
+      "path": "assets/cad/part_099_488.npz",
+      "sha256": "5d5c5c75858b2fa25234209b348e9308f8c1a4ccd4257bd59073c135b156fe05"
+    },
+    {
+      "path": "assets/cad/part_099_489.npz",
+      "sha256": "9232a28f3ef835ec5d69f2eaa667664513b276bc768e1a0594842a1ae632d918"
+    },
+    {
+      "path": "assets/cad/part_101_000.npz",
+      "sha256": "6573029553c8ca349d83b8f8a3eef7c985e0992cf763c4897f77485c8b86579e"
+    },
+    {
+      "path": "assets/cad/part_102_000.npz",
+      "sha256": "70c2b3a1602305b3eb3ff00a5546145bdea8f98cb897d76ec282ad93a56476f9"
+    },
+    {
+      "path": "assets/cad/part_103_000.npz",
+      "sha256": "9a49b5e8b238ae2ee4349b4c5ad0f7813afac245afcc207d9b2bae23ed4c0d55"
+    },
+    {
+      "path": "assets/cad/part_104_000.npz",
+      "sha256": "04c76260baee664ee25cce448ec8289a9c7cab6e65f98e73e30a6edda260a0a3"
+    },
+    {
+      "path": "assets/cad/part_129_000.npz",
+      "sha256": "683c579f1d95d4f498b51ede36fb35a93845146f8a4b271afd803a02e96eaf67"
+    },
+    {
+      "path": "assets/cad/part_137_000.npz",
+      "sha256": "657a3ba54c1b76d40d64b60b31aefb6124eccd7b25a72dfe8f5cdc6c8969739e"
+    },
+    {
+      "path": "assets/cad/part_137_001.npz",
+      "sha256": "136a1516205e67ee33543fd44cbf4fbc519e4874c460cc888103c1fcd516c92b"
+    },
+    {
+      "path": "assets/cad/part_137_002.npz",
+      "sha256": "0a411b4ce0cfa65e7944e18aa534b0d74bf5751be8bcd0ee8e54846d92f778e3"
+    },
+    {
+      "path": "assets/cad/part_137_003.npz",
+      "sha256": "7fa8a02864f82661fed139aa8a2ce60fbc0d14d52fcb3c97a5fc2509a303c68c"
+    },
+    {
+      "path": "assets/cad/part_137_004.npz",
+      "sha256": "5220f5c2e19d8c7beb8010b31fd3f6f2f673783324811f284b2a04d27a74c2cd"
+    },
+    {
+      "path": "assets/cad/part_137_005.npz",
+      "sha256": "e15003552dc4fd0002363ac1e0ec7cc07fc31c13ee712354b93cb006a748133f"
+    },
+    {
+      "path": "assets/cad/part_137_006.npz",
+      "sha256": "929694dae4c2d442326a09e9f37f2ffa740f2f7231c6558fcb81c176c904eeee"
+    },
+    {
+      "path": "assets/cad/part_137_007.npz",
+      "sha256": "689d49250cbde9a6fed0ec678dc833eaef02bb802076b3e6672804a527d97df8"
+    },
+    {
+      "path": "assets/cad/part_137_008.npz",
+      "sha256": "62cffb76d1bd8c750ae29224457aa664c731d213af532e7fa14acfdd5e630870"
+    },
+    {
+      "path": "assets/physics_manifest.json",
+      "sha256": "7666801662be6419ddcc509e5e18d71fb6d55f0686809e78af795bd291712f8e"
+    },
+    {
+      "path": "assets/piper/MENAGERIE_LICENSE",
+      "sha256": "e32d78fd3761052ab0b2bb42fef8a7a9ad3f298d315d305333c349d2aff1f134"
+    },
+    {
+      "path": "assets/piper/Piper.usdc",
+      "sha256": "70a57387914aaf532196a0906a5ff1cf921d91427fa30363d5466da7ad32516e"
+    },
+    {
+      "path": "assets/piper/agilex_piper/LICENSE",
+      "sha256": "e32d78fd3761052ab0b2bb42fef8a7a9ad3f298d315d305333c349d2aff1f134"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/base_link.stl",
+      "sha256": "fd9c5c5816513cae313b6bee70f95474faadd136eb3ea19c68ffa451dfcd962a"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link1.stl",
+      "sha256": "2288b210ac2a4a0a6150cbe024870e6d1eee21dea320d5d6d19d17eb3099b8ea"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2.stl",
+      "sha256": "02e1d9f50eafe7ed69f2352317871e24f758c6181c2c2b192d43999122bc48aa"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_0.obj",
+      "sha256": "2f44a3bfb67e36f2fb148ef4021ec18a644365b0bb7f43b2f5fdcaef8c42970d"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_1.obj",
+      "sha256": "5b65b00f6046695a4911f14cc95e5022fc68aa5a456932f2d91d1d80dabd05f4"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_10.obj",
+      "sha256": "c4b0ac50cdf34d6774c9dd248ac79450d2077497c1696443a02e36d25f1b724c"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_11.obj",
+      "sha256": "525a33293c587749f6cfa6f4e0341a0e791be887e7e72b5493feb53dca74e4d5"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_12.obj",
+      "sha256": "f2736682eb7d11e96cbded267e617f0512c17d3b85fd047575c265d3780c4728"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_13.obj",
+      "sha256": "d3ec5463a6a9c5ccef97475514d4a536739eba3701c5a8a1a196813e27ec2a46"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_14.obj",
+      "sha256": "9faa61dbe96d976271574458ad9aa5883d6b663770a191fb62f8b8dd78d389d4"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_15.obj",
+      "sha256": "a39acb181508ebb84b9269438f275fe57c26dcdeb4b64856fb4251975ce78cbd"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_16.obj",
+      "sha256": "273b405e484c5ae97c442732590ea0e9dfa7af99cf5c2680515f091b6591f526"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_17.obj",
+      "sha256": "c62f2c6de9f94def5f46c79c57e605464888804660599790ae0c3cf1b996ed92"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_18.obj",
+      "sha256": "3ce81fde3f5605af76340686dd82e67372dfcd2fe15c08bb5a0dbe275b400b70"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_19.obj",
+      "sha256": "39691e367fff1b6dd176c7e27cf8496e6166e41e3f26d98ba4f562834aa3aa57"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_2.obj",
+      "sha256": "9b0c2ca0300bc1366a29bd0e71d8275c6f81f311349f783845cf6d1bec59de46"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_20.obj",
+      "sha256": "f7123aa41c3b043788097b8660728eed3cbce327d0f54f23959d31e302b28557"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_21.obj",
+      "sha256": "6ffff4a218cd218de6041cc3425189fa737c74ed3cbf17de79401f9673d1a524"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_22.obj",
+      "sha256": "9b0be27413ffdba150f63c456aa7ccb5ed9cd2cc907adf8e09824263c6edf63b"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_23.obj",
+      "sha256": "e0a34cd191bfedfc0a71c1bf478222c9d694dc305bf59efb37b357260cc90335"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_24.obj",
+      "sha256": "2012cbea054ddefb6f7308e86be07e4a382a5f516673f4f95fb77250bc2dc1cc"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_25.obj",
+      "sha256": "a44629754983f45de28d7a9ad827ea30d2e6ee9565a7741f86f505636808ddfb"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_26.obj",
+      "sha256": "f2c2140893951632fc4f0f4c5428cdac234c131d0e3dbcddf4e90c3446663f11"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_27.obj",
+      "sha256": "a8078b9214cf7c8980dc567bd6ab6367b98ff0f568e907867554458fa1b1ab93"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_28.obj",
+      "sha256": "b72a71a458fc99d2429991fb3d0e86b717d93af2c489dafdcdff6629ac7ee0ac"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_29.obj",
+      "sha256": "56c22bba80c0b62036148b9b0e7844a342d6dd485fc0570d98b84a7cdb63cbec"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_3.obj",
+      "sha256": "b77b1bb82f0884edfce81287d63af47f9182975dfebd4f6698f52610e085481b"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_30.obj",
+      "sha256": "525d7dfae5bcbb7d60c86ca52103a6def0b47fa0ae18dadda7f5e2282d1fd894"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_31.obj",
+      "sha256": "db4ebec6fdcdd5f7a9cfe0986b3d7680bad4d71708f3dacb5c0ff7c9842d8632"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_4.obj",
+      "sha256": "30e76263f4b8c94b7df6b62f846ac8cb46d32d11fbc1b84e4a417993e09b0e06"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_5.obj",
+      "sha256": "43b61bb3fdc6ad91b973b860b11f59094bb400497e19de76725698dde2c87cff"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_6.obj",
+      "sha256": "1d8c48045ea3da9d40bc5dad27d589f44ea705867f53e8546c13af88c32238d6"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_7.obj",
+      "sha256": "7036e70d8e869de5d52f2a0cb6661430e9a0a3dfbcf9c08f3cf6344a8893fcbc"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_8.obj",
+      "sha256": "5201670ce6c0f34de7770f4079b83d5fb2f815c60e6af69b545e055b74e99092"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_9.obj",
+      "sha256": "af4a6540278f1694def7f09a355bd967e7840dc67ea02b5e75cf9a5cec348315"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_gray.stl",
+      "sha256": "891335b5109fb65d3dddb4888dc0c318bca33b7fb6809ab31a6998dbf848a4a6"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link2_red.stl",
+      "sha256": "1279d1bbf9ffee557ec9ee95eefd80e86cf88ed7d7960a6bd56e6871e56d335b"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3.stl",
+      "sha256": "3ed8aa63ae21403d85d0f818d4d6a098eff435b2eb7d2372306857c9c5538f50"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_0.obj",
+      "sha256": "eb211f9bce1811834760b1387aab0e8c1ff11ebd3bb5aa89fa3fe2cc537e51c1"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_1.obj",
+      "sha256": "2e880f0454de98559bae42e8b7d323e5226692e4af9f8a50ed4b7f8e6dc906e9"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_10.obj",
+      "sha256": "d314f8101be5ba36289c4c7475a5c45504e09c9a9fd453d3167ec410833e3823"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_11.obj",
+      "sha256": "4c8ab2f5fb630127d954cf6be38da416b8627204643f1d4abd4b055d270bd346"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_12.obj",
+      "sha256": "bb3b1f3200ac8c6fb3807db2f032819e9cba9a942b48d0ee8dc5777c7507e4f5"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_13.obj",
+      "sha256": "69b34c59953286bc059a88a38d7fb818881a419ee2b03d801a3f6407c23cc525"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_14.obj",
+      "sha256": "9fc1bacbb5c7c4fc1006aca33bc6ca94717edc9e2415f94773d7d645c14b47e7"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_15.obj",
+      "sha256": "c21278046e13ef3875e6703ed55b5b50837c78072d1b30218e61873f88896553"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_16.obj",
+      "sha256": "a9d63ea9f2a334e2f68c657ad3493c294caedaab3bf1fe3efd89063c62a6d04b"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_17.obj",
+      "sha256": "a540b4325a096b17575f853165ba9c57b3743255f88c2d1076c916de397e24bd"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_18.obj",
+      "sha256": "3315ddfb4fb0cc496411284f01575205bb665810e47e2a03e3d96a570490ef57"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_19.obj",
+      "sha256": "b945dc6e756c049bf6734dab4a485374ce6cefca00478f2e06520664003911e0"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_2.obj",
+      "sha256": "61f9aa738ed625e189d401ed380ae4198e7317854ea352ab1494aa760de6d522"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_20.obj",
+      "sha256": "c622a302f1beb5d536178c6d2d4ed040d3813418c70e624bdbaa3e518392ab8e"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_21.obj",
+      "sha256": "d4cddc3ab6e624953f617dd0bde38a4ba16c896cde08fe145a3c5de4374e41d8"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_22.obj",
+      "sha256": "cebfa57377d59979668eaf5138ae67cfb4e4174f35dd399cb8bcb3ba579b5f30"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_23.obj",
+      "sha256": "0c4baba793261715bf3d0b08402306f4fcc7c0b677d61ae92ae14abbf6eac92d"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_24.obj",
+      "sha256": "ef5b5780161af47cda0651416b43c377a95adffb1d095e270cf4722e81811da9"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_25.obj",
+      "sha256": "99e9de5b421cec36ba4755737832e80615a478a2bfde7dff21ce46f0843c3dd5"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_26.obj",
+      "sha256": "d95e4318b185e58def277c7365efb3bbeff929f8400e266f686361bf7876ccc6"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_27.obj",
+      "sha256": "5d38cceb70f130efe6a2d77dc4dc58d2bed7f1679fbbae6c48e58d5a0c58a5ab"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_28.obj",
+      "sha256": "62c52edf1d67808f7f6739b0ba2fc387b0465f362f50eba415d459f2b6241148"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_3.obj",
+      "sha256": "82430d358437e045d74d0f829acc27fbd30900dd59bc113ed5bbc146524e5afa"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_4.obj",
+      "sha256": "bd40cb87fff5c678b571b1abbb3435618b07c7fab5875f71c894a434a7203254"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_5.obj",
+      "sha256": "ed69d967cb2c1b4533042727ba3a1d56148afdc13bdea019b05c51ddd6bd42a3"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_7.obj",
+      "sha256": "334b08b12313bffcc34af5cc9af8a08073d25ce9fd1db9d518087f1ee080476b"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_8.obj",
+      "sha256": "58893e8ea1f2a1a732689747513b4d4855863c7f65f3c21594d0c8dceeebe002"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link3_9.obj",
+      "sha256": "b5805f1cca9993e06f34d20e703d3ccee6dddedb25cb6c4f14d53dab856b95d3"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link4.stl",
+      "sha256": "e58f7bfa284c7a6a23faf3945ffba5735d5d7c168953d8947c8ff09428f8881a"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link4_2.obj",
+      "sha256": "8ff1075944a0ac7f54295b44cf6d1474daf81e968f19c03ac892b921aaa6cb85"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link4_3.obj",
+      "sha256": "1f76a433db58d61e71364d08223341de0d900cc048aa02f481568d919f06ec05"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link4_4.obj",
+      "sha256": "49d3390041498df885e647ff9e00af72c18feb16d421a074771c87662e34d3f6"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link4_5.obj",
+      "sha256": "a180f6d5aa83e7153d8b32257f35ca08c8520ddffad0344959a7ff40117a63d2"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link4_6.obj",
+      "sha256": "755bed6a3ea29a45ce000fa42db84e6eb5d4f719c04f6f7e52705df933027c1c"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link5.stl",
+      "sha256": "76d638a20581ce52befc3adc360bf7cf769937befc03803a485e6c689ce316fd"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link5_2.obj",
+      "sha256": "b12395b1f63009f3b716a0a18519693e1114205f2c90c61fca75c00faa00252e"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link5_3.obj",
+      "sha256": "05feb3afbc6d4a0114561237bdafc10d28a6743c9c1912503be3b9567551d99a"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link5_4.obj",
+      "sha256": "76a6db8f453e627871a6000f50cdfb8ea6603c30ff2c985f3a2ef72c4e20273d"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link5_5.obj",
+      "sha256": "7e5e43c40857ac14b5b2a60456a55cd0bc60162f8151348c7b2c47bfa5d4513a"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link5_6.obj",
+      "sha256": "bedac642badd06af0d9a5834eda868f1577a926fad59e6d15a5d5252a3d950f5"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link5_7.obj",
+      "sha256": "52b6bff4dfd2f3fe18b2fb676d05f2da30ab4053300c11ef0e1dbfab46058028"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link5_8.obj",
+      "sha256": "ee698e03a1ed3828abca997290ca93aef140476616ab81d7baacd9c45fc6698a"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link6.stl",
+      "sha256": "e0b2050ba81a45c79c045b9f13e3d1dd11f84bca1beb12eebc3102651c8476cf"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link7.stl",
+      "sha256": "907dcdd10498a9d2e9317e42f550570a4ca522d1c4ff7b7c8721fd5cb951e481"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/link8.stl",
+      "sha256": "5552c0fda737f3abfa1e324ee8a4284dc473a17a0ca5fcbf35d61ca3e6701a18"
+    },
+    {
+      "path": "assets/piper/agilex_piper/assets/linke2_dark_gray.stl",
+      "sha256": "6d2ef825b5f4291be6e44e4fb7cdae03eac3a3df08b0d777b776690ec9d07426"
+    },
+    {
+      "path": "assets/piper/agilex_piper/piper.xml",
+      "sha256": "acda99733d0fc09ec8f750cf14dd8e1548414d4e51ec670c8ed88def3b410a97"
+    },
+    {
+      "path": "assets/piper/cad/CameraMount.npz",
+      "sha256": "23fb7726fba2561cce39b6239827cd7e8502890f4929aa84d3604562c18dea96"
+    },
+    {
+      "path": "assets/piper/cad/DabaiDC1_00.npz",
+      "sha256": "013da64f9c2be76904435713cdb99f22c13b64400c3e67f678250b0b47e6902d"
+    },
+    {
+      "path": "assets/piper/cad/DabaiDC1_01.npz",
+      "sha256": "6ba2b93b6bfb919570176a70757633d52ade471b2db6f0c33c7a6f32731e0f6f"
+    },
+    {
+      "path": "assets/piper/cad/DabaiDC1_02.npz",
+      "sha256": "240c8632c40095add8bed57b7eea9dee6879a29580797e036206cde023531a43"
+    },
+    {
+      "path": "assets/piper/cad/DabaiDC1_03.npz",
+      "sha256": "16a4efdebb61be3727b583e347a8308f814d5ddb6592ddfbf6292a4b0481c3b2"
+    },
+    {
+      "path": "assets/piper/cad/DabaiDC1_04.npz",
+      "sha256": "68f108965d6b5b13ac8d7ab1e926b802177b559b5e8651d6ad9822bf80ad5735"
+    },
+    {
+      "path": "assets/piper/cad/DabaiDC1_05.npz",
+      "sha256": "dad181c340a6951e1dde5824e7bc7525752ff77b565dfa10af59b7c5063631bf"
+    },
+    {
+      "path": "assets/piper/cad/DabaiDC1_06.npz",
+      "sha256": "0fb9dcd96b657a66a6ebfeced9291a459640a15e605b996f2a453f5821617511"
+    },
+    {
+      "path": "assets/piper/cad/DabaiDC1_07.npz",
+      "sha256": "beeae717f48d1d49e2c119e5b7c11a26df0447900bc4d936c82ff13e5f619fff"
+    },
+    {
+      "path": "assets/piper/cad/DabaiDC1_08.npz",
+      "sha256": "c9cd45b906e7db1dddf4e1d8ff6b3999e1e168a25f1634d98467f4df8faa45e2"
+    },
+    {
+      "path": "assets/piper/cad/M-COMA-340012-B.STEP",
+      "sha256": "738dbe40b6edb229f692112f8fc0c736b032b15fe9d7a26c479e9d1c53892288"
+    },
+    {
+      "path": "assets/piper/cad/manifest.json",
+      "sha256": "cce219522242f606aa2638d4169e37f8ba415083dbde18297a875bfc985df65d"
+    },
+    {
+      "path": "assets/piper/cad/orbbec_camera.step",
+      "sha256": "745d625a9d7c569140aa88c1a21033f0079798643ef4b0589da141609826f9ed"
+    },
+    {
+      "path": "assets/piper/source_surfaces/arm_nameplate.png",
+      "sha256": "2454e829a3fbcdf649abb9de8ffa7a51dfc1d6635fde66768fe9294b74d86256"
+    },
+    {
+      "path": "assets/piper/source_surfaces/forearm_nameplate.png",
+      "sha256": "2ac5fb6e18d02e8e427343801eb92ee9538b4e8bf1eaf378eea7a90b38a2627e"
+    },
+    {
+      "path": "assets/piper/source_surfaces/joint_badge.png",
+      "sha256": "5da7bcde3db917fe103b4ca2610fbf2c1796e947318794f54152300aa4bf2dd8"
+    },
+    {
+      "path": "assets/piper/surfaces/arm_nameplate.png",
+      "sha256": "2454e829a3fbcdf649abb9de8ffa7a51dfc1d6635fde66768fe9294b74d86256"
+    },
+    {
+      "path": "assets/piper/surfaces/camera_window_mask.png",
+      "sha256": "034c373561073dcbd96447a1d5e4c0f7877dfca4c9e769b14683910252799c2b"
+    },
+    {
+      "path": "assets/piper/surfaces/forearm_nameplate.png",
+      "sha256": "2ac5fb6e18d02e8e427343801eb92ee9538b4e8bf1eaf378eea7a90b38a2627e"
+    },
+    {
+      "path": "assets/piper/surfaces/joint_badge.png",
+      "sha256": "5da7bcde3db917fe103b4ca2610fbf2c1796e947318794f54152300aa4bf2dd8"
+    },
+    {
+      "path": "assets/piper/surfaces/polymer.png",
+      "sha256": "9e039d514136cc6dd6195719eced3647f13b2ee60a75104725cfcc3409f79532"
+    },
+    {
+      "path": "assets/piper/surfaces/polymer_normal.png",
+      "sha256": "7864c1a45cdc0112694cccf117ab5d167835baefbf46ca9391bc091df5f609f3"
+    },
+    {
+      "path": "assets/piper/surfaces/polymer_rough.png",
+      "sha256": "539f04bbba3bd5f7982a5bda8700faf093403885b85dd63a5e70ccad424be431"
+    },
+    {
+      "path": "assets/piper/surfaces/silver.png",
+      "sha256": "8e2d915f62a42f2a2ff5afe7c12177b650bfff015cc326205be98bfdfc20f301"
+    },
+    {
+      "path": "assets/piper/surfaces/silver_normal.png",
+      "sha256": "7b5b6361688e42621c3603c188ee5e9a2eb4b41db4965fa9acf217bf0ee37609"
+    },
+    {
+      "path": "assets/piper/surfaces/silver_rough.png",
+      "sha256": "9b7cd5be68bfa95155d763d4e83ebc0780f685df508c3f217270c38c050bff3e"
+    },
+    {
+      "path": "assets/piper/surfaces/warning_white.png",
+      "sha256": "9290711aff109fc14be2fcc9fbcea17035785812848c1c24eeececa0b5e0f210"
+    },
+    {
+      "path": "assets/piper/surfaces/warning_white_front.png",
+      "sha256": "9290711aff109fc14be2fcc9fbcea17035785812848c1c24eeececa0b5e0f210"
+    },
+    {
+      "path": "assets/piper/surfaces/warning_yellow.png",
+      "sha256": "c6e1d59b7fcf059322ccd290c9a0d3f8da315ce6a63cc3d8f5219dd0f186441f"
+    },
+    {
+      "path": "assets/piper/surfaces/wrist_warning.png",
+      "sha256": "3e2b782d1323f0e3fabace10669a86859b738269466d90589e91aea7d3c42097"
+    },
+    {
+      "path": "assets/surfaces/agile_plate.png",
+      "sha256": "c89755b5de61feba74ecb3ae091bdaf66605f6d7a88976e934b5aa16da8dd122"
+    },
+    {
+      "path": "assets/surfaces/column_brand.png",
+      "sha256": "4e0f34f29a8f6ee68dc5d5a2bba12bd63ec06e5169cbe9ca5a760003c7f85a18"
+    },
+    {
+      "path": "assets/surfaces/column_product.png",
+      "sha256": "b0984aaf502aaf6065bce4495a95655a29e781aa400993546535f550b1eab4d5"
+    },
+    {
+      "path": "assets/surfaces/column_qc.png",
+      "sha256": "8c4dd80d4b2f0c55fddebbe874092285c7f53cfdc6f39a077ac8c8289cf9a906"
+    },
+    {
+      "path": "assets/upstream/manifest.json",
+      "sha256": "30b634027b0828fb11ba15465ae52c85c578189dae41b8edcd7a3b2b912238c1"
+    },
+    {
+      "path": "assets/upstream/meshes/steering_wheel_d8448b885692.obj",
+      "sha256": "7049cd4e26856ae7d87efbfaad6432cdece94bf73855ffd1f599284eac7488d0"
+    },
+    {
+      "path": "assets/upstream/meshes/wheel_v3_d45ddac792ac.obj",
+      "sha256": "f516e07c296e4d9e3e930dcfdc79dcd7e8b57fc7f0b3153f4cf205dc0ccec31e"
+    },
+    {
+      "path": "assets/upstream/robot.urdf",
+      "sha256": "d76da4b44149026db15417c06b6d9a78142416fa7c7c89daf5d698079be7bf66"
+    },
+    {
+      "path": "configs/aloha_config.json",
+      "sha256": "d30f572441feb9014e9cf7cdfa95e8ce452356e74751eb675f47769816e570d6"
+    },
+    {
+      "path": "configs/piper_config.json",
+      "sha256": "f76fa92406d8a3d78fdfde79e0d129823bfb47effbd15857b1642eb1ebd5b3c2"
+    },
+    {
+      "path": "configs/piper_preserved.json",
+      "sha256": "d9c4edce1aefc5d695b344b06641c1291bc5ac070b49a9fe61513aa7cd19faa4"
+    },
+    {
+      "path": "scripts/aloha_appearance.py",
+      "sha256": "d837069a1ae56fe191f48d9b456bf4a604cb1bd949bdf24bc41db2bce26c41d0"
+    },
+    {
+      "path": "scripts/aloha_camera_ui.py",
+      "sha256": "d165d6592424e8126cf3c75e062a758f49683c1fe2875998019c54af45359551"
+    },
+    {
+      "path": "scripts/aloha_cameras.py",
+      "sha256": "5c47d24a176dd5fef25d922b25df173bc1589d591042b046add51be7c309fa49"
+    },
+    {
+      "path": "scripts/aloha_model.py",
+      "sha256": "503ea034f14867441342f567d1eeb3121056c8b320812fd17c00918e0cfafdb8"
+    },
+    {
+      "path": "scripts/aloha_physics.py",
+      "sha256": "dc0438531a925d459c9b9e2c880eb84fbc1a0c8a0efdc071a3d41ec3f0b37193"
+    },
+    {
+      "path": "scripts/aloha_scene.py",
+      "sha256": "3bff411dd222174cb96b2ffc9625f1edc479fb4854cc0c59c4ea0a7ca0aca001"
+    },
+    {
+      "path": "scripts/install_deps.sh",
+      "sha256": "b34e499b1b4d85a59aef158f0ff47e3317b7591261ca26dea0a9c320156d5261"
+    },
+    {
+      "path": "scripts/paths.py",
+      "sha256": "0f3aa77e6e73686f932d5ba6db40bbbcf371fa2c011e540de897f5b47c816851"
+    },
+    {
+      "path": "scripts/piper/__init__.py",
+      "sha256": "c269de5a4752396184331ef176309d1ffbbed899f13036037e7ec8ec5cd79ba2"
+    },
+    {
+      "path": "scripts/piper/geometry.py",
+      "sha256": "d895a0ea1ed4f2f20a5caea70fdf360df092576736180c4f352341762cbe7ad4"
+    },
+    {
+      "path": "scripts/piper/model.py",
+      "sha256": "9b7789db67bac78f0a9c7c589c245ab20300371cf8d142a7eb43d4df8e96cc0e"
+    },
+    {
+      "path": "scripts/piper/robots.py",
+      "sha256": "55c68d344536bfe7075b35a8349fdab23c91449e62b5ccdcd6aecf5079363d7b"
+    },
+    {
+      "path": "scripts/piper/routing.py",
+      "sha256": "14095820ea5d3d45b8c42bc878740ecd8d05491ee9109c76618cb1f357c13a57"
+    },
+    {
+      "path": "scripts/requirements.txt",
+      "sha256": "79fc02ec4d94471e9d910fad1d4db9837095905474ac16623f2ac1b32408a04c"
+    },
+    {
+      "path": "scripts/run.sh",
+      "sha256": "c838bde32336adcf77ddc1c6c772fd09ad819613f0ba4591a48a3c58c30b69cd"
+    },
+    {
+      "path": "scripts/runtime.sh",
+      "sha256": "5d6021b5fc6ec8f4866d486eebc496de5b4ce421c1deeed9a95b26866b198a50"
+    },
+    {
+      "path": "scripts/source_physics.py",
+      "sha256": "bf10321e156aabab140affb59aca2743decf7f8e4b63c1f6f15ec6ec15bf6029"
+    },
+    {
+      "path": "scripts/split_aloha.py",
+      "sha256": "7452ffdc6a4360622574a078ce2143efb84317cdeebc970e8c440ac20392b6eb"
+    }
+  ]
+}

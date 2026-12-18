@@ -1,0 +1,114 @@
+#usda 1.0
+(
+    defaultPrim = "Microwave"
+    endTimeCode = 1000000
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @visual.usda@
+    ]
+    timeCodesPerSecond = 1000
+    upAxis = "Z"
+)
+
+over "Microwave"
+{
+    custom string runtime:required = "envs.close_microwave.physics and envs.close_microwave.mechanism evaluate the door latch and resistance"
+
+    def PhysicsScene "Physics"
+    {
+        vector3f physics:gravityDirection = (0, 0, -1)
+        float physics:gravityMagnitude = 9.81
+    }
+
+    over "body" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, 0, 0.13)
+        float3 physics:diagonalInertia = (0.11725729, 0.19147916, 0.2062098)
+        float physics:mass = 9.1
+    }
+
+    over "door_hinge" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.176, -0.0016, 0.118)
+        float3 physics:diagonalInertia = (0.005036333, 0.015286666, 0.010400333)
+        float physics:mass = 1
+    }
+
+    over "turntable" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, 0, 0)
+        float3 physics:diagonalInertia = (0.00092, 0.00092, 0.00184)
+        float physics:mass = 0.35
+    }
+
+    over "button" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.1763, -0.1445, 0.038)
+        float3 physics:diagonalInertia = (0.0000041541666, 0.00001958264, 0.000015728472)
+        float physics:mass = 0.05
+    }
+
+    def PhysicsFixedJoint "FixedBase" (
+        prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+    )
+    {
+        rel physics:body1 = </Microwave/body>
+        bool physxArticulation:enabledSelfCollisions = 0
+        int physxArticulation:solverPositionIterationCount = 16
+        int physxArticulation:solverVelocityIterationCount = 4
+    }
+
+    def PhysicsRevoluteJoint "door_hinge_joint" (
+        prepend apiSchemas = ["PhysxJointAPI"]
+    )
+    {
+        uniform token physics:axis = "Z"
+        rel physics:body0 = </Microwave/body>
+        rel physics:body1 = </Microwave/door_hinge>
+        bool physics:collisionEnabled = 0
+        point3f physics:localPos0 = (-0.213, -0.1265, 0.012)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (0, 1, 0, 0)
+        quatf physics:localRot1 = (0, 1, 0, 0)
+        float physics:lowerLimit = 0
+        float physics:upperLimit = 110
+        float physxJoint:jointFriction = 0
+    }
+
+    def PhysicsFixedJoint "turntable_joint" (
+        prepend apiSchemas = ["PhysxJointAPI"]
+    )
+    {
+        rel physics:body0 = </Microwave/body>
+        rel physics:body1 = </Microwave/turntable>
+        bool physics:collisionEnabled = 0
+        point3f physics:localPos0 = (-0.033, -0.0027, 0.057)
+        point3f physics:localPos1 = (0, 0, 0)
+        float physxJoint:jointFriction = 0
+    }
+
+    def PhysicsPrismaticJoint "button_joint" (
+        prepend apiSchemas = ["PhysxJointAPI"]
+    )
+    {
+        uniform token physics:axis = "Y"
+        rel physics:body0 = </Microwave/body>
+        rel physics:body1 = </Microwave/button>
+        bool physics:collisionEnabled = 0
+        point3f physics:localPos0 = (0, 0, 0)
+        point3f physics:localPos1 = (0, 0, 0)
+        float physics:lowerLimit = 0
+        float physics:upperLimit = 0.02
+        float physxJoint:jointFriction = 0
+    }
+}
+

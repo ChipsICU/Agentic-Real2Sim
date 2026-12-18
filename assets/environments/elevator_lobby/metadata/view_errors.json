@@ -1,0 +1,30 @@
+{
+  "wide": {
+    "agent": 12.321,
+    "previous": 36.618
+  },
+  "elevator": {
+    "agent": 8.442,
+    "previous": 23.021
+  },
+  "bins": {
+    "agent": 8.376,
+    "previous": 19.995
+  },
+  "directory": {
+    "agent": 6.757,
+    "previous": 26.839
+  },
+  "reverse": {
+    "agent": 12.346
+  },
+  "second_bin": {
+    "agent": 7.594
+  },
+  "exit": {
+    "agent": 11.122
+  },
+  "corner": {
+    "agent": 14.178
+  }
+}

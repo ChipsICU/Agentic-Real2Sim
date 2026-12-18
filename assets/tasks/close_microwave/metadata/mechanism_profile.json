@@ -1,0 +1,195 @@
+{
+  "units": "SI; button +y inward; door positive opening about -z",
+  "total_mass_kg": 10.5,
+  "total_mass_source": "Experience-based prior for a compact microwave; user authorized estimation, not weighed",
+  "mass_split_kg": {
+    "body": 9.1,
+    "door": 1.0,
+    "turntable": 0.35,
+    "button": 0.05
+  },
+  "button": {
+    "peak_n": 21.8,
+    "release_stroke_m": 0.018,
+    "max_travel_m": 0.02,
+    "loading_knots_m_n": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0011214953271028037,
+        2.8
+      ],
+      [
+        0.0022429906542056075,
+        4.1
+      ],
+      [
+        0.003364485981308411,
+        5.8
+      ],
+      [
+        0.004485981308411215,
+        7.8
+      ],
+      [
+        0.005607476635514018,
+        10.2
+      ],
+      [
+        0.006728971962616822,
+        12.1
+      ],
+      [
+        0.007850467289719625,
+        12.8
+      ],
+      [
+        0.00897196261682243,
+        13.1
+      ],
+      [
+        0.010093457943925232,
+        14.8
+      ],
+      [
+        0.011214953271028037,
+        13.3
+      ],
+      [
+        0.01233644859813084,
+        15.9
+      ],
+      [
+        0.013457943925233643,
+        17.0
+      ],
+      [
+        0.014579439252336446,
+        18.3
+      ],
+      [
+        0.01570093457943925,
+        19.4
+      ],
+      [
+        0.016822429906542053,
+        20.5
+      ],
+      [
+        0.016990654205607473,
+        20.3
+      ],
+      [
+        0.017158878504672896,
+        20.5
+      ],
+      [
+        0.017327102803738316,
+        20.8
+      ],
+      [
+        0.017495327102803736,
+        21.1
+      ],
+      [
+        0.01766355140186916,
+        21.0
+      ],
+      [
+        0.017831775700934575,
+        21.3
+      ],
+      [
+        0.018,
+        21.8
+      ]
+    ],
+    "return_spring_n_m": 120.0,
+    "damping_n_s_m": 2.0,
+    "force_displacement_source": "Video force-time samples mapped linearly from t=2.0 to t=18.05 s onto 0 to 18 mm; constant speed ASSUMPTION"
+  },
+  "door": {
+    "closing_peak_n": 11.6,
+    "lever_arm_m": 0.352,
+    "lever_arm_source": "model hinge to right door edge; geometry estimate, not separately measured",
+    "closing_peak_torque_nm": 4.0832,
+    "closing_ramp_width_rad": 0.06981317007977318,
+    "latch_hold_stiffness_nm_rad": 350.0,
+    "latch_hold_damping_nm_s_rad": 3.0,
+    "pop_open_torque_nm": 0.18,
+    "pop_open_range_rad": 0.20943951023931956,
+    "hinge_damping_nm_s_rad": 0.16,
+    "max_angle_rad": 1.9198621771937625,
+    "relatch_angle_rad": 0.0013962634015954637
+  },
+  "links": {
+    "body": {
+      "mass_kg": 9.1,
+      "com_m": [
+        0,
+        0,
+        0.13
+      ],
+      "inertia_diagonal_kg_m2": [
+        0.11725729166666667,
+        0.19147916666666664,
+        0.20620979166666664
+      ]
+    },
+    "door": {
+      "mass_kg": 1.0,
+      "com_m": [
+        0.176,
+        -0.0015999999999999903,
+        0.11800000000000001
+      ],
+      "inertia_diagonal_kg_m2": [
+        0.005036333333333333,
+        0.015286666666666665,
+        0.010400333333333333
+      ]
+    },
+    "turntable": {
+      "mass_kg": 0.35,
+      "com_m": [
+        0,
+        0,
+        0
+      ],
+      "inertia_diagonal_kg_m2": [
+        0.00092,
+        0.00092,
+        0.00184
+      ]
+    },
+    "button": {
+      "mass_kg": 0.05,
+      "com_m": [
+        0.1763,
+        -0.1445,
+        0.038
+      ],
+      "inertia_diagonal_kg_m2": [
+        4.154166666666666e-06,
+        1.958263881666667e-05,
+        1.572847215e-05
+      ]
+    }
+  },
+  "force_video": {
+    "file": "微信视频2026-11-30_145052_535.mp4",
+    "sha256": "dd7402ad79d47b98c5e7dbec3c046235e5de71159b951e564972e350624e68f5",
+    "transcription_sha256": "b3ba367b583a9340bd91e43c6c43124dc5decb229f18dd44d28784bb2e580706",
+    "readings": 36,
+    "reading_uncertainty_n": 0.2
+  },
+  "assumptions": [
+    "Total mass 10.5 kg is an experience-based estimate authorized by the user; mass split, COM and inertia are assumptions.",
+    "Video supplies force versus time only; force versus displacement needs an assumed time-to-displacement mapping.",
+    "Button return spring, damping, door pop-open torque, closing ramp width and latch holding stiffness are unmeasured operational priors.",
+    "Closing 11.6 N is a peak near latching, not a constant hinge friction or an opening force.",
+    "Fixed-base virtual force fixture validates model implementation, not real-robot contact or identified hardware fidelity."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "asset_id": "microwave_oven",
+  "asset_type": "task",
+  "origin": {
+    "archive": "microwave-model-r07.zip",
+    "archive_sha256": "2be3780be0a33035da9edac77fd7c29635855b686d25d81543ecf0bed44f81c0",
+    "archive_verified_on_import": true
+  },
+  "files_sha256": {
+    "README.md": "619e9d41cd387d7a6a3e47079e4cf2f1ebef734a4a7f85bb907a024183eca986",
+    "metadata/camera_alignment.json": "1280326f247374c26fdf691de0f96bdc4db4b13d01f4721531b31633bae94048",
+    "metadata/latch_geometry.json": "b4debddc963bd203bcc3b3bf543c5d55fec6b84673a69ccac7689d8b8fd9ee65",
+    "metadata/mechanism_profile.json": "04f0480583240dca7cb54ca688f3090790d1f570fddbf968fb2396ac47c7babf",
+    "metadata/model_info.json": "3c3775af0705a0c6ee14486d42396f8dd9c6239878fdfdd58b32f156cafb97d6",
+    "model/materials/nvidia/OmniGlass.mdl": "cc3d21e95997fb16d9435982c4f0a14f3438b1705d2e2b3d3e75454e5b329d61",
+    "model/materials/nvidia/OmniGlass_Opacity.mdl": "bf0d1b1477fbfc59783914c4cd5f1ddd7fc6b982d941f9b287ef46dca0ad75ab",
+    "model/materials/nvidia/OmniPBRBase.mdl": "701f37299b44106842bdbe025de52eedec391e35b038f61c4ed4d25bd98e7db1",
+    "model/materials/nvidia/license.txt": "572c139af6b5724e192905c96995041821ad6e002d880b2b2d40f71afdc8d55c",
+    "model/scene.usda": "4985d88d6235926be87ec24c8a94b063903b74570828d38e1a05edab981815a8",
+    "model/textures/brand_logo.png": "a661690a6f57b38da1366d414471a6a1e6709a7a6f1230db351e7dec486c56a8",
+    "model/textures/control.png": "16994c4b230c7945d2d73b4c25f80e86ce5866fe3251b754cbc969bb5f778d7f",
+    "model/textures/top_label.png": "bdd03fb648ba855df71120e7ec7920fb79991a5a4c765f3ac8e94054bfaa49a0",
+    "model/textures/top_wear.png": "4faff58d48f651afcda82de08fdcd53c76e77e8dd32c0f2abaa8f63ac075464a",
+    "model/visual.usda": "cdb87b39769a59a965572af97031ad6e8e33d5d6f9f1f08a01e99be9a43a2e82"
+  },
+  "schema_version": 1,
+  "entrypoint": "model/scene.usda",
+  "third_party_materials": {
+    "directory": "model/materials/nvidia",
+    "source": "Isaac Sim 6.2 MDL core/Base",
+    "license": "BSD-3-Clause"
+  }
+}

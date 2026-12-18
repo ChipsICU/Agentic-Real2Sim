@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "workflow": "photo",
+  "description": "根据所有原始照片重建同一台电脑机箱，保持可见结构、标签和磨损。尺寸为宽190、高370、深325毫米；生成静态视觉资产。去除绿色桌面反射及背景残留，保留物体真实颜色。",
+  "images": [
+    {
+      "id": "photo_01",
+      "path": "../../data/real/computer/061e996c572d88d6884585ae2f39a287.jpg",
+      "description": "Unclassified source photo; determine faces and orientation jointly from all images."
+    },
+    {
+      "id": "photo_02",
+      "path": "../../data/real/computer/2bbde83ae14079787e5ae7957b8b8f7c.jpg",
+      "description": "Unclassified source photo; determine faces and orientation jointly from all images."
+    },
+    {
+      "id": "photo_03",
+      "path": "../../data/real/computer/58e8475f6abbf864929793fcd0bbf3df.jpg",
+      "description": "Unclassified source photo; determine faces and orientation jointly from all images."
+    },
+    {
+      "id": "photo_04",
+      "path": "../../data/real/computer/6d172ef41c453430d300dbbe1c69bc98.jpg",
+      "description": "Unclassified source photo; determine faces and orientation jointly from all images."
+    },
+    {
+      "id": "photo_05",
+      "path": "../../data/real/computer/73c4b715863d8f11f31269777dfebb9a.jpg",
+      "description": "Unclassified source photo; determine faces and orientation jointly from all images."
+    },
+    {
+      "id": "photo_06",
+      "path": "../../data/real/computer/7b71de1d45926d72650151ea701feeb7.jpg",
+      "description": "Unclassified source photo; determine faces and orientation jointly from all images."
+    },
+    {
+      "id": "photo_07",
+      "path": "../../data/real/computer/80ad98ad481287a6b37413ff37ded609.jpg",
+      "description": "Unclassified source photo; determine faces and orientation jointly from all images."
+    },
+    {
+      "id": "photo_08",
+      "path": "../../data/real/computer/ed7ae113691aa7855ef5b9446710ed4d.jpg",
+      "description": "Unclassified source photo; determine faces and orientation jointly from all images."
+    }
+  ],
+  "properties": [
+    {
+      "id": "mass",
+      "value": null,
+      "unit": "kg",
+      "origin": "unknown",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "friction",
+      "value": null,
+      "unit": "dimensionless",
+      "origin": "unknown",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "width",
+      "value": 0.19,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "depth",
+      "value": 0.325,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "height",
+      "value": 0.37,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    }
+  ],
+  "task": "Produce a portable visual asset faithful to every visible side. No physical behavior requested.",
+  "appearance": {
+    "remove_green_spill": true
+  },
+  "requirements": [
+    {
+      "id": "all_views",
+      "kind": "visual",
+      "required": true,
+      "description": "Match all observed faces and attachment locations in the intended object frame, even when photographs show different resting orientations. Inspect all source photos."
+    },
+    {
+      "id": "photo_appearance",
+      "kind": "visual",
+      "required": true,
+      "description": "Preserve visible labels, grilles, ports and surface finish using rectified photo textures and appropriate geometry. Remove background contamination; never leave a tabletop border on the object."
+    },
+    {
+      "id": "dimensions",
+      "kind": "dimensional",
+      "required": true,
+      "description": "Match the supplied named dimensions within the declared tolerance, including protrusions according to scope."
+    }
+  ],
+  "dimensions": {
+    "xyz_m": [
+      0.19,
+      0.325,
+      0.37
+    ],
+    "tolerance_m": 0.0005,
+    "scope": "overall",
+    "source": "operator supplied millimetres with explicit axis names"
+  }
+}

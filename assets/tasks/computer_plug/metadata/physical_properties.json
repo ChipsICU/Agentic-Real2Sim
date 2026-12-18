@@ -1,0 +1,5 @@
+{
+  "status": "source connector fixture checks only; cable is visual; local table route is a placement assumption",
+  "robot_validated": false,
+  "source_fixture": "data/validation/computer_plug/source_fixture"
+}

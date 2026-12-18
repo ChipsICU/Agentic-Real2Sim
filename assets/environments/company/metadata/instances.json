@@ -1,0 +1,4400 @@
+[
+  {
+    "id": 1,
+    "name_zh": "银色 ROKAE 人形机器人",
+    "label": "robot",
+    "point_count": 349,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 99,
+        "box": [
+          58,
+          0,
+          329,
+          480
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 101,
+        "box": [
+          56,
+          0,
+          353,
+          480
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 103,
+        "box": [
+          72,
+          0,
+          396,
+          480
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 713,
+        "box": [
+          450,
+          92,
+          638,
+          391
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 723,
+        "box": [
+          0,
+          32,
+          158,
+          399
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        1.0732663513557095,
+        1.8072971686833408,
+        0.30564721301198006
+      ],
+      "size": [
+        0.5307038994480282,
+        0.35646009346149854,
+        0.5892341889739037
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-001",
+    "previous_point_count": 349,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      1.0397062853277583,
+      1.8153929638657667,
+      0.2603394058733154
+    ],
+    "video_texture_points": 344,
+    "evidence": [
+      {
+        "image": "video1/001980.jpg",
+        "time_s": 65.99988788856803,
+        "frame": 1980,
+        "visible_points": 296,
+        "path": "evidence/INS-001_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 22,
+    "recorded_frame": "source/recorded/frame000099.jpg"
+  },
+  {
+    "id": 2,
+    "name_zh": "绿色实验工作台",
+    "label": "table",
+    "point_count": 1923,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 681,
+        "box": [
+          385,
+          209,
+          639,
+          368
+        ],
+        "seed_source": "assistant_table_silhouette"
+      },
+      {
+        "frame": 682,
+        "box": [
+          385,
+          209,
+          639,
+          368
+        ],
+        "seed_source": "assistant_table_silhouette"
+      },
+      {
+        "frame": 683,
+        "box": [
+          385,
+          209,
+          639,
+          368
+        ],
+        "seed_source": "assistant_table_silhouette"
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        0.25291512198104626,
+        0.23402944202597906,
+        0.028972163796424866
+      ],
+      "size": [
+        0.5922792295647199,
+        1.0072959998239472,
+        0.70638703083992
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "specialist_review",
+    "instance_id": "INS-002",
+    "previous_point_count": 127,
+    "added": 1812,
+    "removed": 16,
+    "center": [
+      0.24091255620317617,
+      0.25174894780697893,
+      0.0878591942162608
+    ],
+    "video_texture_points": 1902,
+    "evidence": [
+      {
+        "image": "video1/001215.jpg",
+        "time_s": 40.49993120434856,
+        "frame": 1215,
+        "visible_points": 1322,
+        "path": "evidence/INS-002_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 24,
+    "recorded_frame": "source/recorded/frame000681.jpg"
+  },
+  {
+    "id": 3,
+    "name_zh": "棕色木质办公桌",
+    "label": "desk",
+    "point_count": 144,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 718,
+        "box": [
+          0.0,
+          279.62603759765625,
+          232.40859985351562,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 15
+      },
+      {
+        "frame": 31,
+        "box": [
+          66.51406860351562,
+          240.62110900878906,
+          304.313232421875,
+          479.773681640625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 15
+      },
+      {
+        "frame": 114,
+        "box": [
+          340.4437255859375,
+          238.3799285888672,
+          639.1298828125,
+          449.93267822265625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 39
+      },
+      {
+        "frame": 710,
+        "box": [
+          374.6065673828125,
+          262.1951599121094,
+          639.997802734375,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 39
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -1.5096947828817755,
+        1.1691719597802364,
+        0.1586190853267908
+      ],
+      "size": [
+        0.5433595319500437,
+        1.7091224969834748,
+        0.45463237616419794
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-003",
+    "previous_point_count": 144,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -1.238674756553438,
+      0.9344695467087958,
+      0.22671754096841645
+    ],
+    "video_texture_points": 91,
+    "evidence": [
+      {
+        "image": "video1/001350.jpg",
+        "time_s": 44.999923560387295,
+        "frame": 1350,
+        "visible_points": 63,
+        "path": "evidence/INS-003_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 23,
+    "recorded_frame": "source/recorded/frame000718.jpg"
+  },
+  {
+    "id": 4,
+    "name_zh": "绿色台面金属框办公桌",
+    "label": "desk",
+    "point_count": 1266,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 90,
+        "box": [
+          0,
+          194,
+          262,
+          411
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 98,
+        "box": [
+          153,
+          214,
+          575,
+          419
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        1.026475039312524,
+        3.5511877695113614,
+        0.03349451720714569
+      ],
+      "size": [
+        1.7617660528476249,
+        0.7747009977070032,
+        0.7027672407627106
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "specialist_review",
+    "instance_id": "INS-004",
+    "previous_point_count": 56,
+    "added": 1210,
+    "removed": 0,
+    "center": [
+      1.3475925518673555,
+      3.635074285722645,
+      0.21588426186463328
+    ],
+    "video_texture_points": 1256,
+    "evidence": [
+      {
+        "image": "video1/003600.jpg",
+        "time_s": 119.99979616103278,
+        "frame": 3600,
+        "visible_points": 675,
+        "path": "evidence/INS-004_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 47,
+    "recorded_frame": "source/recorded/frame000090.jpg"
+  },
+  {
+    "id": 5,
+    "name_zh": "靠墙窄长桌",
+    "label": "table",
+    "point_count": 77,
+    "region": "room_lab",
+    "geometry_status": "partial",
+    "views": [
+      {
+        "frame": 138,
+        "box": [
+          226.8214111328125,
+          173.30960083007812,
+          640.0,
+          363.7403869628906
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 33
+      },
+      {
+        "frame": 131,
+        "box": [
+          131.5903778076172,
+          171.18817138671875,
+          467.48931884765625,
+          313.30999755859375
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 33
+      },
+      {
+        "frame": 147,
+        "box": [
+          295.170654296875,
+          173.8065948486328,
+          640.0,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 44
+      },
+      {
+        "frame": 134,
+        "box": [
+          105.58172607421875,
+          171.95303344726562,
+          491.51983642578125,
+          331.09942626953125
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 44
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        2.8488249586991357,
+        5.3757633563876155,
+        0.22503842413425446
+      ],
+      "size": [
+        0.2095655379643848,
+        1.5340070794728822,
+        0.8491420381069184
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-005",
+    "previous_point_count": 77,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      2.672616280518569,
+      5.5165029624839885,
+      0.4442966707147561
+    ],
+    "video_texture_points": 72,
+    "evidence": [
+      {
+        "image": "video1/004590.jpg",
+        "time_s": 152.9997401053168,
+        "frame": 4590,
+        "visible_points": 67,
+        "path": "evidence/INS-005_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 44,
+    "recorded_frame": "source/recorded/frame000138.jpg"
+  },
+  {
+    "id": 6,
+    "name_zh": "沙发前白色圆桌",
+    "label": "table",
+    "point_count": 593,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 6,
+        "box": [
+          21.535118103027344,
+          199.25634765625,
+          103.0674057006836,
+          296.2402038574219
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 1
+      },
+      {
+        "frame": 723,
+        "box": [
+          477.548583984375,
+          213.2288818359375,
+          551.1865234375,
+          305.7568359375
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 1
+      },
+      {
+        "frame": 82,
+        "box": [
+          252.5856475830078,
+          290.07708740234375,
+          540.5209350585938,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 27
+      },
+      {
+        "frame": 75,
+        "box": [
+          290.26568603515625,
+          243.34271240234375,
+          428.10955810546875,
+          456.8636474609375
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 27
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        4.494049515296984,
+        1.110816622168048,
+        0.02633446455001831
+      ],
+      "size": [
+        0.5407890296084219,
+        0.5997798667372265,
+        0.7884682350158692
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "extended",
+    "instance_id": "INS-006",
+    "previous_point_count": 28,
+    "added": 565,
+    "removed": 0,
+    "center": [
+      4.464909682989522,
+      1.0937929934434103,
+      0.22392759568562093
+    ],
+    "video_texture_points": 343,
+    "evidence": [
+      {
+        "image": "video1/004725.jpg",
+        "time_s": 157.49973246135553,
+        "frame": 4725,
+        "visible_points": 291,
+        "path": "evidence/INS-006_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 26,
+    "recorded_frame": "source/recorded/frame000006.jpg"
+  },
+  {
+    "id": 7,
+    "name_zh": "消火栓旁白色圆桌",
+    "label": "table",
+    "point_count": 611,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 49,
+        "box": [
+          239.44906616210938,
+          247.34567260742188,
+          416.9387512207031,
+          479.9267883300781
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 8
+      },
+      {
+        "frame": 18,
+        "box": [
+          103.78741455078125,
+          234.47581481933594,
+          259.0163879394531,
+          447.1099853515625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 8
+      },
+      {
+        "frame": 685,
+        "box": [
+          294.7307434082031,
+          204.72991943359375,
+          345.8146057128906,
+          277.0472412109375
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 67
+      },
+      {
+        "frame": 677,
+        "box": [
+          345.02056884765625,
+          200.17153930664062,
+          384.41033935546875,
+          254.46295166015625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 67
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        0.7521714381046449,
+        -3.332919379449468,
+        0.023968875408172607
+      ],
+      "size": [
+        0.5804896390266077,
+        0.526600865379528,
+        0.7844530277252197
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "extended",
+    "instance_id": "INS-007",
+    "previous_point_count": 126,
+    "added": 485,
+    "removed": 0,
+    "center": [
+      0.7660573353646429,
+      -3.3036450582713424,
+      0.18104532324753203
+    ],
+    "video_texture_points": 485,
+    "evidence": [
+      {
+        "image": "video1/000360.jpg",
+        "time_s": 11.999979616103278,
+        "frame": 360,
+        "visible_points": 402,
+        "path": "evidence/INS-007_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 14,
+    "recorded_frame": "source/recorded/frame000049.jpg"
+  },
+  {
+    "id": 8,
+    "name_zh": "办公桌旁白色圆桌",
+    "label": "table",
+    "point_count": 61,
+    "region": "room_lab",
+    "geometry_status": "partial",
+    "views": [
+      {
+        "frame": 712,
+        "box": [
+          238.816650390625,
+          241.11663818359375,
+          380.36834716796875,
+          445.22393798828125
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 16
+      },
+      {
+        "frame": 110,
+        "box": [
+          556.4747314453125,
+          260.59881591796875,
+          639.895751953125,
+          479.60821533203125
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 16
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -0.6496596140499159,
+        1.5604162312524799,
+        0.05014251172542572
+      ],
+      "size": [
+        0.1773767197716812,
+        0.33846692954782176,
+        0.6222607724666596
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-008",
+    "previous_point_count": 61,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -0.6747151408039156,
+      1.6462772087972672,
+      0.08574097218816398
+    ],
+    "video_texture_points": 51,
+    "evidence": [
+      {
+        "image": "video1/001665.jpg",
+        "time_s": 55.499905724477664,
+        "frame": 1665,
+        "visible_points": 46,
+        "path": "evidence/INS-008_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 28,
+    "recorded_frame": "source/recorded/frame000712.jpg"
+  },
+  {
+    "id": 9,
+    "name_zh": "深棕色大茶几",
+    "label": "table",
+    "point_count": 721,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 125,
+        "box": [
+          329.10113525390625,
+          246.0933380126953,
+          640.0,
+          467.41253662109375
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 2
+      },
+      {
+        "frame": 80,
+        "box": [
+          0.265777587890625,
+          334.09967041015625,
+          270.0861511230469,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 2
+      },
+      {
+        "frame": 86,
+        "box": [
+          192.19920349121094,
+          314.6656494140625,
+          516.5638427734375,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 30
+      },
+      {
+        "frame": 89,
+        "box": [
+          472.4025573730469,
+          332.9046325683594,
+          640.0,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 30
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        3.6944936178807986,
+        2.4574764874628228,
+        -0.16926741134375334
+      ],
+      "size": [
+        0.6233398241580941,
+        1.2071944197444586,
+        0.30905553413927556
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "specialist_review",
+    "instance_id": "INS-009",
+    "previous_point_count": 198,
+    "added": 667,
+    "removed": 144,
+    "center": [
+      3.551602440634316,
+      2.4467842234983195,
+      -0.10386174854443986
+    ],
+    "video_texture_points": 503,
+    "evidence": [
+      {
+        "image": "video1/004635.jpg",
+        "time_s": 154.4997375573297,
+        "frame": 4635,
+        "visible_points": 413,
+        "path": "evidence/INS-009_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 12,
+    "recorded_frame": "source/recorded/frame000125.jpg"
+  },
+  {
+    "id": 10,
+    "name_zh": "深棕色小边几",
+    "label": "table",
+    "point_count": 898,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 130,
+        "box": [
+          203.988037109375,
+          369.883544921875,
+          639.3106079101562,
+          479.98553466796875
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 36
+      },
+      {
+        "frame": 92,
+        "box": [
+          494.9901123046875,
+          326.36669921875,
+          639.742919921875,
+          479.9324951171875
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 36
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        3.105412342484916,
+        3.190044783088722,
+        -0.16653966065496206
+      ],
+      "size": [
+        0.6572419930239037,
+        0.6256132228465123,
+        0.3146791206151247
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "specialist_review",
+    "instance_id": "INS-010",
+    "previous_point_count": 23,
+    "added": 881,
+    "removed": 6,
+    "center": [
+      2.9934588322926206,
+      3.242447326602808,
+      -0.14135784532082474
+    ],
+    "video_texture_points": 771,
+    "evidence": [
+      {
+        "image": "video1/002610.jpg",
+        "time_s": 86.99985221674876,
+        "frame": 2610,
+        "visible_points": 225,
+        "path": "evidence/INS-010_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 37,
+    "recorded_frame": "source/recorded/frame000130.jpg"
+  },
+  {
+    "id": 11,
+    "name_zh": "黑色皮质长沙发（圆桌后）",
+    "label": "sofa",
+    "point_count": 1471,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 82,
+        "box": [
+          0.9857177734375,
+          248.82357788085938,
+          635.787353515625,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 26
+      },
+      {
+        "frame": 70,
+        "box": [
+          106.2152099609375,
+          223.51165771484375,
+          369.6275634765625,
+          335.78106689453125
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 26
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        5.273767166757307,
+        1.4814746607781126,
+        0.0023426413536071777
+      ],
+      "size": [
+        0.6511986753302008,
+        1.2602171416627392,
+        0.5810086064338684
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "review_polygon": {
+      "image": "video1/002700.jpg",
+      "size": [
+        560,
+        315
+      ],
+      "vertices": [
+        [
+          237,
+          173
+        ],
+        [
+          394,
+          158
+        ],
+        [
+          436,
+          186
+        ],
+        [
+          435,
+          236
+        ],
+        [
+          237,
+          252
+        ]
+      ]
+    },
+    "revision": "extended",
+    "instance_id": "INS-011",
+    "previous_point_count": 49,
+    "added": 1422,
+    "removed": 0,
+    "center": [
+      5.290947719304275,
+      1.4193399530296662,
+      0.004103554363339066
+    ],
+    "video_texture_points": 1336,
+    "evidence": [
+      {
+        "image": "video1/002790.jpg",
+        "time_s": 92.9998420248004,
+        "frame": 2790,
+        "visible_points": 667,
+        "path": "evidence/INS-011_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 30,
+    "recorded_frame": "source/recorded/frame000082.jpg"
+  },
+  {
+    "id": 12,
+    "name_zh": "茶几后黑色沙发座模块",
+    "label": "sofa",
+    "point_count": 418,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 126,
+        "box": [
+          369,
+          216,
+          526,
+          355
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 75,
+        "box": [
+          189,
+          205,
+          303,
+          304
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        4.237719595509718,
+        2.8448471074310038,
+        0.1015161145478487
+      ],
+      "size": [
+        0.6123952983912295,
+        0.7076733141917126,
+        0.31361984166502954
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "review_polygon": {
+      "image": "video1/002700.jpg",
+      "size": [
+        560,
+        315
+      ],
+      "vertices": [
+        [
+          146,
+          179
+        ],
+        [
+          222,
+          174
+        ],
+        [
+          231,
+          237
+        ],
+        [
+          146,
+          241
+        ]
+      ]
+    },
+    "revision": "extended",
+    "instance_id": "INS-012",
+    "previous_point_count": 8,
+    "added": 410,
+    "removed": 0,
+    "center": [
+      4.400480346246199,
+      2.950759532919341,
+      0.14007437065840836
+    ],
+    "video_texture_points": 417,
+    "evidence": [
+      {
+        "image": "video1/002655.jpg",
+        "time_s": 88.49984966876168,
+        "frame": 2655,
+        "visible_points": 325,
+        "path": "evidence/INS-012_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 29,
+    "recorded_frame": "source/recorded/frame000126.jpg"
+  },
+  {
+    "id": 14,
+    "name_zh": "窗边升降吧凳（蓝桶侧）",
+    "label": "stool",
+    "point_count": 762,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 64,
+        "box": [
+          384.66180419921875,
+          242.8491973876953,
+          488.21575927734375,
+          479.50201416015625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 6
+      },
+      {
+        "frame": 39,
+        "box": [
+          360.039306640625,
+          216.52938842773438,
+          414.0367431640625,
+          337.3181457519531
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 6
+      },
+      {
+        "frame": 62,
+        "box": [
+          377.4559326171875,
+          238.94068908691406,
+          468.962158203125,
+          446.0838623046875
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 25
+      },
+      {
+        "frame": 56,
+        "box": [
+          40.72555160522461,
+          178.4578857421875,
+          137.76834106445312,
+          381.81689453125
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 25
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        3.8116173292059026,
+        -0.8749284115886853,
+        0.10624022781848907
+      ],
+      "size": [
+        0.40325723857619056,
+        0.3856963954251762,
+        0.9463798282146454
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "specialist_review",
+    "instance_id": "INS-014",
+    "previous_point_count": 130,
+    "added": 639,
+    "removed": 7,
+    "center": [
+      3.8193423435131084,
+      -0.8610796830629114,
+      0.21139674714651555
+    ],
+    "video_texture_points": 732,
+    "evidence": [
+      {
+        "image": "video1/002925.jpg",
+        "time_s": 97.49983438083913,
+        "frame": 2925,
+        "visible_points": 582,
+        "path": "evidence/INS-014_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 17,
+    "recorded_frame": "source/recorded/frame000064.jpg"
+  },
+  {
+    "id": 15,
+    "name_zh": "窗边棕色皮面升降吧凳",
+    "label": "stool",
+    "point_count": 735,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 45,
+        "box": [
+          343.6884765625,
+          209.48193359375,
+          470.68804931640625,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 9
+      },
+      {
+        "frame": 17,
+        "box": [
+          77.10906982421875,
+          196.91461181640625,
+          192.22906494140625,
+          460.099853515625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 9
+      },
+      {
+        "frame": 47,
+        "box": [
+          248.8475799560547,
+          209.5755157470703,
+          386.23919677734375,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 24
+      },
+      {
+        "frame": 51,
+        "box": [
+          325.8822021484375,
+          212.29405212402344,
+          451.7845458984375,
+          459.95947265625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 24
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        1.3152369166371223,
+        -2.957086914331412,
+        0.11167167127132416
+      ],
+      "size": [
+        0.4066228442268336,
+        0.4150697146871305,
+        0.9557831165790558
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "specialist_review",
+    "instance_id": "INS-015",
+    "previous_point_count": 177,
+    "added": 563,
+    "removed": 5,
+    "center": [
+      1.2933284897382566,
+      -2.938309571532165,
+      0.19848294891417026
+    ],
+    "video_texture_points": 567,
+    "evidence": [
+      {
+        "image": "video1/003015.jpg",
+        "time_s": 100.49982928486496,
+        "frame": 3015,
+        "visible_points": 494,
+        "path": "evidence/INS-015_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 9,
+    "recorded_frame": "source/recorded/frame000045.jpg"
+  },
+  {
+    "id": 16,
+    "name_zh": "窗边黑框高脚椅（蓝桶侧、升降凳后）",
+    "label": "stool",
+    "point_count": 1439,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 55
+      },
+      {
+        "frame": 62
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        4.136543758394961,
+        -0.7375940526699774,
+        0.15959762036800385
+      ],
+      "size": [
+        0.5145703118295593,
+        0.5422723798169693,
+        1.038172828912735
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "specialist_review",
+    "instance_id": "INS-016",
+    "previous_point_count": 4,
+    "added": 1439,
+    "removed": 4,
+    "center": [
+      4.12345229345034,
+      -0.7097097001529717,
+      0.14328902309839409
+    ],
+    "video_texture_points": 941,
+    "evidence": [
+      {
+        "image": "video1/002880.jpg",
+        "time_s": 95.99983692882623,
+        "frame": 2880,
+        "visible_points": 774,
+        "path": "evidence/INS-016_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 19,
+    "recorded_frame": "source/recorded/frame000055.jpg"
+  },
+  {
+    "id": 17,
+    "name_zh": "窗边黑框高脚椅（消火栓侧）",
+    "label": "stool",
+    "point_count": 1450,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 55,
+        "box": [
+          372.11419677734375,
+          188.46734619140625,
+          542.809326171875,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 23
+      },
+      {
+        "frame": 44,
+        "box": [
+          8.139022827148438,
+          171.22003173828125,
+          164.5133819580078,
+          470.54608154296875
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 23
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        2.181409680115264,
+        -2.1941020916573284,
+        0.1575651317834854
+      ],
+      "size": [
+        0.5009798325776234,
+        0.5464198995646854,
+        1.0286663053035736
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "specialist_review",
+    "instance_id": "INS-017",
+    "previous_point_count": 6,
+    "added": 1444,
+    "removed": 0,
+    "center": [
+      2.1708095549714974,
+      -2.1784492999931864,
+      0.11484251769966093
+    ],
+    "video_texture_points": 946,
+    "evidence": [
+      {
+        "image": "video1/003015.jpg",
+        "time_s": 100.49982928486496,
+        "frame": 3015,
+        "visible_points": 419,
+        "path": "evidence/INS-017_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 10,
+    "recorded_frame": "source/recorded/frame000044.jpg"
+  },
+  {
+    "id": 18,
+    "name_zh": "白色圆柱形垃圾桶",
+    "label": "trash can",
+    "point_count": 76,
+    "region": "room_lab",
+    "geometry_status": "partial",
+    "views": [
+      {
+        "frame": 48,
+        "box": [
+          564.8912963867188,
+          314.6539306640625,
+          614.4108276367188,
+          465.7625732421875
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 10
+      },
+      {
+        "frame": 17,
+        "box": [
+          412.64886474609375,
+          282.4365234375,
+          439.58843994140625,
+          398.5634765625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 10
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        0.23492733519471964,
+        -3.710810913721705,
+        -0.12196492776274681
+      ],
+      "size": [
+        0.0892179527536323,
+        0.1259199034152185,
+        0.4141809352040291
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-018",
+    "previous_point_count": 76,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      0.23348146696624003,
+      -3.7085280010574744,
+      -0.1298364730257737
+    ],
+    "video_texture_points": 76,
+    "evidence": [
+      {
+        "image": "video1/000360.jpg",
+        "time_s": 11.999979616103278,
+        "frame": 360,
+        "visible_points": 76,
+        "path": "evidence/INS-018_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 10,
+    "recorded_frame": "source/recorded/frame000048.jpg"
+  },
+  {
+    "id": 19,
+    "name_zh": "蓝色塑料垃圾桶",
+    "label": "trash can",
+    "point_count": 75,
+    "region": "room_lab",
+    "geometry_status": "partial",
+    "views": [
+      {
+        "frame": 71,
+        "box": [
+          426.22015380859375,
+          261.45159912109375,
+          506.26593017578125,
+          350.51568603515625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 28
+      },
+      {
+        "frame": 59,
+        "box": [
+          302.0351867675781,
+          232.89080810546875,
+          349.8743591308594,
+          290.89300537109375
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 28
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        5.711450029649061,
+        0.24409501539609257,
+        -0.10299559310078621
+      ],
+      "size": [
+        0.42211502637918064,
+        0.3148345004978703,
+        0.3803424991965294
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-019",
+    "previous_point_count": 75,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      5.699184563954671,
+      0.2762223982810974,
+      -0.11033278599381446
+    ],
+    "video_texture_points": 69,
+    "evidence": [
+      {
+        "image": "video1/003240.jpg",
+        "time_s": 107.9998165449295,
+        "frame": 3240,
+        "visible_points": 57,
+        "path": "evidence/INS-019_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 15,
+    "recorded_frame": "source/recorded/frame000071.jpg"
+  },
+  {
+    "id": 20,
+    "name_zh": "红色玻璃门消火栓箱",
+    "label": "fire hose cabinet",
+    "point_count": 293,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 17,
+        "box": [
+          433.1346740722656,
+          0.0,
+          639.8814697265625,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 11
+      },
+      {
+        "frame": 699,
+        "box": [
+          0.0,
+          0.076690673828125,
+          124.5186767578125,
+          423.71063232421875
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 11
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -0.18259056427314357,
+        -3.2990305584576243,
+        0.1270742490887642
+      ],
+      "size": [
+        0.24120484743267287,
+        0.34778577032638114,
+        0.7686774514913559
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-020",
+    "previous_point_count": 293,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -0.18737197374931375,
+      -3.313027193115026,
+      0.1162105371710509
+    ],
+    "video_texture_points": 240,
+    "evidence": [
+      {
+        "image": "video1/000360.jpg",
+        "time_s": 11.999979616103278,
+        "frame": 360,
+        "visible_points": 191,
+        "path": "evidence/INS-020_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 13,
+    "recorded_frame": "source/recorded/frame000017.jpg"
+  },
+  {
+    "id": 21,
+    "name_zh": "银灰色双门冰箱",
+    "label": "refrigerator",
+    "point_count": 4254,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 22,
+        "seed_source": "reviewed_detection_box",
+        "source": "v8 full refrigerator volume"
+      },
+      {
+        "frame": 701,
+        "seed_source": "reviewed_detection_box",
+        "source": "v8 full refrigerator volume"
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -0.8560506126521454,
+        -2.562298660550951,
+        0.5194556266069412
+      ],
+      "size": [
+        0.6721818018922334,
+        0.9215551376990074,
+        1.7445164201259613
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "specialist_review",
+    "instance_id": "INS-021",
+    "previous_point_count": 3191,
+    "added": 1368,
+    "removed": 305,
+    "center": [
+      -0.7295642060870905,
+      -2.349684119504777,
+      0.47194672248325803
+    ],
+    "video_texture_points": 4073,
+    "evidence": [
+      {
+        "image": "video1/000405.jpg",
+        "time_s": 13.499977068116188,
+        "frame": 405,
+        "visible_points": 3049,
+        "path": "evidence/INS-021_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 36,
+    "recorded_frame": "source/recorded/frame000697.jpg"
+  },
+  {
+    "id": 22,
+    "name_zh": "浅木色双门储物矮柜A",
+    "label": "cabinet",
+    "point_count": 999,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 24,
+        "box": [
+          126.88249206542969,
+          251.5442352294922,
+          392.80322265625,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 13
+      },
+      {
+        "frame": 703,
+        "box": [
+          138.53955078125,
+          229.3155517578125,
+          344.6933898925781,
+          453.21337890625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 13
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -1.7473663999050666,
+        -1.6381512689807607,
+        0.05392567813396454
+      ],
+      "size": [
+        0.08552049694097506,
+        0.7798501109491451,
+        0.7439902656078339
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-022",
+    "previous_point_count": 999,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -1.7436857562404018,
+      -1.631904766485617,
+      0.07313658336962427
+    ],
+    "video_texture_points": 999,
+    "evidence": [
+      {
+        "image": "video1/000945.jpg",
+        "time_s": 31.499946492271107,
+        "frame": 945,
+        "visible_points": 794,
+        "path": "evidence/INS-022_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 25,
+    "recorded_frame": "source/recorded/frame000024.jpg"
+  },
+  {
+    "id": 23,
+    "name_zh": "浅木色双门储物矮柜B",
+    "label": "cabinet",
+    "point_count": 497,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 26,
+        "box": [
+          65,
+          126,
+          354,
+          477
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 704,
+        "box": [
+          245,
+          141,
+          458,
+          390
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -2.5469311325549286,
+        -0.8755781262288836,
+        0.11297935247421265
+      ],
+      "size": [
+        0.4472107432165775,
+        0.8659459421627056,
+        0.8729565076828003
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-023",
+    "previous_point_count": 497,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -2.366670693909858,
+      -0.8302712971775584,
+      -0.07054923469541778
+    ],
+    "video_texture_points": 494,
+    "evidence": [
+      {
+        "image": "video1/000900.jpg",
+        "time_s": 29.999949040258194,
+        "frame": 900,
+        "visible_points": 373,
+        "path": "evidence/INS-023_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 27,
+    "recorded_frame": "source/recorded/frame000026.jpg"
+  },
+  {
+    "id": 24,
+    "name_zh": "黑色桌面办公显示器",
+    "label": "monitor",
+    "point_count": 76,
+    "region": "room_lab",
+    "geometry_status": "partial",
+    "views": [
+      {
+        "frame": 116,
+        "box": [
+          460.95416259765625,
+          120.99935913085938,
+          595.5126342773438,
+          245.920166015625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 38
+      },
+      {
+        "frame": 104,
+        "box": [
+          0.7003936767578125,
+          129.25482177734375,
+          114.83776092529297,
+          213.37680053710938
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 38
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -1.2541629686798628,
+        1.0575940251799283,
+        0.5468297302722931
+      ],
+      "size": [
+        0.12938293501770323,
+        0.5197856985990401,
+        0.17396860647201537
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-024",
+    "previous_point_count": 76,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -1.2865940050074929,
+      1.0835238930426145,
+      0.5196947698530398
+    ],
+    "video_texture_points": 76,
+    "evidence": [
+      {
+        "image": "video1/001350.jpg",
+        "time_s": 44.999923560387295,
+        "frame": 1350,
+        "visible_points": 74,
+        "path": "evidence/INS-024_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 25,
+    "recorded_frame": "source/recorded/frame000116.jpg"
+  },
+  {
+    "id": 25,
+    "name_zh": "实验台前黑色网背办公椅",
+    "label": "chair",
+    "point_count": 2277,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 101,
+        "box": [
+          430.2423400878906,
+          137.68963623046875,
+          625.5938720703125,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 35
+      },
+      {
+        "frame": 90,
+        "box": [
+          61.42156982421875,
+          143.23812866210938,
+          191.19210815429688,
+          376.9492492675781
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 35
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        1.1228189291871673,
+        2.887288759218233,
+        0.2268691211938858
+      ],
+      "size": [
+        0.6735506735838228,
+        0.6610636146386415,
+        1.1615101573467255
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "specialist_review",
+    "instance_id": "INS-025",
+    "previous_point_count": 365,
+    "added": 1912,
+    "removed": 0,
+    "center": [
+      1.1560893731259652,
+      2.8505718841016634,
+      0.11561165680985311
+    ],
+    "video_texture_points": 2148,
+    "evidence": [
+      {
+        "image": "video1/003870.jpg",
+        "time_s": 128.99978087311024,
+        "frame": 3870,
+        "visible_points": 1334,
+        "path": "evidence/INS-025_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 33,
+    "recorded_frame": "source/recorded/frame000090.jpg"
+  },
+  {
+    "id": 26,
+    "name_zh": "机器人旁黑色双肩包",
+    "label": "bag",
+    "point_count": 88,
+    "region": "room_lab",
+    "geometry_status": "partial",
+    "views": [
+      {
+        "frame": 101,
+        "box": [
+          339.7347412109375,
+          324.10638427734375,
+          417.375,
+          452.69476318359375
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 37
+      },
+      {
+        "frame": 91,
+        "box": [
+          71.37039184570312,
+          274.9404296875,
+          124.50119018554688,
+          367.5614013671875
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 37
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        0.6980846816497985,
+        2.570851810772491,
+        -0.18923912663012743
+      ],
+      "size": [
+        0.25063378184691243,
+        0.2677191964639021,
+        0.3466868091672659
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-026",
+    "previous_point_count": 88,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      0.7181193320588632,
+      2.5532869398593903,
+      -0.2276033770123666
+    ],
+    "video_texture_points": 60,
+    "evidence": [
+      {
+        "image": "video1/003825.jpg",
+        "time_s": 127.49978342109733,
+        "frame": 3825,
+        "visible_points": 13,
+        "path": "evidence/INS-026_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 13,
+    "recorded_frame": "source/recorded/frame000101.jpg"
+  },
+  {
+    "id": 27,
+    "name_zh": "靠墙平板手推车",
+    "label": "trolley",
+    "point_count": 2204,
+    "region": "room_reception",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 87,
+        "box": [
+          199.55572509765625,
+          195.81640625,
+          283.98931884765625,
+          268.1635437011719
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 31
+      },
+      {
+        "frame": 144,
+        "box": [
+          3.5216827392578125,
+          227.55039978027344,
+          246.3681182861328,
+          414.512939453125
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 45
+      },
+      {
+        "frame": 147,
+        "box": [
+          76.14630126953125,
+          237.0130615234375,
+          336.141845703125,
+          439.22869873046875
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 46
+      },
+      {
+        "frame": 150,
+        "box": [
+          169.2174530029297,
+          262.19708251953125,
+          463.32269287109375,
+          479.978271484375
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 46
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        1.8889637779358717,
+        6.449543318750097,
+        0.03632022440433502
+      ],
+      "size": [
+        0.6717693904197481,
+        1.3615079202498739,
+        0.7913354513645172
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "specialist_review",
+    "instance_id": "INS-027",
+    "previous_point_count": 156,
+    "added": 2071,
+    "removed": 23,
+    "center": [
+      1.920855499438928,
+      6.413825350751028,
+      -0.13915751329766834
+    ],
+    "video_texture_points": 1881,
+    "evidence": [
+      {
+        "image": "video2/005175.jpg",
+        "time_s": 172.5,
+        "frame": 5175,
+        "visible_points": 1586,
+        "path": "evidence/INS-027_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 39,
+    "recorded_frame": "source/recorded/frame000150.jpg"
+  },
+  {
+    "id": 28,
+    "name_zh": "大茶几下低矮小车",
+    "label": "trolley",
+    "point_count": 43,
+    "region": "room_lab",
+    "geometry_status": "partial",
+    "views": [
+      {
+        "frame": 126,
+        "box": [
+          410.2757568359375,
+          401.7423095703125,
+          621.6043701171875,
+          479.895263671875
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 43
+      },
+      {
+        "frame": 122,
+        "box": [
+          0.514678955078125,
+          353.98028564453125,
+          177.854736328125,
+          428.0362548828125
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 43
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        3.4156064344049533,
+        2.250367834011574,
+        -0.23595745116472244
+      ],
+      "size": [
+        0.11168445375318224,
+        0.6322414488394206,
+        0.09985164630413056
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-028",
+    "previous_point_count": 43,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      3.4304321034010066,
+      2.217581507771514,
+      -0.24191924409810886
+    ],
+    "video_texture_points": 43,
+    "evidence": [
+      {
+        "image": "video1/004680.jpg",
+        "time_s": 155.99973500934263,
+        "frame": 4680,
+        "visible_points": 42,
+        "path": "evidence/INS-028_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 10,
+    "recorded_frame": "source/recorded/frame000126.jpg"
+  },
+  {
+    "id": 29,
+    "name_zh": "主走廊白色双扇设备门",
+    "label": "door",
+    "point_count": 1442,
+    "region": "corridor_main",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 176,
+        "box": [
+          7.96221923828125,
+          0.0,
+          312.1890563964844,
+          438.3128356933594
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 47
+      },
+      {
+        "frame": 252,
+        "box": [
+          215.88519287109375,
+          0.0,
+          528.97314453125,
+          456.875732421875
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 47
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -1.520295566079335,
+        8.48916346208227,
+        0.13306620717048645
+      ],
+      "size": [
+        0.950510913852914,
+        0.11377798712752106,
+        0.7438337140083313
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-029",
+    "previous_point_count": 1442,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -1.524159898457018,
+      8.476850235181113,
+      0.1380407444605715
+    ],
+    "video_texture_points": 101,
+    "evidence": [
+      {
+        "image": "video2/001575.jpg",
+        "time_s": 52.5,
+        "frame": 1575,
+        "visible_points": 170,
+        "path": "evidence/INS-029_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 4,
+    "recorded_frame": "source/recorded/frame000176.jpg"
+  },
+  {
+    "id": 30,
+    "name_zh": "前台抽屉+双门服务柜",
+    "label": "cabinet",
+    "point_count": 448,
+    "region": "room_reception",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 238,
+        "box": [
+          495.3031005859375,
+          289.3555908203125,
+          632.292236328125,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 48
+      },
+      {
+        "frame": 212,
+        "box": [
+          497.6556396484375,
+          290.65069580078125,
+          639.4891357421875,
+          479.95477294921875
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 48
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -0.6199160148033793,
+        5.176831084400419,
+        0.0009734928607940674
+      ],
+      "size": [
+        0.6695283084628236,
+        0.09198773533664649,
+        0.6379638843536377
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-030",
+    "previous_point_count": 448,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -0.6384272059159619,
+      5.160893496658121,
+      0.08675718565895554
+    ],
+    "video_texture_points": 315,
+    "evidence": [
+      {
+        "image": "video2/000990.jpg",
+        "time_s": 33.0,
+        "frame": 990,
+        "visible_points": 379,
+        "path": "evidence/INS-030_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 13,
+    "recorded_frame": "source/recorded/frame000238.jpg"
+  },
+  {
+    "id": 31,
+    "name_zh": "石纹前台及台面",
+    "label": "counter",
+    "point_count": 16308,
+    "region": "room_reception",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 362,
+        "box": [
+          404,
+          199,
+          639,
+          456
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 346,
+        "box": [
+          315,
+          204,
+          640,
+          340
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 208,
+        "box": [
+          368,
+          163,
+          640,
+          354
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -2.325425209055078,
+        4.275418977608021,
+        0.21259839832782745
+      ],
+      "size": [
+        5.67330771115906,
+        0.7591040570920329,
+        1.1401861188411713
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "specialist_review",
+    "instance_id": "INS-031",
+    "previous_point_count": 1961,
+    "added": 14364,
+    "removed": 17,
+    "center": [
+      -2.181082731944692,
+      4.635493085376766,
+      0.2206212761894148
+    ],
+    "video_texture_points": 14890,
+    "evidence": [
+      {
+        "image": "video2/012105.jpg",
+        "time_s": 403.5,
+        "frame": 12105,
+        "visible_points": 5875,
+        "path": "evidence/INS-031_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 65,
+    "recorded_frame": "source/recorded/frame000362.jpg"
+  },
+  {
+    "id": 32,
+    "name_zh": "前台前排右侧网背办公椅",
+    "label": "chair",
+    "point_count": 467,
+    "region": "room_reception",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 208,
+        "box": [
+          385,
+          194,
+          640,
+          480
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 230,
+        "box": [
+          480,
+          216,
+          640,
+          480
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -1.1490183249663553,
+        4.6505916336293325,
+        0.04578810930252075
+      ],
+      "size": [
+        1.0388007217890831,
+        0.7603897195253666,
+        0.7971903614997864
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-032",
+    "previous_point_count": 467,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -1.0091664235903313,
+      4.626826333284889,
+      0.08076389647254469
+    ],
+    "video_texture_points": 308,
+    "evidence": [
+      {
+        "image": "video2/001125.jpg",
+        "time_s": 37.5,
+        "frame": 1125,
+        "visible_points": 234,
+        "path": "evidence/INS-032_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 14,
+    "recorded_frame": "source/recorded/frame000208.jpg"
+  },
+  {
+    "id": 33,
+    "name_zh": "前台前排左侧黑色办公椅",
+    "label": "chair",
+    "point_count": 41,
+    "region": "room_reception",
+    "geometry_status": "partial",
+    "views": [
+      {
+        "frame": 208,
+        "box": [
+          197,
+          197,
+          406,
+          480
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 230,
+        "box": [
+          22,
+          219,
+          246,
+          480
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -0.8519107440867966,
+        3.9723738328288345,
+        0.17773573100566864
+      ],
+      "size": [
+        0.18147778366539866,
+        0.07026054588912588,
+        0.23430099415779113
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-033",
+    "previous_point_count": 41,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -0.8575085430610471,
+      3.9709966415312232,
+      0.17111900685037054
+    ],
+    "video_texture_points": 41,
+    "evidence": [
+      {
+        "image": "video2/001125.jpg",
+        "time_s": 37.5,
+        "frame": 1125,
+        "visible_points": 40,
+        "path": "evidence/INS-033_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 9,
+    "recorded_frame": "source/recorded/frame000208.jpg"
+  },
+  {
+    "id": 34,
+    "name_zh": "前台中部紫灰色办公椅",
+    "label": "chair",
+    "point_count": 102,
+    "region": "room_reception",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 208,
+        "box": [
+          315,
+          197,
+          516,
+          480
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 230,
+        "box": [
+          261,
+          211,
+          564,
+          480
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -1.5839040960184447,
+        3.911100122733845,
+        0.3072153478860855
+      ],
+      "size": [
+        0.1076798354733055,
+        0.23672273934745844,
+        0.2762102715969086
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-034",
+    "previous_point_count": 102,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -1.585121029732274,
+      3.9138212811713124,
+      0.28757041882650525
+    ],
+    "video_texture_points": 61,
+    "evidence": [
+      {
+        "image": "video2/001035.jpg",
+        "time_s": 34.5,
+        "frame": 1035,
+        "visible_points": 68,
+        "path": "evidence/INS-034_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 5,
+    "recorded_frame": "source/recorded/frame000208.jpg"
+  },
+  {
+    "id": 35,
+    "name_zh": "前台后排左侧紫灰色办公椅",
+    "label": "chair",
+    "point_count": 8,
+    "region": "room_reception",
+    "geometry_status": "partial",
+    "views": [
+      {
+        "frame": 208,
+        "box": [
+          245,
+          182,
+          328,
+          371
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 230,
+        "box": [
+          207,
+          183,
+          332,
+          423
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -1.8144850282892797,
+        3.210088178341532,
+        0.15300311893224716
+      ],
+      "size": [
+        0.07215095310663398,
+        0.06990222621008323,
+        0.04770419824123383
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-035",
+    "previous_point_count": 8,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -1.8125281184911728,
+      3.207925498485565,
+      0.14813770167529583
+    ],
+    "video_texture_points": 8,
+    "evidence": [
+      {
+        "image": "video2/001035.jpg",
+        "time_s": 34.5,
+        "frame": 1035,
+        "visible_points": 8,
+        "path": "evidence/INS-035_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 5,
+    "recorded_frame": "source/recorded/frame000208.jpg"
+  },
+  {
+    "id": 36,
+    "name_zh": "前台后排右侧黑色办公椅",
+    "label": "chair",
+    "point_count": 23,
+    "region": "room_reception",
+    "geometry_status": "partial",
+    "views": [
+      {
+        "frame": 208,
+        "box": [
+          293,
+          184,
+          362,
+          292
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 230,
+        "box": [
+          288,
+          185,
+          365,
+          288
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -2.4697505610748465,
+        2.837855338068916,
+        0.502407893538475
+      ],
+      "size": [
+        0.15484861572710804,
+        0.09029941936086038,
+        0.17784454751014708
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-036",
+    "previous_point_count": 23,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -2.455497119737708,
+      2.839945026065992,
+      0.5197186988332997
+    ],
+    "video_texture_points": 23,
+    "evidence": [
+      {
+        "image": "video2/004725.jpg",
+        "time_s": 157.5,
+        "frame": 4725,
+        "visible_points": 23,
+        "path": "evidence/INS-036_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 15,
+    "recorded_frame": "source/recorded/frame000208.jpg"
+  },
+  {
+    "id": 37,
+    "name_zh": "主走廊黄色房门A",
+    "label": "door",
+    "point_count": 168,
+    "region": "corridor_main",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 279,
+        "box": [
+          471.49969482421875,
+          3.70697021484375,
+          565.1984252929688,
+          350.7078552246094
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 57
+      },
+      {
+        "frame": 332,
+        "box": [
+          0.0,
+          0.29180908203125,
+          76.35490417480469,
+          273.9908447265625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 57
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -8.39533952161915,
+        2.9076726421757324,
+        0.6874477043747902
+      ],
+      "size": [
+        0.8253987024080411,
+        0.06995693974714288,
+        0.9460378073453903
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-037",
+    "previous_point_count": 168,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -8.371659534318107,
+      2.9281343519687653,
+      0.8213054657514606
+    ],
+    "video_texture_points": 144,
+    "evidence": [
+      {
+        "image": "video2/003150.jpg",
+        "time_s": 105.0,
+        "frame": 3150,
+        "visible_points": 144,
+        "path": "evidence/INS-037_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 6,
+    "recorded_frame": "source/recorded/frame000279.jpg"
+  },
+  {
+    "id": 38,
+    "name_zh": "主走廊窗边黄色单开门",
+    "label": "door",
+    "point_count": 13,
+    "region": "corridor_main",
+    "geometry_status": "partial",
+    "views": [
+      {
+        "frame": 312,
+        "box": [
+          0.3043060302734375,
+          0.0,
+          156.77426147460938,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 58
+      },
+      {
+        "frame": 302,
+        "box": [
+          103.70855712890625,
+          1.1864013671875,
+          215.592529296875,
+          426.91558837890625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 58
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -9.977122265612058,
+        -1.6816291499709863,
+        0.2816595211625099
+      ],
+      "size": [
+        0.10458348959419016,
+        0.027743028213346604,
+        0.2264125131368637
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-038",
+    "previous_point_count": 13,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -9.973577352670523,
+      -1.6805327947323139,
+      0.2871672763274266
+    ],
+    "video_texture_points": 13,
+    "evidence": [
+      {
+        "image": "video2/003420.jpg",
+        "time_s": 114.0,
+        "frame": 3420,
+        "visible_points": 7,
+        "path": "evidence/INS-038_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 2,
+    "recorded_frame": "source/recorded/frame000312.jpg"
+  },
+  {
+    "id": 39,
+    "name_zh": "主走廊黄色房门B",
+    "label": "door",
+    "point_count": 248,
+    "region": "corridor_main",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 330,
+        "box": [
+          440.3516845703125,
+          0.39990234375,
+          640.0,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 59
+      },
+      {
+        "frame": 332,
+        "box": [
+          456.8764343261719,
+          0.0,
+          640.0,
+          480.0
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 59
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -8.368148973737354,
+        -0.3915236942323048,
+        0.1739194691181183
+      ],
+      "size": [
+        1.000073672986905,
+        0.0495407477489762,
+        0.9946654372215271
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-039",
+    "previous_point_count": 248,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -8.261612223040673,
+      -0.3124524228755505,
+      0.14382488639544574
+    ],
+    "video_texture_points": 219,
+    "evidence": [
+      {
+        "image": "video2/003420.jpg",
+        "time_s": 114.0,
+        "frame": 3420,
+        "visible_points": 99,
+        "path": "evidence/INS-039_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 13,
+    "recorded_frame": "source/recorded/frame000330.jpg"
+  },
+  {
+    "id": 40,
+    "name_zh": "主走廊尽头浅色房门",
+    "label": "door",
+    "point_count": 169,
+    "region": "corridor_main",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 464,
+        "box": [
+          22.579971313476562,
+          0.0,
+          80.98165130615234,
+          449.18902587890625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 61
+      },
+      {
+        "frame": 453,
+        "box": [
+          209.21246337890625,
+          28.229705810546875,
+          253.2081298828125,
+          293.50482177734375
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 61
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        12.281954420549194,
+        19.456564786109567,
+        0.1796521544456482
+      ],
+      "size": [
+        0.5186750254541039,
+        0.46483099721220555,
+        0.8316926889419556
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-040",
+    "previous_point_count": 169,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      12.24510170863225,
+      19.304189817439877,
+      0.2366016628716648
+    ],
+    "video_texture_points": 122,
+    "evidence": [
+      {
+        "image": "video2/006795.jpg",
+        "time_s": 226.5,
+        "frame": 6795,
+        "visible_points": 98,
+        "path": "evidence/INS-040_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 9,
+    "recorded_frame": "source/recorded/frame000464.jpg"
+  },
+  {
+    "id": 41,
+    "name_zh": "主走廊消火栓箱",
+    "label": "fire hose cabinet",
+    "point_count": 228,
+    "region": "corridor_main",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 277,
+        "box": [
+          545.017822265625,
+          0.0,
+          640.0,
+          467.87542724609375
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 56
+      },
+      {
+        "frame": 346,
+        "box": [
+          0.0,
+          0.0,
+          47.65977096557617,
+          472.83538818359375
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 56
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -6.633049030304171,
+        4.118042400005304,
+        0.22540514171123505
+      ],
+      "size": [
+        0.3496943267957937,
+        0.17050510652991166,
+        0.9821367495059967
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-041",
+    "previous_point_count": 228,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      -6.609072131023073,
+      4.118916457159477,
+      0.2084401571845407
+    ],
+    "video_texture_points": 74,
+    "evidence": [
+      {
+        "image": "video2/004590.jpg",
+        "time_s": 153.0,
+        "frame": 4590,
+        "visible_points": 172,
+        "path": "evidence/INS-041_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 5,
+    "recorded_frame": "source/recorded/frame000277.jpg"
+  },
+  {
+    "id": 42,
+    "name_zh": "走廊尽头黑色沙发",
+    "label": "sofa",
+    "point_count": 1574,
+    "region": "corridor_main",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 479,
+        "box": [
+          0.0,
+          231.616455078125,
+          602.4999389648438,
+          479.87030029296875
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 62
+      },
+      {
+        "frame": 471,
+        "box": [
+          70.56776428222656,
+          215.2080535888672,
+          471.7783203125,
+          388.12066650390625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 62
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        14.166329731321225,
+        19.936917728277443,
+        0.044703409075737
+      ],
+      "size": [
+        0.6957217152972703,
+        1.934271414017567,
+        0.6119526855945587
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-042",
+    "previous_point_count": 1574,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      14.252567450003522,
+      19.83855260827187,
+      0.06238992566425055
+    ],
+    "video_texture_points": 1359,
+    "evidence": [
+      {
+        "image": "video2/007335.jpg",
+        "time_s": 244.5,
+        "frame": 7335,
+        "visible_points": 1420,
+        "path": "evidence/INS-042_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 8,
+    "recorded_frame": "source/recorded/frame000479.jpg"
+  },
+  {
+    "id": 44,
+    "name_zh": "支走廊检修门",
+    "label": "access panel",
+    "point_count": 399,
+    "region": "corridor_branch",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 584,
+        "box": [
+          533.6494750976562,
+          0.0,
+          640.0,
+          457.4780578613281
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 64
+      },
+      {
+        "frame": 574,
+        "box": [
+          402.9639587402344,
+          17.45654296875,
+          444.0840759277344,
+          283.90350341796875
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 64
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        5.548820129455217,
+        18.79852583364937,
+        0.2531737759709358
+      ],
+      "size": [
+        0.06570928555074505,
+        0.7720989803606717,
+        0.7552902482748032
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-044",
+    "previous_point_count": 399,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      5.5195443540587465,
+      18.83497371052142,
+      0.2506938349072796
+    ],
+    "video_texture_points": 382,
+    "evidence": [
+      {
+        "image": "video2/008730.jpg",
+        "time_s": 291.0,
+        "frame": 8730,
+        "visible_points": 387,
+        "path": "evidence/INS-044_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 9,
+    "recorded_frame": "source/recorded/frame000584.jpg"
+  },
+  {
+    "id": 45,
+    "name_zh": "大茶几上卷状纸材",
+    "label": "rolled sheet",
+    "point_count": 76,
+    "region": "room_lab",
+    "geometry_status": "partial",
+    "views": [
+      {
+        "frame": 86,
+        "box": [
+          324.7626953125,
+          334.39031982421875,
+          481.4578857421875,
+          396.89093017578125
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 29
+      },
+      {
+        "frame": 76,
+        "box": [
+          14.801433563232422,
+          279.21075439453125,
+          133.5869598388672,
+          325.79449462890625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 29
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        3.7640153620606545,
+        2.2528709920526575,
+        0.01243811845779419
+      ],
+      "size": [
+        0.43670783185504214,
+        0.47416466685029257,
+        0.17798300909996032
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "instance_id": "INS-045",
+    "previous_point_count": 76,
+    "added": 0,
+    "removed": 0,
+    "center": [
+      3.786247482425288,
+      2.181830390503532,
+      0.040790500339904896
+    ],
+    "video_texture_points": 72,
+    "evidence": [
+      {
+        "image": "video1/004635.jpg",
+        "time_s": 154.4997375573297,
+        "frame": 4635,
+        "visible_points": 70,
+        "path": "evidence/INS-045_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 13,
+    "recorded_frame": "source/recorded/frame000086.jpg"
+  },
+  {
+    "id": 46,
+    "name_zh": "棕色办公桌后黑色办公椅",
+    "label": "chair",
+    "point_count": 521,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 710,
+        "box": [
+          204.81910705566406,
+          149.12457275390625,
+          315.031005859375,
+          371.0869140625
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 68
+      },
+      {
+        "frame": 706,
+        "box": [
+          380.062255859375,
+          193.06394958496094,
+          455.124755859375,
+          321.8114013671875
+        ],
+        "seed_source": "reviewed_detection_box",
+        "source_proposal": 68
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        -2.209894916839877,
+        0.6201789628530746,
+        0.34981416538357735
+      ],
+      "size": [
+        0.6253370474791504,
+        0.6022234981090393,
+        0.857527713239193
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "specialist_review",
+    "instance_id": "INS-046",
+    "previous_point_count": 56,
+    "added": 465,
+    "removed": 0,
+    "center": [
+      -2.266815799898012,
+      0.6703466084891226,
+      0.33430854352673733
+    ],
+    "video_texture_points": 289,
+    "evidence": [
+      {
+        "image": "video1/000810.jpg",
+        "time_s": 26.999954136232375,
+        "frame": 810,
+        "visible_points": 194,
+        "path": "evidence/INS-046_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 18,
+    "recorded_frame": "source/recorded/frame000706.jpg"
+  },
+  {
+    "id": 47,
+    "name_zh": "窗边长吧台（台面及支柱）",
+    "label": "counter",
+    "point_count": 5327,
+    "region": "room_lab",
+    "geometry_status": "observed_surface",
+    "views": [
+      {
+        "frame": 55,
+        "box": [
+          8,
+          159,
+          638,
+          363
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      },
+      {
+        "frame": 683,
+        "box": [
+          0,
+          201,
+          476,
+          325
+        ],
+        "seed_source": "assistant_box_from_source_image"
+      }
+    ],
+    "display_bbox": {
+      "center": [
+        3.0622822308420266,
+        -2.2476023145799475,
+        0.17948056757450104
+      ],
+      "size": [
+        6.967307234932289,
+        0.8519483013942464,
+        1.066757404088974
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "extended",
+    "instance_id": "INS-047",
+    "previous_point_count": 518,
+    "added": 4809,
+    "removed": 0,
+    "center": [
+      2.9081668494140227,
+      -2.1857504783067463,
+      0.5910223904491501
+    ],
+    "video_texture_points": 1765,
+    "evidence": [
+      {
+        "image": "video1/003015.jpg",
+        "time_s": 100.49982928486496,
+        "frame": 3015,
+        "visible_points": 578,
+        "path": "evidence/INS-047_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 39,
+    "recorded_frame": "source/recorded/frame000055.jpg"
+  },
+  {
+    "id": 48,
+    "name_zh": "主走廊绿植A（玻璃幕墙旁）",
+    "label": "plant",
+    "point_count": 3993,
+    "region": "corridor_main",
+    "geometry_status": "observed_surface",
+    "display_bbox": {
+      "center": [
+        3.76197545168912,
+        9.97998794467417,
+        0.4808827042579651
+      ],
+      "size": [
+        1.2664465524651078,
+        1.1183947076117093,
+        1.6879398756027222
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "removed_floor",
+    "instance_id": "INS-048",
+    "previous_point_count": 4211,
+    "added": 0,
+    "removed": 218,
+    "center": [
+      3.711413460986345,
+      10.113290605705064,
+      0.4731472250952992
+    ],
+    "video_texture_points": 2126,
+    "evidence": [
+      {
+        "image": "video2/006030.jpg",
+        "time_s": 201.0,
+        "frame": 6030,
+        "visible_points": 1262,
+        "path": "evidence/INS-048_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 19
+  },
+  {
+    "id": 49,
+    "name_zh": "主走廊绿植B（玻璃幕墙旁）",
+    "label": "plant",
+    "point_count": 2246,
+    "region": "corridor_main",
+    "geometry_status": "observed_surface",
+    "display_bbox": {
+      "center": [
+        7.262509296827593,
+        12.893313303991473,
+        0.48583582043647766
+      ],
+      "size": [
+        1.3363986422373924,
+        0.9107248163257078,
+        1.7065902285575867
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "removed_floor",
+    "instance_id": "INS-049",
+    "previous_point_count": 2527,
+    "added": 0,
+    "removed": 281,
+    "center": [
+      7.2659935276102825,
+      12.930653062125772,
+      0.4764001789326155
+    ],
+    "video_texture_points": 1336,
+    "evidence": [
+      {
+        "image": "video2/006345.jpg",
+        "time_s": 211.5,
+        "frame": 6345,
+        "visible_points": 1006,
+        "path": "evidence/INS-049_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 11
+  },
+  {
+    "id": 50,
+    "name_zh": "主走廊绿植C（支廊口附近）",
+    "label": "plant",
+    "point_count": 4087,
+    "region": "corridor_main",
+    "geometry_status": "observed_surface",
+    "display_bbox": {
+      "center": [
+        10.744730000290554,
+        15.575352009857035,
+        0.41625648736953735
+      ],
+      "size": [
+        0.9918482449806014,
+        1.0912339829415345,
+        1.559737675666809
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "revision": "removed_floor",
+    "instance_id": "INS-050",
+    "previous_point_count": 4349,
+    "added": 0,
+    "removed": 262,
+    "center": [
+      10.50923471425138,
+      15.594877248875576,
+      0.4394170894584447
+    ],
+    "video_texture_points": 2346,
+    "evidence": [
+      {
+        "image": "video2/006660.jpg",
+        "time_s": 222.0,
+        "frame": 6660,
+        "visible_points": 1847,
+        "path": "evidence/INS-050_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 11
+  },
+  {
+    "id": 51,
+    "name_zh": "支走廊白盆绿植（含原 INS-043 花盆）",
+    "label": "plant",
+    "point_count": 2183,
+    "region": "corridor_branch",
+    "geometry_status": "observed_surface",
+    "display_bbox": {
+      "center": [
+        0.9744595005733014,
+        25.422866172112712,
+        0.41533350944519043
+      ],
+      "size": [
+        0.9673965196030931,
+        0.6275458847850246,
+        1.547139757156372
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "review_polygon": {
+      "image": "video2/009045.jpg",
+      "size": [
+        560,
+        315
+      ],
+      "vertices": [
+        [
+          120,
+          1
+        ],
+        [
+          296,
+          0
+        ],
+        [
+          284,
+          97
+        ],
+        [
+          227,
+          140
+        ],
+        [
+          221,
+          203
+        ],
+        [
+          197,
+          204
+        ],
+        [
+          184,
+          135
+        ],
+        [
+          153,
+          109
+        ]
+      ]
+    },
+    "revision": "reselected",
+    "instance_id": "INS-051",
+    "previous_point_count": 223,
+    "added": 2080,
+    "removed": 120,
+    "center": [
+      0.8671873837668471,
+      25.349964198638034,
+      0.5073618688034017
+    ],
+    "video_texture_points": 1061,
+    "evidence": [
+      {
+        "image": "video2/009045.jpg",
+        "time_s": 301.5,
+        "frame": 9045,
+        "visible_points": 784,
+        "path": "evidence/INS-051_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 8,
+    "recorded_frame": "source/recorded/frame000563.jpg"
+  },
+  {
+    "id": 52,
+    "label": "plant",
+    "region": "room_reception",
+    "point_count": 1028,
+    "name_zh": "出小房间左侧 · 前台青瓷盆景",
+    "revision": "specialist_review",
+    "instance_id": "INS-052",
+    "previous_point_count": 0,
+    "added": 1028,
+    "removed": 0,
+    "center": [
+      -4.223200240951567,
+      2.892262489879178,
+      1.0559126830982326
+    ],
+    "display_bbox": {
+      "center": [
+        -4.273970838389976,
+        2.8021659640180734,
+        1.0466310679912567
+      ],
+      "size": [
+        0.707370001066103,
+        0.5181238467950304,
+        0.5326254544258118
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 702,
+    "evidence": [
+      {
+        "image": "video2/002835.jpg",
+        "time_s": 94.5,
+        "frame": 2835,
+        "visible_points": 526,
+        "path": "evidence/INS-052_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 23,
+    "recorded_frame": "source/recorded/frame000349.jpg"
+  },
+  {
+    "id": 53,
+    "label": "plant",
+    "region": "corridor_main",
+    "point_count": 4701,
+    "name_zh": "主走廊沙发前黑色高盆绿植",
+    "review_polygon": {
+      "image": "video2/006750.jpg",
+      "size": [
+        560,
+        315
+      ],
+      "vertices": [
+        [
+          150,
+          0
+        ],
+        [
+          273,
+          0
+        ],
+        [
+          301,
+          145
+        ],
+        [
+          266,
+          187
+        ],
+        [
+          266,
+          232
+        ],
+        [
+          226,
+          243
+        ],
+        [
+          210,
+          188
+        ],
+        [
+          161,
+          126
+        ]
+      ]
+    },
+    "revision": "new",
+    "instance_id": "INS-053",
+    "previous_point_count": 0,
+    "added": 4701,
+    "removed": 0,
+    "center": [
+      12.551480709961236,
+      17.429718426150785,
+      0.49834622577834425
+    ],
+    "display_bbox": {
+      "center": [
+        12.603509708608835,
+        17.42811965646698,
+        0.4642527997493744
+      ],
+      "size": [
+        0.809222040415434,
+        0.7943753990479057,
+        1.6553229622840882
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 2653,
+    "evidence": [
+      {
+        "image": "video2/006750.jpg",
+        "time_s": 225.0,
+        "frame": 6750,
+        "visible_points": 2192,
+        "path": "evidence/INS-053_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 9
+  },
+  {
+    "id": 54,
+    "label": "watering can",
+    "region": "corridor_branch",
+    "point_count": 185,
+    "name_zh": "支走廊黄色浇水壶",
+    "review_polygon": {
+      "image": "video2/009045.jpg",
+      "size": [
+        560,
+        315
+      ],
+      "vertices": [
+        [
+          219,
+          163
+        ],
+        [
+          239,
+          168
+        ],
+        [
+          247,
+          154
+        ],
+        [
+          274,
+          158
+        ],
+        [
+          271,
+          192
+        ],
+        [
+          241,
+          195
+        ]
+      ]
+    },
+    "revision": "new",
+    "instance_id": "INS-054",
+    "previous_point_count": 0,
+    "added": 185,
+    "removed": 0,
+    "center": [
+      0.8792371060397174,
+      25.842226224332244,
+      -0.2479599865304457
+    ],
+    "display_bbox": {
+      "center": [
+        0.8668037034865144,
+        25.827576759775887,
+        -0.22378868237137794
+      ],
+      "size": [
+        0.45189369819296776,
+        0.11527684700454376,
+        0.26830022114515306
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 185,
+    "evidence": [
+      {
+        "image": "video2/009045.jpg",
+        "time_s": 301.5,
+        "frame": 9045,
+        "visible_points": 181,
+        "path": "evidence/INS-054_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 6,
+    "recorded_frame": "source/recorded/frame000552.jpg"
+  },
+  {
+    "id": 55,
+    "label": "plant",
+    "region": "room_lab",
+    "point_count": 457,
+    "name_zh": "吧台消火栓端盆栽 A",
+    "review_polygon": {
+      "image": "video1/003015.jpg",
+      "size": [
+        560,
+        315
+      ],
+      "vertices": [
+        [
+          410,
+          69
+        ],
+        [
+          484,
+          51
+        ],
+        [
+          481,
+          90
+        ],
+        [
+          429,
+          112
+        ]
+      ]
+    },
+    "revision": "new",
+    "instance_id": "INS-055",
+    "previous_point_count": 0,
+    "added": 457,
+    "removed": 0,
+    "center": [
+      0.5151751306829098,
+      -4.105130334912557,
+      0.807877216871249
+    ],
+    "display_bbox": {
+      "center": [
+        0.5327242582289462,
+        -4.125983211168478,
+        0.8046382963657379
+      ],
+      "size": [
+        0.4842186590612785,
+        0.4705466431913943,
+        0.3130076460838318
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 356,
+    "evidence": [
+      {
+        "image": "video1/000360.jpg",
+        "time_s": 11.999979616103278,
+        "frame": 360,
+        "visible_points": 271,
+        "path": "evidence/INS-055_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 16
+  },
+  {
+    "id": 56,
+    "label": "plant",
+    "region": "room_lab",
+    "point_count": 395,
+    "name_zh": "吧台消火栓端盆栽 B",
+    "review_polygon": {
+      "image": "video1/003015.jpg",
+      "size": [
+        560,
+        315
+      ],
+      "vertices": [
+        [
+          345,
+          89
+        ],
+        [
+          388,
+          62
+        ],
+        [
+          411,
+          79
+        ],
+        [
+          393,
+          122
+        ],
+        [
+          346,
+          127
+        ]
+      ]
+    },
+    "revision": "new",
+    "instance_id": "INS-056",
+    "previous_point_count": 0,
+    "added": 395,
+    "removed": 0,
+    "center": [
+      0.996898432622982,
+      -3.7284670413294925,
+      0.7784845768650875
+    ],
+    "display_bbox": {
+      "center": [
+        1.0173236796491694,
+        -3.737676611334673,
+        0.7925301790237427
+      ],
+      "size": [
+        0.6151336305041517,
+        0.4327282233486909,
+        0.27911388206481935
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 351,
+    "evidence": [
+      {
+        "image": "video1/003015.jpg",
+        "time_s": 100.49982928486496,
+        "frame": 3015,
+        "visible_points": 313,
+        "path": "evidence/INS-056_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 8
+  },
+  {
+    "id": 57,
+    "label": "plant",
+    "region": "room_lab",
+    "point_count": 539,
+    "name_zh": "吧台中段红色长盆盆栽",
+    "review_polygon": {
+      "image": "video1/003150.jpg",
+      "size": [
+        560,
+        315
+      ],
+      "vertices": [
+        [
+          438,
+          131
+        ],
+        [
+          554,
+          131
+        ],
+        [
+          550,
+          212
+        ],
+        [
+          525,
+          238
+        ],
+        [
+          461,
+          224
+        ]
+      ]
+    },
+    "revision": "new",
+    "instance_id": "INS-057",
+    "previous_point_count": 0,
+    "added": 539,
+    "removed": 0,
+    "center": [
+      3.52737232661203,
+      -1.7408538924077446,
+      0.8907857468707663
+    ],
+    "display_bbox": {
+      "center": [
+        3.555752239840773,
+        -1.778519939502818,
+        0.9053686559200287
+      ],
+      "size": [
+        0.38993620675117624,
+        0.5004154486576391,
+        0.41304247903823854
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 387,
+    "evidence": [
+      {
+        "image": "video1/003150.jpg",
+        "time_s": 104.99982164090369,
+        "frame": 3150,
+        "visible_points": 412,
+        "path": "evidence/INS-057_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 10
+  },
+  {
+    "id": 58,
+    "label": "plant",
+    "region": "room_lab",
+    "point_count": 2179,
+    "name_zh": "吧台蓝桶端垂叶盆栽组",
+    "review_polygon": {
+      "image": "video1/003240.jpg",
+      "size": [
+        560,
+        315
+      ],
+      "vertices": [
+        [
+          178,
+          47
+        ],
+        [
+          246,
+          18
+        ],
+        [
+          366,
+          3
+        ],
+        [
+          353,
+          85
+        ],
+        [
+          310,
+          109
+        ],
+        [
+          203,
+          113
+        ],
+        [
+          186,
+          163
+        ],
+        [
+          170,
+          132
+        ]
+      ]
+    },
+    "revision": "new",
+    "instance_id": "INS-058",
+    "previous_point_count": 0,
+    "added": 2179,
+    "removed": 0,
+    "center": [
+      5.235112127660337,
+      -0.17435537020433498,
+      0.8296804486364878
+    ],
+    "display_bbox": {
+      "center": [
+        5.363877730458418,
+        -0.20839543658038862,
+        0.7914013564586639
+      ],
+      "size": [
+        1.0589560688651216,
+        0.678490303136732,
+        0.5529238514900208
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 1447,
+    "evidence": [
+      {
+        "image": "video1/003195.jpg",
+        "time_s": 106.4998190929166,
+        "frame": 3195,
+        "visible_points": 791,
+        "path": "evidence/INS-058_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 26
+  },
+  {
+    "id": 59,
+    "label": "microwave",
+    "region": "room_lab",
+    "point_count": 124,
+    "name_zh": "冰箱旁黑色微波炉 A",
+    "review_polygon": {
+      "image": "video1/000450.jpg",
+      "size": [
+        560,
+        315
+      ],
+      "vertices": [
+        [
+          203,
+          111
+        ],
+        [
+          309,
+          119
+        ],
+        [
+          307,
+          172
+        ],
+        [
+          203,
+          170
+        ]
+      ]
+    },
+    "revision": "new",
+    "instance_id": "INS-059",
+    "previous_point_count": 0,
+    "added": 124,
+    "removed": 0,
+    "center": [
+      -1.737925249722696,
+      -1.7522491572364685,
+      0.8575068534381928
+    ],
+    "display_bbox": {
+      "center": [
+        -1.8239055617492996,
+        -1.7926049038486365,
+        0.8425875604152679
+      ],
+      "size": [
+        0.3768812964287662,
+        0.48834743458463314,
+        0.12560539770126342
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 121,
+    "evidence": [
+      {
+        "image": "video1/005760.jpg",
+        "time_s": 191.99967385765245,
+        "frame": 5760,
+        "visible_points": 121,
+        "path": "evidence/INS-059_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 18
+  },
+  {
+    "id": 60,
+    "label": "microwave",
+    "region": "room_lab",
+    "point_count": 149,
+    "name_zh": "储物柜上黑色微波炉 B",
+    "review_polygon": {
+      "image": "video1/000450.jpg",
+      "size": [
+        560,
+        315
+      ],
+      "vertices": [
+        [
+          340,
+          121
+        ],
+        [
+          435,
+          128
+        ],
+        [
+          429,
+          175
+        ],
+        [
+          342,
+          170
+        ]
+      ]
+    },
+    "revision": "new",
+    "instance_id": "INS-060",
+    "previous_point_count": 0,
+    "added": 149,
+    "removed": 0,
+    "center": [
+      -2.395355722248154,
+      -1.03995551558949,
+      0.8310918959995244
+    ],
+    "display_bbox": {
+      "center": [
+        -2.419298685545699,
+        -0.995111472930515,
+        0.8236787617206573
+      ],
+      "size": [
+        0.412923482726413,
+        0.5876919991954072,
+        0.18694799470901488
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 144,
+    "evidence": [
+      {
+        "image": "video1/005805.jpg",
+        "time_s": 193.49967130966536,
+        "frame": 5805,
+        "visible_points": 143,
+        "path": "evidence/INS-060_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 23
+  },
+  {
+    "id": 61,
+    "label": "plant",
+    "region": "corridor_main",
+    "point_count": 884,
+    "name_zh": "前台左支窗廊 · 白盆绿植（窗端靠玻璃）",
+    "revision": "specialist_review",
+    "instance_id": "INS-061",
+    "previous_point_count": 0,
+    "added": 884,
+    "removed": 0,
+    "center": [
+      -12.656606474613172,
+      -1.106473467333824,
+      -0.026055829098018315
+    ],
+    "display_bbox": {
+      "center": [
+        -12.661846569034555,
+        -1.0759560916299682,
+        0.03186608850955963
+      ],
+      "size": [
+        0.42749987690079094,
+        0.3124020753276333,
+        0.7682337639331818
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 0,
+    "evidence": [
+      {
+        "image": "video2/003555.jpg",
+        "time_s": 118.5,
+        "frame": 3555,
+        "visible_points": 22,
+        "path": "evidence/INS-061_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 2,
+    "recorded_frame": "source/recorded/frame000320.jpg"
+  },
+  {
+    "id": 62,
+    "label": "plant",
+    "region": "corridor_main",
+    "point_count": 2080,
+    "name_zh": "前台左支窗廊 · 白盆绿植（窗端靠通道）",
+    "revision": "specialist_review",
+    "instance_id": "INS-062",
+    "previous_point_count": 0,
+    "added": 2080,
+    "removed": 0,
+    "center": [
+      -12.384611599720442,
+      -1.335361561121849,
+      0.10108315987118448
+    ],
+    "display_bbox": {
+      "center": [
+        -12.32609119158015,
+        -1.3583488594678146,
+        0.05505041778087616
+      ],
+      "size": [
+        0.5199080070028061,
+        0.4714086946272429,
+        0.8160431859493256
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 100,
+    "evidence": [
+      {
+        "image": "video2/003780.jpg",
+        "time_s": 126.0,
+        "frame": 3780,
+        "visible_points": 443,
+        "path": "evidence/INS-062_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 3,
+    "recorded_frame": "source/recorded/frame000321.jpg"
+  },
+  {
+    "id": 63,
+    "label": "plant",
+    "region": "corridor_main",
+    "point_count": 2217,
+    "name_zh": "前台左支窗廊 · 白盆绿植（窗廊第 3 盆）",
+    "revision": "specialist_review",
+    "instance_id": "INS-063",
+    "previous_point_count": 0,
+    "added": 2217,
+    "removed": 0,
+    "center": [
+      -11.667374650475997,
+      -0.725224821845529,
+      0.1708488171948746
+    ],
+    "display_bbox": {
+      "center": [
+        -11.649396605635232,
+        -0.7347474089497981,
+        0.16100762784481049
+      ],
+      "size": [
+        0.6469187527005926,
+        0.7254281281894952,
+        1.0239058611392975
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 19,
+    "evidence": [
+      {
+        "image": "video2/003780.jpg",
+        "time_s": 126.0,
+        "frame": 3780,
+        "visible_points": 1033,
+        "path": "evidence/INS-063_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 3,
+    "recorded_frame": "source/recorded/frame000303.jpg"
+  },
+  {
+    "id": 64,
+    "label": "plant",
+    "region": "corridor_main",
+    "point_count": 2410,
+    "name_zh": "前台左支窗廊 · 黑盆绿植（窗廊第 4 盆）",
+    "revision": "specialist_review",
+    "instance_id": "INS-064",
+    "previous_point_count": 0,
+    "added": 2410,
+    "removed": 0,
+    "center": [
+      -10.949152881179113,
+      -0.18142417661751006,
+      0.20006373040378095
+    ],
+    "display_bbox": {
+      "center": [
+        -10.923823616198003,
+        -0.22621372123036387,
+        0.29479384422302246
+      ],
+      "size": [
+        0.7127635277665385,
+        0.6470986315778144,
+        1.2951435623168945
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 141,
+    "evidence": [
+      {
+        "image": "video2/003420.jpg",
+        "time_s": 114.0,
+        "frame": 3420,
+        "visible_points": 262,
+        "path": "evidence/INS-064_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 5,
+    "recorded_frame": "source/recorded/frame000296.jpg"
+  },
+  {
+    "id": 65,
+    "label": "plant",
+    "region": "corridor_main",
+    "point_count": 2170,
+    "name_zh": "前台左支窗廊 · 白盆绿植（窗廊第 5 盆）",
+    "revision": "specialist_review",
+    "instance_id": "INS-065",
+    "previous_point_count": 0,
+    "added": 2170,
+    "removed": 0,
+    "center": [
+      -10.372795509742701,
+      0.2496295677791972,
+      0.07655069892968519
+    ],
+    "display_bbox": {
+      "center": [
+        -10.381470433162303,
+        0.26233861634373046,
+        0.06288221478462219
+      ],
+      "size": [
+        0.6584634828369429,
+        0.6052852694842838,
+        0.8315937099456787
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 122,
+    "evidence": [
+      {
+        "image": "video2/003420.jpg",
+        "time_s": 114.0,
+        "frame": 3420,
+        "visible_points": 585,
+        "path": "evidence/INS-065_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 5,
+    "recorded_frame": "source/recorded/frame000296.jpg"
+  },
+  {
+    "id": 66,
+    "label": "plant",
+    "region": "corridor_main",
+    "point_count": 1630,
+    "name_zh": "前台左支窗廊 · 黑盆绿植（窗廊第 6 盆）",
+    "revision": "specialist_review",
+    "instance_id": "INS-066",
+    "previous_point_count": 0,
+    "added": 1630,
+    "removed": 0,
+    "center": [
+      -9.878980740155178,
+      0.6639753151159346,
+      0.026304942621432383
+    ],
+    "display_bbox": {
+      "center": [
+        -9.849333269414917,
+        0.6510064911273963,
+        0.004087075591087341
+      ],
+      "size": [
+        0.604992103448249,
+        0.551071410589232,
+        0.710514890909195
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 50,
+    "evidence": [
+      {
+        "image": "video2/003420.jpg",
+        "time_s": 114.0,
+        "frame": 3420,
+        "visible_points": 377,
+        "path": "evidence/INS-066_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 4,
+    "recorded_frame": "source/recorded/frame000292.jpg"
+  },
+  {
+    "id": 67,
+    "label": "plant",
+    "region": "corridor_main",
+    "point_count": 1539,
+    "name_zh": "前台左支窗廊 · 黑盆绿植（窗廊第 7 盆）",
+    "revision": "specialist_review",
+    "instance_id": "INS-067",
+    "previous_point_count": 0,
+    "added": 1539,
+    "removed": 0,
+    "center": [
+      -9.308298406545182,
+      1.094479286143964,
+      0.02185810269343729
+    ],
+    "display_bbox": {
+      "center": [
+        -9.304800582830122,
+        1.121457672489381,
+        0.006498813629150391
+      ],
+      "size": [
+        0.6171253839794841,
+        0.5080431151869182,
+        0.7170463976860046
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 39,
+    "evidence": [
+      {
+        "image": "video2/003150.jpg",
+        "time_s": 105.0,
+        "frame": 3150,
+        "visible_points": 29,
+        "path": "evidence/INS-067_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 4,
+    "recorded_frame": "source/recorded/frame000292.jpg"
+  },
+  {
+    "id": 68,
+    "label": "plant",
+    "region": "corridor_main",
+    "point_count": 1096,
+    "name_zh": "前台左支窗廊 · 黑盆绿植（窗廊第 8 盆）",
+    "revision": "specialist_review",
+    "instance_id": "INS-068",
+    "previous_point_count": 0,
+    "added": 1096,
+    "removed": 0,
+    "center": [
+      -8.78459544425463,
+      1.547100867015602,
+      0.003315817071022942
+    ],
+    "display_bbox": {
+      "center": [
+        -8.817964717320514,
+        1.541322432634379,
+        -0.004823580384254456
+      ],
+      "size": [
+        0.5490410677119797,
+        0.4589209666719547,
+        0.695363569021225
+      ],
+      "yaw_rad": 0.6588617926278594
+    },
+    "geometry_status": "observed_surface",
+    "video_texture_points": 538,
+    "evidence": [
+      {
+        "image": "video2/002880.jpg",
+        "time_s": 96.0,
+        "frame": 2880,
+        "visible_points": 270,
+        "path": "evidence/INS-068_0.jpg"
+      }
+    ],
+    "candidate_phone_views": 10,
+    "recorded_frame": "source/recorded/frame000289.jpg"
+  }
+]

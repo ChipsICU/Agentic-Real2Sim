@@ -1,0 +1,84 @@
+{
+  "source": "DISCOVERSE",
+  "files": [
+    {
+      "path": "model/gaussians/gs.ply",
+      "source_path": "data/dianti/dianti/model-gs-ply/gs.ply",
+      "source_sha256": "a32f78c89989ff213acbd4f88d9c9aaf4f301352a23f88be0578bcf13c14a3aa",
+      "sha256": "a32f78c89989ff213acbd4f88d9c9aaf4f301352a23f88be0578bcf13c14a3aa",
+      "bytes": 101668531,
+      "modification": "none"
+    },
+    {
+      "path": "model/gaussians/metadata.xml",
+      "source_path": "data/dianti/dianti/model-gs-ply/metadata.xml",
+      "source_sha256": "1bc47d2f849633b715232b996a600dac102df12764be8f82785b57fba4c824a2",
+      "sha256": "1bc47d2f849633b715232b996a600dac102df12764be8f82785b57fba4c824a2",
+      "bytes": 152,
+      "modification": "none"
+    },
+    {
+      "path": "model/gaussians/roi.json",
+      "source_path": "data/dianti/dianti/model-gs-ply/roi.json",
+      "source_sha256": "d08fce0115b5dda79f035b6113a539f15ef80b49c9acf6e22e53ac5c8abc06fa",
+      "sha256": "d08fce0115b5dda79f035b6113a539f15ef80b49c9acf6e22e53ac5c8abc06fa",
+      "bytes": 150,
+      "modification": "none"
+    },
+    {
+      "path": "model/gaussians/sky.ply",
+      "source_path": "data/dianti/dianti/model-gs-ply/sky.ply",
+      "source_sha256": "3ee1e672e9627939d381732a55324d444314a30eb19537eb37450023338faa62",
+      "sha256": "3ee1e672e9627939d381732a55324d444314a30eb19537eb37450023338faa62",
+      "bytes": 5600362,
+      "modification": "none"
+    },
+    {
+      "path": "model/placement.json",
+      "source_path": "data/dianti_furniture/placement.json",
+      "source_sha256": "96bf8a9a33e75d28bb6e9d006d77ad8d627211e8a5055846cf536f7533a51e6d",
+      "sha256": "b3d516ca90d0bd044b6d91e7d26370545854e9232080e65aaaf9e28c6132f3a2",
+      "bytes": 1535,
+      "modification": "Retain scale and source cameras, add two bin closeups, reverse, exit and corner views"
+    },
+    {
+      "path": "model/licenses/discoverse_mit.txt",
+      "source_path": "LICENSE",
+      "source_sha256": "1ea6b7eb8deddd0e2b175d7e6b8f16a667b7065c4bce2e16d04014ac3aef0bff",
+      "sha256": "1ea6b7eb8deddd0e2b175d7e6b8f16a667b7065c4bce2e16d04014ac3aef0bff",
+      "bytes": 1066,
+      "modification": "none"
+    }
+  ],
+  "schema_version": 1,
+  "asset_id": "elevator_lobby",
+  "asset_type": "environment",
+  "entrypoint": "model/agent.usda",
+  "files_sha256": {
+    "README.md": "c5f6c3982524a72fa24ce6b3170baa2fe3ae4e5cfdcbe3cddfa5f55be20097a9",
+    "metadata/comparison.jpg": "cc6e48b2e4db67210b94d9c7680442e858dc07174b70d3da351d0280ce872e27",
+    "metadata/floor.jpg": "4831da49018af5964d9aaa5b2d2c0ae67dbd4950b56ac1418eb80d412ee4db67",
+    "metadata/floor.json": "4f182205a03ceff7dd68e37b262acff5dbca84319b8c4ef1e4f63c04c26d8ba5",
+    "metadata/inspection.jpg": "fb00e22234a325c00bb07719047dd4c3be1533810f07e62069bec32dbb62ce84",
+    "metadata/view_errors.json": "43513ccb388ef2189e3f7a9684e63039127400b70e33c682941b084b83f5b239",
+    "model/agent.usda": "04fc80b8beb40c6d2186bf1d6b799823a1ef375fb347c68f51d49321c483bea2",
+    "model/gaussian.usda": "2e28f6f9f64a1f97d7fdb937d3128efd86e36048d6693c747471218e845f67ae",
+    "model/gaussians/gs.ply": "a32f78c89989ff213acbd4f88d9c9aaf4f301352a23f88be0578bcf13c14a3aa",
+    "model/gaussians/gs.usdc": "95a58ee43190ca7b308c820468570ee4f4f4f4e201efe543aed72db949122bf3",
+    "model/gaussians/metadata.xml": "1bc47d2f849633b715232b996a600dac102df12764be8f82785b57fba4c824a2",
+    "model/gaussians/roi.json": "d08fce0115b5dda79f035b6113a539f15ef80b49c9acf6e22e53ac5c8abc06fa",
+    "model/gaussians/sky.ply": "3ee1e672e9627939d381732a55324d444314a30eb19537eb37450023338faa62",
+    "model/gaussians/sky.usdc": "074ce1d9d4289ec31118e1dc87000956a28c6d6ed0ec21cad478c9dc92b686bb",
+    "model/licenses/discoverse_mit.txt": "1ea6b7eb8deddd0e2b175d7e6b8f16a667b7065c4bce2e16d04014ac3aef0bff",
+    "model/placement.json": "b3d516ca90d0bd044b6d91e7d26370545854e9232080e65aaaf9e28c6132f3a2",
+    "model/shared.usdc": "dc2e44892835daaf586e6c05b258d2da124b26829c36669e6a5b04b9a159c806",
+    "model/textures/bank.jpg": "7999791f776a8d4773aff28512ae98db86f42346da6ddffd74be9b1708c470e6",
+    "model/textures/cabinet.jpg": "3ef642eee241d74e4ba02920d4bfdb1b6b35ddf8e5aa4a45b83721f88055d19a",
+    "model/textures/ceiling.jpg": "0791b793a2a6508121094d681438963cd1616e7b73f63c4f583134bad6e2b184",
+    "model/textures/directory.jpg": "e329ba559367dcec419d75b84149c8929d7e1595ff638b4c7f1b28bb9d8f3840",
+    "model/textures/floor.jpg": "d065266ef1f3a7f947833b766650f05eb056fce4efe5ccd24a23734ee6019621",
+    "model/textures/north.jpg": "c14a4f659b7e59f9d989e96a93ba14abb5ec40b92739edff3ab209601c576464",
+    "model/textures/onyx.jpg": "24030e4ba2d0360f8f52468e81ede8f9b5c3bc17fd5df0b0748a3658ab240c22",
+    "model/textures/south.jpg": "7c045d36a8b3dd5b8ed103b0a36038169fdc02687de1c7f8a4143a264291cb0f"
+  }
+}

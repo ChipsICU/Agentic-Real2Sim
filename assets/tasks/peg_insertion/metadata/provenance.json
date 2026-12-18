@@ -1,0 +1,15 @@
+{
+  "asset_id": "plug_and_socket",
+  "asset_type": "task",
+  "origin": {
+    "description": "Imported task assets"
+  },
+  "files_sha256": {
+    "README.md": "f519538484dcd799eb2421d06e9b8353b04acc68c773d8659d454a9b92de3e5b",
+    "model/scene.usda": "7a079b735074f9f0c4f1158a65329a2b8171162c780fb5dadc87cf4477513107",
+    "model/textures/socket_back_label.png": "e5341c58c0cee342ca1af13daff21934a39b40ad1367630add0c233bb4c1fdd8",
+    "model/textures/socket_front_label.png": "3eb7bcb5def40a8e40c4a034dfaea0c9294f350175055579c365824dfa622dc7"
+  },
+  "schema_version": 1,
+  "entrypoint": "model/scene.usda"
+}

@@ -1,0 +1,23 @@
+{
+  "asset_id": "laptop",
+  "asset_type": "task",
+  "schema_version": 1,
+  "entrypoint": "model/scene.usda",
+  "origin": {
+    "archive": "laptop-model-r07-black-screen.zip",
+    "archive_sha256": "ad6fb247008f5ba01945512bf14e85cf3ad81d20b150632f0114a72b5e66a26c",
+    "source_root": "acer-laptop-r07/",
+    "notes": "Imported USD and its four referenced textures. Renamed layers and retained physical source observations; excluded duplicate meshes, previews and external runtime scripts."
+  },
+  "files_sha256": {
+    "README.md": "2b26b6c5e67a53118c556eb0b59fbf10bc90daeb4bb38e5725db939616406dc8",
+    "metadata/measurements.json": "4a9f1887144ff4eaf5d07b89e26545d722bb1bc9b389cf6a1e6ed4628458cc13",
+    "metadata/physical_properties.json": "752c5517c0a223443eab0af8abf3e621f81bf76c4d49c44151608a1da38124d4",
+    "model/scene.usda": "27c9de81567d52a5153a5ed679ad669d31df6e972e4adeed6acbf0873419b426",
+    "model/textures/bottom.png": "9a27c5703a27838e23027ccd8950c0f393f0374f572e4e35111d5918deb28fb7",
+    "model/textures/keyboard.png": "4e0ef330772ff3be87f6714578407bda89d79bfdac0d161b9477e1248385a315",
+    "model/textures/lid.png": "89116a7b9f9be21cb7f604d202ffc0fff5ea64ec5431906e6ee7dabbd63b8052",
+    "model/textures/screen.png": "3aead9c19406b80a1329acb689e03cb96837befb3d191677c70a0490ac137170",
+    "model/visual.usda": "92d7af4649be06576bcd72cb6292283cc16a807844f033ac5f5eb447bd798ce7"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "robot": "split_aloha",
+  "environment": {
+    "room": "lab_room",
+    "table": "../assets/environments/workbench",
+    "table_translation_m": [
+      0,
+      0.1,
+      0
+    ]
+  },
+  "rendering": {
+    "renderer": "RayTracedLighting",
+    "iso": 600.0,
+    "f_number": 5.0,
+    "shutter": 50.0,
+    "whitepoint": 6500.0,
+    "path_tracing_spp": 32,
+    "path_tracing_total_spp": 256,
+    "subframes": 32,
+    "reflection_samples": 8,
+    "direct_samples": 8
+  },
+  "lighting": {
+    "ceiling_intensity": 12000,
+    "ceiling_front_ratio": 0.12,
+    "ceiling_temperature_k": 6000,
+    "window_intensity": 350,
+    "window_blind_intensity": 120,
+    "window_temperature_k": 6500,
+    "ambient_intensity": 8,
+    "table_roughness_scale": 0.52,
+    "table_albedo_scale": 0.23,
+    "ceiling_diffuse": 0.85,
+    "ceiling_specular": 0.7,
+    "window_diffuse": 0.24,
+    "window_specular": 0.2,
+    "exterior_emission": 0.16
+  },
+  "physics_hz": 240,
+  "control_hz": 30,
+  "task_name": "close_microwave",
+  "task": "../assets/tasks/close_microwave",
+  "layout": {
+    "robot_translation_m": [
+      0.004992955243226288,
+      -0.8492902685184945,
+      0
+    ],
+    "robot_yaw_deg": 86.27549824102474,
+    "top_camera_target_m": [
+      0,
+      0.08,
+      0.91
+    ],
+    "microwave_translation_m": [
+      0,
+      0.15,
+      0.77
+    ],
+    "microwave_yaw_deg": 0,
+    "robot_lift_height_offset_m": -0.02813914878246808
+  },
+  "door": {
+    "lower_deg": 0,
+    "upper_deg": 105,
+    "initial_deg": 90,
+    "success_angle_deg": 2,
+    "success_speed_deg_s": 5,
+    "success_hold_s": 0.3
+  },
+  "overview": {
+    "eye_m": [
+      0.08364749161151841,
+      -0.5664135787319404,
+      1.9527060292247211
+    ],
+    "target_m": [
+      0.05003899324714092,
+      -0.12303816934182848,
+      1.0570003213128856
+    ],
+    "world_from_usd_camera": [
+      [
+        0.9990607450698724,
+        -0.009622445931124516,
+        -0.04224968869391871,
+        0.0
+      ],
+      [
+        0.027351352765852238,
+        0.8962843605031012,
+        0.4426355708926077,
+        0.0
+      ],
+      [
+        0.03360849836437749,
+        -0.44337540939011194,
+        0.8957057079118355,
+        0.0
+      ],
+      [
+        0.08364749161151841,
+        -0.5664135787319404,
+        1.9527060292247211,
+        1.0
+      ]
+    ],
+    "focal_length_mm": 28.69228508622146,
+    "horizontal_aperture_mm": 36.0,
+    "vertical_aperture_mm": 20.25
+  },
+  "replay": {
+    "source": "../data/real/close_microwave/data/episode_0.hdf5",
+    "fps": 30,
+    "angle_keyframes": [
+      [
+        0,
+        90
+      ],
+      [
+        158,
+        90
+      ],
+      [
+        168,
+        80
+      ],
+      [
+        178,
+        50
+      ],
+      [
+        188,
+        20
+      ],
+      [
+        198,
+        12
+      ],
+      [
+        210,
+        4
+      ],
+      [
+        225,
+        2.2
+      ],
+      [
+        255,
+        2.1
+      ],
+      [
+        285,
+        2
+      ],
+      [
+        315,
+        1.8
+      ],
+      [
+        345,
+        1.5
+      ],
+      [
+        356,
+        1.2
+      ],
+      [
+        364,
+        0
+      ],
+      [
+        599,
+        0
+      ]
+    ],
+    "angle_provenance": "Image-estimated from cam_high for approach and time-aligned third_view.mp4 for the remaining gap. Revised using 0-3 deg rendered candidates and the visible white-strip width: approx. 2.2 to 1.4 deg over external 11-15 s, then closes near 15.5 s. External video frame = HDF5 frame + 101. Not a measured door encoder.",
+    "slow_close": false,
+    "force_calibration": {
+      "peak_n": 9.6,
+      "window_frames": [
+        150,
+        400
+      ],
+      "quantity": "edge_normal_force",
+      "hinge_axis_world": [
+        0,
+        0,
+        -1
+      ],
+      "lever_arm_m": 0.352,
+      "relative_tolerance": 0.1,
+      "source": "User measured peak force normal to the outer door edge; 2026-12-02"
+    },
+    "robot_alignment_provenance": "Task-local rigid placement fit to visible control-panel texture features in cam_left_wrist frames 319, 349, 364, cross-checked in third_view. Recorded joint arrays unchanged. The lift height offset corrects reconstruction mounting height, not a commanded lift trajectory. Camera intrinsics and local wrist mount unchanged.",
+    "validation_protocol": "recorded_timing"
+  },
+  "initial_qpos": [
+    0.033230818808078766,
+    0.004954095929861069,
+    -0.003000367898494005,
+    -0.08092271536588669,
+    0.15001839399337769,
+    0.1412440687417984,
+    0.000699999975040555,
+    0.06688029319047928,
+    0.00038376799784600735,
+    0.0020758360624313354,
+    -0.21684636175632477,
+    0.3303195834159851,
+    -0.00870455615222454,
+    0.00039999998989515007
+  ],
+  "latch": {
+    "peak_edge_force_n": 9.6,
+    "engagement_angle_deg": 2.65,
+    "closing_edge_speed_m_s": 0.003,
+    "free_closing_speed_rad_s": 0.35,
+    "approach_blend_deg": 2.0,
+    "velocity_gain_nm_s_rad": 8.0,
+    "velocity_integral_gain_nm_rad": 800.0,
+    "press_timeout_s": 35.0,
+    "resistance_damping_n_s_m": 8.0
+  },
+  "appearance": {
+    "glass_roughness": 0.025,
+    "glass_reflection_scale": 0.65,
+    "glass_ior": 1.5,
+    "front_roughness": 0.075,
+    "front_clearcoat": 0.35,
+    "front_clearcoat_roughness": 0.04,
+    "window_specular": 0.1,
+    "window_roughness": 0.035
+  },
+  "front_camera": {
+    "rpy_deg": [
+      -20.0,
+      0.0,
+      0.0
+    ],
+    "source": "Task-local explicit RGB/depth mount rotation; chosen from -10/-15/-20 deg render comparison."
+  },
+  "export_quality": {
+    "supersample": 2.0,
+    "crf": 16
+  },
+  "third_view_comparison": {
+    "source": "../data/real/close_microwave/videos/third_view.mp4",
+    "offset_frames": 101,
+    "fps": 30,
+    "focus_real_interval_s": [
+      11,
+      15
+    ],
+    "alignment_method": "Peak correlation of smoothed left-arm image motion; real frame = HDF5 frame + 101. Fixed offset approximation; camera motion is not tracked in the rendered view."
+  },
+  "model_name": "microwave_oven",
+  "physics": {
+    "model": "latch_hinge",
+    "parameters": {},
+    "validation_manifest": null
+  },
+  "expert": {
+    "policy": "scene_state_hinge",
+    "joint_kp": 1200.0,
+    "joint_kd": 60.0,
+    "max_joint_effort_nm": 100.0,
+    "max_joint_error_rad": 0.35,
+    "success_hold_s": 0.3,
+    "max_contact_force_n": 100.0,
+    "max_extra_time_s": 8.0,
+    "seed_joint_jitter_rad": 0.002
+  }
+}

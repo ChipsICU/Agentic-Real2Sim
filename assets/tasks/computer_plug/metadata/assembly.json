@@ -1,0 +1,228 @@
+{
+  "base_asset": "base/computer.usda",
+  "connector_asset": "connector/object.usda",
+  "world_from_connector": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      -0.053196666666666656
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0,
+      0.1625000000000001
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.029379652605459227
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "moving_link": "female_connector",
+  "far_link": "mains_plug",
+  "socket_link": "inlet_frame",
+  "start_m": [
+    0,
+    0,
+    -0.032
+  ],
+  "seated_m": [
+    0,
+    0,
+    0.014
+  ],
+  "far_position_m": [
+    0.36,
+    -0.007779652605459226,
+    -0.43
+  ],
+  "cable_path": "Links/inlet_frame/routed_cable",
+  "cable_radius_m": 0.0032,
+  "anchor_point_m": [
+    0,
+    0,
+    -0.06
+  ],
+  "cable_controls_m": [
+    [
+      0.0,
+      0.0,
+      -0.046
+    ],
+    [
+      0,
+      -0.011939826302729613,
+      -0.09
+    ],
+    [
+      0.055,
+      -0.023879652605459226,
+      -0.16
+    ],
+    [
+      0.2,
+      -0.023879652605459226,
+      -0.23
+    ],
+    [
+      0.4,
+      -0.023879652605459226,
+      -0.29
+    ],
+    [
+      0.53,
+      -0.023879652605459226,
+      -0.41
+    ],
+    [
+      0.47,
+      -0.023879652605459226,
+      -0.56
+    ],
+    [
+      0.25,
+      -0.023879652605459226,
+      -0.55
+    ],
+    [
+      0.24,
+      -0.023879652605459226,
+      -0.41
+    ],
+    [
+      0.35,
+      -0.023879652605459226,
+      -0.38
+    ],
+    [
+      0.36,
+      -0.023879652605459226,
+      -0.514
+    ],
+    [
+      0.36,
+      -0.0077796526054592224,
+      -0.484
+    ]
+  ],
+  "panel": {
+    "path": "Geometry/rear_panel_and_interfaces",
+    "axes": [
+      0,
+      2
+    ],
+    "low": [
+      -0.06769666666666665,
+      0.018879652605459228
+    ],
+    "high": [
+      -0.03869666666666666,
+      0.039879652605459226
+    ]
+  },
+  "views": [
+    {
+      "id": "rear_overview",
+      "eye_m": [
+        -0.68,
+        1.45,
+        0.88
+      ],
+      "target_m": [
+        0.18,
+        0.38,
+        0.16
+      ]
+    },
+    {
+      "id": "inlet_closeup",
+      "eye_m": [
+        -0.17319666666666667,
+        0.38250000000000006,
+        0.1493796526054592
+      ],
+      "target_m": [
+        -0.053196666666666656,
+        0.18750000000000008,
+        0.029379652605459227
+      ]
+    },
+    {
+      "id": "rear_panel",
+      "eye_m": [
+        0,
+        1.12,
+        0.27
+      ],
+      "target_m": [
+        0,
+        0.1625,
+        0.18
+      ]
+    },
+    {
+      "id": "cable_and_mains",
+      "eye_m": [
+        0.52,
+        0.95,
+        0.5
+      ],
+      "target_m": [
+        0.22,
+        0.54,
+        0.04
+      ]
+    }
+  ],
+  "motion_view": {
+    "eye_m": [
+      -0.19319666666666668,
+      0.4425000000000001,
+      0.13937965260545923
+    ],
+    "target_m": [
+      -0.053196666666666656,
+      0.21250000000000008,
+      0.029379652605459227
+    ]
+  },
+  "provenance": {
+    "base_sha256": "b3cb522b113af88d6158dc1e450182b2922d6dfe92d7571124866dd7a8d6ef05",
+    "connector_sha256": "bb7581d3778c25adb39239fdcb388469701e67e75799c7544ea463ac659d2a61",
+    "rear_photo_sha256": "a1d61891f4ee49a29894d800af34c1f98eb288df556c465124594da8492d3dcd",
+    "detected_inlet": {
+      "bounds_uv": [
+        0.7108333333333333,
+        0.8878411910669975,
+        0.9,
+        0.9533498759305211
+      ],
+      "center_uv": [
+        0.8054166666666667,
+        0.9205955334987593
+      ],
+      "method": "dark connected component in coarse observed inlet region",
+      "source_size_px": [
+        1200,
+        2015
+      ]
+    },
+    "socket_world_m": [
+      -0.053196666666666656,
+      0.1625000000000001,
+      0.029379652605459227
+    ],
+    "placement_method": "image connected component transformed through actual rear-panel UV, including reflected horizontal axis",
+    "assumptions": "Connector aperture clearances and floor cable route are authored approximations. Visual composition does not create new force evidence."
+  },
+  "trajectory_file": "mating-assumed_coupler_cycle-aligned.json"
+}

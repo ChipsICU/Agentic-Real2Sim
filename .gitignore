@@ -1,0 +1,31 @@
+# Local SDK, dependencies and configuration
+.venv*/
+.agent/
+.env
+.env.*
+!.env.example
+.isaac-sim-path
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+*.log
+/MUJOCO_LOG.TXT
+/data/*
+!/data/README.md
+/logs/*
+/experiments/
+
+# Local archives, editor files and operating-system metadata.
+/dist/
+*.zip
+*.zip.sha256
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Object Builder local configuration and installation artifacts.
+/object_builder/runtime.local.json
+/object_builder/*.egg-info/
+/object_builder/build/

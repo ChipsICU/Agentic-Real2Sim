@@ -1,0 +1,9 @@
+task_name: toolbox
+backend: isaacsim
+embodiment: split_aloha
+scene_config: env_cfg/toolbox.json
+episode_num: 1
+seed: 20261203
+max_attempts: 3
+physics_only: false
+save_path: data/datasets

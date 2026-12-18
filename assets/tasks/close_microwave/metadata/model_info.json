@@ -1,0 +1,2132 @@
+{
+  "status": "VISUAL_ARTICULATED_CANDIDATE",
+  "config": {
+    "asset_id": "midea_microwave",
+    "dimensions_m": [
+      0.43,
+      0.295,
+      0.26
+    ],
+    "dimensions_source": "User measured 430x295x260 mm, width x depth x height",
+    "frame": "metres; x right, y rear, z up; front face y=-depth/2; feet bottom z=0",
+    "conditioning": {
+      "file": "9eaa6b209450978e6e03a8957bd505d0.jpg",
+      "image_size": [
+        1024,
+        768
+      ],
+      "polygon": [
+        [
+          116,
+          251
+        ],
+        [
+          126,
+          252
+        ],
+        [
+          842,
+          259
+        ],
+        [
+          854,
+          265
+        ],
+        [
+          804,
+          606
+        ],
+        [
+          695,
+          629
+        ],
+        [
+          173,
+          612
+        ]
+      ],
+      "crop": [
+        106,
+        241,
+        864,
+        639
+      ]
+    },
+    "door": {
+      "hinge": "left vertical",
+      "range_deg": [
+        0,
+        110
+      ],
+      "range_source": "assumed",
+      "preview_angle_deg": 105,
+      "width_m": 0.352,
+      "thickness_m": 0.03,
+      "dimensions_source": "User measured door width 352 mm and slab thickness 30 mm; excludes protruding latch hooks"
+    },
+    "photos": {
+      "closed_front": "94fe1e3ad0e983e73e08ad8f5390bf18.jpg",
+      "open_front": "39f3dc8e4a980bd2035bae9c197b210a.jpg",
+      "open_detail": "631d7960fe1f77312ee11ff0190d9e99.jpg",
+      "open_side": "f2232162d1de50c53d153401892261a4.jpg",
+      "side_a": "8cce0094530b298cda502a634f0c5ce1.jpg",
+      "side_b": "f55fdc5944b87100eea3a87db0533999.jpg",
+      "top": "0a0d772267a19d4bf705cb3ecf9168ce.jpg"
+    },
+    "measurements": {
+      "closing_force_peak_n": 11.6,
+      "button_release_force_peak_n": 21.8,
+      "source": "user measured; not constant-force measurements",
+      "closing_contact_location": "far edge from left hinge; force perpendicular to door plane, user confirmed",
+      "button_release_stroke_m": 0.018,
+      "mass_kg": 10.5,
+      "mass_source": "Experience-based prior for a compact microwave; user authorized estimation, not weighed",
+      "force_video": "微信视频2026-11-30_145052_535.mp4"
+    },
+    "details": {
+      "top_photo": "细节/7c58f259e6a0240abc333cb5b90c451d.jpg",
+      "label_photo": "细节/e159c856276d0d725ec45d2889fdfc38.jpg",
+      "label_quad_1024x768": [
+        [
+          214,
+          108
+        ],
+        [
+          887,
+          125
+        ],
+        [
+          925,
+          636
+        ],
+        [
+          164,
+          630
+        ]
+      ],
+      "top_quad_1024x768": [
+        [
+          120,
+          51
+        ],
+        [
+          928,
+          8
+        ],
+        [
+          981,
+          555
+        ],
+        [
+          47,
+          530
+        ]
+      ],
+      "label_center_m": [
+        0.06,
+        -0.047
+      ],
+      "label_size_m": [
+        0.095,
+        0.082
+      ],
+      "placement_source": "Photo-estimated on calibrated top plane",
+      "recess_source": "Photo-observed rounded stamping; 1 mm depth, corner radius and boundary inferred"
+    },
+    "front_surround": {
+      "black_edge_m": 0.0012,
+      "sheet_thickness_m": 0.0012,
+      "door_clearance_m": 0.001,
+      "reference": "39f3dc8e4a980bd2035bae9c197b210a.jpg",
+      "source": "User confirms white exposed front and thin black outer rim; 1.2 mm sheet/rim and 1 mm clearance are photo-based assumptions, not measurements"
+    }
+  },
+  "materials": {
+    "enamel_black": {
+      "color": [
+        0.025,
+        0.028,
+        0.032
+      ],
+      "roughness": 0.32,
+      "metallic": 0.15
+    },
+    "front_gloss": {
+      "color": [
+        0.008,
+        0.009,
+        0.01
+      ],
+      "roughness": 0.065,
+      "metallic": 0.0,
+      "ior": 1.5
+    },
+    "plastic_black": {
+      "color": [
+        0.018,
+        0.02,
+        0.021
+      ],
+      "roughness": 0.25,
+      "metallic": 0.0
+    },
+    "enamel_white": {
+      "color": [
+        0.84,
+        0.825,
+        0.79
+      ],
+      "roughness": 0.32,
+      "metallic": 0.0
+    },
+    "rubber": {
+      "color": [
+        0.018,
+        0.019,
+        0.02
+      ],
+      "roughness": 0.9,
+      "metallic": 0.0
+    },
+    "metal_screen": {
+      "color": [
+        0.08,
+        0.085,
+        0.09
+      ],
+      "roughness": 0.28,
+      "metallic": 0.8
+    },
+    "metal_bare": {
+      "color": [
+        0.3,
+        0.31,
+        0.32
+      ],
+      "roughness": 0.35,
+      "metallic": 0.85
+    },
+    "door_glass": {
+      "color": [
+        0.35,
+        0.38,
+        0.4
+      ],
+      "roughness": 0.065,
+      "metallic": 0.0,
+      "ior": 1.5,
+      "glass": true,
+      "glass_color": [
+        0.3,
+        0.34,
+        0.36
+      ],
+      "absorption_depth": 0.002
+    },
+    "tray_glass": {
+      "color": [
+        0.9,
+        0.95,
+        0.94
+      ],
+      "roughness": 0.16,
+      "metallic": 0.0,
+      "ior": 1.5,
+      "glass": true,
+      "glass_color": [
+        0.98,
+        0.99,
+        0.98
+      ],
+      "absorption_depth": 0.04,
+      "thin_walled": true
+    },
+    "control": {
+      "color": [
+        1,
+        1,
+        1
+      ],
+      "roughness": 0.1,
+      "metallic": 0.0,
+      "texture": "control.png"
+    },
+    "logo": {
+      "color": [
+        1,
+        1,
+        1
+      ],
+      "roughness": 0.18,
+      "metallic": 0.0,
+      "texture": "logo.png",
+      "alpha": true
+    },
+    "lamp": {
+      "color": [
+        1,
+        0.8,
+        0.48
+      ],
+      "roughness": 0.5,
+      "metallic": 0.0,
+      "emission": [
+        2.0,
+        1.05,
+        0.35
+      ]
+    },
+    "top_coating": {
+      "color": [
+        1,
+        1,
+        1
+      ],
+      "roughness": 0.48,
+      "metallic": 0.12,
+      "texture": "top-wear.png"
+    },
+    "top_label": {
+      "color": [
+        1,
+        1,
+        1
+      ],
+      "roughness": 0.7,
+      "metallic": 0.0,
+      "texture": "top-label.png"
+    }
+  },
+  "parts": {
+    "generated_outer_shell": {
+      "link": "body",
+      "material": "enamel_black",
+      "vertices": 141,
+      "faces": 47
+    },
+    "body_left": {
+      "link": "body",
+      "material": "enamel_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "body_top": {
+      "link": "body",
+      "material": "enamel_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "top_stamped_coating": {
+      "link": "body",
+      "material": "top_coating",
+      "vertices": 822,
+      "faces": 274
+    },
+    "top_energy_instruction_label": {
+      "link": "body",
+      "material": "top_label",
+      "vertices": 6,
+      "faces": 2
+    },
+    "body_bottom": {
+      "link": "body",
+      "material": "enamel_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "body_back": {
+      "link": "body",
+      "material": "enamel_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "control_housing": {
+      "link": "body",
+      "material": "enamel_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "cavity_floor": {
+      "link": "body",
+      "material": "enamel_white",
+      "vertices": 36,
+      "faces": 12
+    },
+    "cavity_ceiling": {
+      "link": "body",
+      "material": "enamel_white",
+      "vertices": 36,
+      "faces": 12
+    },
+    "cavity_left": {
+      "link": "body",
+      "material": "enamel_white",
+      "vertices": 36,
+      "faces": 12
+    },
+    "cavity_right": {
+      "link": "body",
+      "material": "enamel_white",
+      "vertices": 36,
+      "faces": 12
+    },
+    "cavity_back": {
+      "link": "body",
+      "material": "enamel_white",
+      "vertices": 36,
+      "faces": 12
+    },
+    "front_top": {
+      "link": "body",
+      "material": "enamel_white",
+      "vertices": 36,
+      "faces": 12
+    },
+    "front_bottom": {
+      "link": "body",
+      "material": "enamel_white",
+      "vertices": 36,
+      "faces": 12
+    },
+    "front_left": {
+      "link": "body",
+      "material": "enamel_white",
+      "vertices": 36,
+      "faces": 12
+    },
+    "front_right": {
+      "link": "body",
+      "material": "enamel_white",
+      "vertices": 36,
+      "faces": 12
+    },
+    "interlock_socket_0": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "interlock_socket_1": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "turntable_spindle": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 1152,
+      "faces": 384
+    },
+    "turntable_roller_ring": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 2304,
+      "faces": 768
+    },
+    "turntable_roller_0": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 1152,
+      "faces": 384
+    },
+    "turntable_roller_1": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 1152,
+      "faces": 384
+    },
+    "turntable_roller_2": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 1152,
+      "faces": 384
+    },
+    "glass_turntable": {
+      "link": "turntable",
+      "material": "tray_glass",
+      "vertices": 1536,
+      "faces": 512
+    },
+    "glass_turntable_rim": {
+      "link": "turntable",
+      "material": "tray_glass",
+      "vertices": 3072,
+      "faces": 1024
+    },
+    "tray_bead_0": {
+      "link": "turntable",
+      "material": "tray_glass",
+      "vertices": 2304,
+      "faces": 768
+    },
+    "tray_bead_1": {
+      "link": "turntable",
+      "material": "tray_glass",
+      "vertices": 2304,
+      "faces": 768
+    },
+    "door_frame_top": {
+      "link": "door",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "door_gloss_top": {
+      "link": "door",
+      "material": "front_gloss",
+      "vertices": 6,
+      "faces": 2
+    },
+    "door_frame_bottom": {
+      "link": "door",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "door_gloss_bottom": {
+      "link": "door",
+      "material": "front_gloss",
+      "vertices": 6,
+      "faces": 2
+    },
+    "door_frame_left": {
+      "link": "door",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "door_gloss_left": {
+      "link": "door",
+      "material": "front_gloss",
+      "vertices": 6,
+      "faces": 2
+    },
+    "door_frame_right": {
+      "link": "door",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "door_gloss_right": {
+      "link": "door",
+      "material": "front_gloss",
+      "vertices": 6,
+      "faces": 2
+    },
+    "door_window_glass": {
+      "link": "door",
+      "material": "door_glass",
+      "vertices": 36,
+      "faces": 12
+    },
+    "door_perforated_metal_screen": {
+      "link": "door",
+      "material": "metal_screen",
+      "vertices": 507072,
+      "faces": 169024
+    },
+    "window_seal_bottom": {
+      "link": "door",
+      "material": "plastic_black",
+      "vertices": 6,
+      "faces": 2
+    },
+    "window_seal_top": {
+      "link": "door",
+      "material": "plastic_black",
+      "vertices": 6,
+      "faces": 2
+    },
+    "window_seal_left": {
+      "link": "door",
+      "material": "plastic_black",
+      "vertices": 6,
+      "faces": 2
+    },
+    "window_seal_right": {
+      "link": "door",
+      "material": "plastic_black",
+      "vertices": 6,
+      "faces": 2
+    },
+    "midea_logo": {
+      "link": "door",
+      "material": "logo",
+      "vertices": 6,
+      "faces": 2
+    },
+    "door_latch_0": {
+      "link": "door",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "door_latch_1": {
+      "link": "door",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "door_hinge_0": {
+      "link": "door",
+      "material": "metal_bare",
+      "vertices": 36,
+      "faces": 12
+    },
+    "door_hinge_1": {
+      "link": "door",
+      "material": "metal_bare",
+      "vertices": 36,
+      "faces": 12
+    },
+    "control_panel": {
+      "link": "body",
+      "material": "control",
+      "vertices": 6,
+      "faces": 2
+    },
+    "door_release_button": {
+      "link": "button",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_0_0": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_0_1": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_0_2": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_1_0": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_1_1": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_1_2": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_2_0": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_2_1": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_2_2": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_3_0": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_3_1": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_3_2": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_4_0": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_4_1": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_4_2": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_5_0": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_5_1": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_5_2": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_6_0": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_6_1": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "side_vent_6_2": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "foot_left_front": {
+      "link": "body",
+      "material": "rubber",
+      "vertices": 288,
+      "faces": 96
+    },
+    "foot_left_rear": {
+      "link": "body",
+      "material": "rubber",
+      "vertices": 288,
+      "faces": 96
+    },
+    "foot_right_front": {
+      "link": "body",
+      "material": "rubber",
+      "vertices": 288,
+      "faces": 96
+    },
+    "foot_right_rear": {
+      "link": "body",
+      "material": "rubber",
+      "vertices": 288,
+      "faces": 96
+    },
+    "ceiling_vent_0": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "ceiling_vent_1": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "ceiling_vent_2": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "ceiling_vent_3": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "ceiling_vent_4": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "ceiling_vent_5": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "ceiling_vent_6": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "ceiling_vent_7": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "ceiling_vent_8": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "ceiling_vent_9": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "ceiling_vent_10": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "ceiling_vent_11": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "ceiling_vent_12": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "ceiling_vent_13": {
+      "link": "body",
+      "material": "plastic_black",
+      "vertices": 36,
+      "faces": 12
+    },
+    "waveguide_cover": {
+      "link": "body",
+      "material": "enamel_white",
+      "vertices": 36,
+      "faces": 12
+    },
+    "cavity_light": {
+      "link": "body",
+      "material": "lamp",
+      "vertices": 36,
+      "faces": 12
+    }
+  },
+  "door_slab": {
+    "width_m": 0.352,
+    "thickness_m": 0.03,
+    "front_y_m": -0.14309999999999998,
+    "rear_y_m": -0.11309999999999998,
+    "bounds_x_m": [
+      -0.213,
+      0.13899999999999998
+    ],
+    "source": "User measured; protruding latch hooks excluded"
+  },
+  "front_surround": {
+    "front_y_m": -0.11209999999999998,
+    "back_y_m": -0.11089999999999997,
+    "bounds_x_m": [
+      -0.2138,
+      0.13929999999999998
+    ],
+    "bounds_z_m": [
+      0.0132,
+      0.25880000000000003
+    ],
+    "black_edge_m": 0.0012,
+    "sheet_thickness_m": 0.0012,
+    "door_clearance_m": 0.001,
+    "reference": "39f3dc8e4a980bd2035bae9c197b210a.jpg",
+    "source": "User confirms white exposed front and thin black outer rim; 1.2 mm sheet/rim and 1 mm clearance are photo-based assumptions, not measurements"
+  },
+  "hinge": {
+    "name": "door_hinge",
+    "origin_m": [
+      -0.213,
+      -0.1265,
+      0.012
+    ],
+    "axis": [
+      0,
+      0,
+      -1
+    ],
+    "range_deg": [
+      0,
+      110
+    ]
+  },
+  "turntable": {
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "origin_m": [
+      -0.03300000000000001,
+      -0.002699999999999994,
+      0.056999999999999995
+    ],
+    "radius_m": 0.09846199999999998
+  },
+  "window": {
+    "x_m": [
+      -0.189064,
+      0.10379999999999998
+    ],
+    "z_m": [
+      0.055616000000000006,
+      0.21718400000000002
+    ],
+    "y_m": -0.1415,
+    "mesh_holes": 10564,
+    "pitch_m": 0.0021,
+    "hole_radius_m": 0.00064
+  },
+  "source": {
+    "generation_run": "microwave-sam3d-20261130-01",
+    "glb_sha256": "c528da50a422b899394025997b9c4cda8336ecf40dbd7bb84661461bce307a74",
+    "report_sha256": "a4fcdcc1621ecf0c580b38f165a33066a1b2fae244a441bb922eb72ad427c44c",
+    "original_faces": 739032,
+    "retained_shell_faces": 47,
+    "axis_row_transform": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ]
+  },
+  "texture_processing": {
+    "details": {
+      "label_photo": "细节/e159c856276d0d725ec45d2889fdfc38.jpg",
+      "label_quad": [
+        [
+          214,
+          108
+        ],
+        [
+          887,
+          125
+        ],
+        [
+          925,
+          636
+        ],
+        [
+          164,
+          630
+        ]
+      ],
+      "top_photo": "细节/7c58f259e6a0240abc333cb5b90c451d.jpg",
+      "wear": "positive local contrast only; label region and broad reflections excluded"
+    },
+    "control": "manually rectified control-panel photo; local contrast and hue masks remove broad reflections",
+    "control_quad_1024x768": [
+      [
+        830,
+        210
+      ],
+      [
+        1017,
+        212
+      ],
+      [
+        927,
+        704
+      ],
+      [
+        766,
+        701
+      ]
+    ],
+    "logo_crop_1024x768": [
+      89,
+      617,
+      178,
+      653
+    ],
+    "all_other_materials": "authored PBR; optical coefficients are assumptions, not measured",
+    "removed": "photographer, room reflection and lit-cavity photograph from glass"
+  },
+  "physics": "NOT_IDENTIFIED; visual joints only; URDF effort/velocity are assumed operational values",
+  "assumptions": [
+    "Exterior dimensions from user; internal dimensions and wall thickness inferred from photos",
+    "Cavity, wall thickness, hidden rear and latch geometry are photo-constrained authored geometry",
+    "Door travel 0-110 degrees assumed",
+    "Optical roughness, IOR, absorption and emitter intensity assumed",
+    "No microwave electromagnetic/thermal model"
+  ],
+  "files": {
+    "microwave.urdf": {
+      "sha256": "d56d219ef8f52292ffaad855fbf37d174ff48bb7ba80d92f39ea1c91bd55be2f",
+      "bytes": 10191
+    },
+    "microwave-open.glb": {
+      "sha256": "9d52d655c63531685d089e77fb173ee832c33469f2ebf980045a11d377e1369c",
+      "bytes": 14052276
+    },
+    "microwave-closed.glb": {
+      "sha256": "8b991cb3c92e2384babc7b7fc01a643df8ccbe03894013750522b38a3e2ef15c",
+      "bytes": 14052196
+    },
+    "mesh/foot_right_rear.glb": {
+      "sha256": "2fe4a164240a58e4838470bf444411eeb7860e492d51d30bb1cbc02514387c52",
+      "bytes": 8132
+    },
+    "mesh/door_gloss_right.mtl": {
+      "sha256": "6731389633542ca8a6ae82a2f45225877a33e9fd34b89fbfd649a19a0e36058f",
+      "bytes": 177
+    },
+    "mesh/front_left.glb": {
+      "sha256": "1b4ce54629009e5c8daf38f36fd1ca00cee810a28977af4f7663642219dfc1a0",
+      "bytes": 2108
+    },
+    "mesh/ceiling_vent_3.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/side_vent_6_1.glb": {
+      "sha256": "334443bb761bbe66b8228c09aef247ba34c7d62255cddc0d37addbd4b12239f2",
+      "bytes": 2080
+    },
+    "mesh/side_vent_5_1.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/door_hinge_1.obj": {
+      "sha256": "7b7c6b6edb7435e8648737df26cebf3eaea72fd76a8144593f0eefc02e91fe55",
+      "bytes": 2497
+    },
+    "mesh/door_hinge_0.obj": {
+      "sha256": "14feadd8c6f1bf9c6086aa64108e7be5fcaeff70f93f6d16781e4af483af7562",
+      "bytes": 2497
+    },
+    "mesh/door_gloss_left.glb": {
+      "sha256": "7e0bbd2665bc00f18fa25a10d94fe7ed01f9d22da588f9f2603bca0058d37a70",
+      "bytes": 1296
+    },
+    "mesh/front_left.obj": {
+      "sha256": "e65e1c7c336216932bb56526fb55e34336929eb453d753ee9819c8652b277f85",
+      "bytes": 2533
+    },
+    "mesh/cavity_back.glb": {
+      "sha256": "f856ca29166f50ecce9ff58371f4f05201eb1729ed46d7b3907901f0869e26d5",
+      "bytes": 2076
+    },
+    "mesh/turntable_roller_ring.glb": {
+      "sha256": "cebcd45a8d7e5b89cb888e8e6b12ec61eb616efe3c3f850b83ee5feb780848d6",
+      "bytes": 56592
+    },
+    "mesh/door_frame_right.obj": {
+      "sha256": "d60c42246255e595e6a480aafd2a8155609a920a8e764b28164e60a19e609461",
+      "bytes": 2486
+    },
+    "mesh/ceiling_vent_2.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/side_vent_5_2.glb": {
+      "sha256": "a42de67796463225ff9a35d8c5b7206ab961c12ac57a49648f0395a64235a065",
+      "bytes": 2076
+    },
+    "mesh/front_bottom.obj": {
+      "sha256": "4ea409773a6db0f5149f45bf26186a92dd920e55749dc88e22be7ade4c21bfc7",
+      "bytes": 2517
+    },
+    "mesh/turntable_spindle.glb": {
+      "sha256": "dffed0db3f601ca2edd764469d973c052d7f045025897c35cbf96cd8ca4e87b6",
+      "bytes": 28908
+    },
+    "mesh/side_vent_1_2.glb": {
+      "sha256": "e46a3f277f5f809b31a78ccca2b268d6edd299688a7509d9ea04ddfdbb4bb194",
+      "bytes": 2080
+    },
+    "mesh/cavity_light.obj": {
+      "sha256": "4ba1ffcd71cd84025a204f59c473d7b90be87e1adb99cdce379a07654583645f",
+      "bytes": 2491
+    },
+    "mesh/top_stamped_coating.mtl": {
+      "sha256": "2a955c6e8f6b43a8319a39d861f36a6679597b9c536dd07be1725d27c90c31e3",
+      "bytes": 200
+    },
+    "mesh/door_gloss_bottom.mtl": {
+      "sha256": "6731389633542ca8a6ae82a2f45225877a33e9fd34b89fbfd649a19a0e36058f",
+      "bytes": 177
+    },
+    "mesh/foot_right_front.mtl": {
+      "sha256": "cc229e4e5b5e6024cbcbdd24b5a2d68ee4f6459a299f5159b7a26531914d89e8",
+      "bytes": 172
+    },
+    "mesh/door_release_button.glb": {
+      "sha256": "5b2dd98dcc902ee50be0754e566df1a47b1602fdd2601a44d637eca5bcc104b2",
+      "bytes": 2092
+    },
+    "mesh/control_housing.mtl": {
+      "sha256": "11ee21c13d094729fc1715096b0f9a3cf9f3638bae4b822c94a12ea478ec2921",
+      "bytes": 178
+    },
+    "mesh/side_vent_4_2.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/side_vent_3_1.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/body_top.mtl": {
+      "sha256": "11ee21c13d094729fc1715096b0f9a3cf9f3638bae4b822c94a12ea478ec2921",
+      "bytes": 178
+    },
+    "mesh/cavity_light.mtl": {
+      "sha256": "dd301c60672a5459cfaa969c6394369938a19f22e54eacd6fae6bd2a6aeef6de",
+      "bytes": 170
+    },
+    "mesh/top_energy_instruction_label.mtl": {
+      "sha256": "7d6f6f43b905c9567bd874273b4bbca9dbc18586579699ddba2df296fcc7b38c",
+      "bytes": 196
+    },
+    "mesh/door_frame_top.glb": {
+      "sha256": "16838916ddaaee319ecc3fff5867cc4ed99f4b49be5aed28dae2f8112a72ed05",
+      "bytes": 2076
+    },
+    "mesh/body_bottom.glb": {
+      "sha256": "e9a9bad943997b3e4b74c29db474fd9ef5abf0c4f394de1d669e6ec3dc00edd0",
+      "bytes": 2116
+    },
+    "mesh/ceiling_vent_6.glb": {
+      "sha256": "645ebbfa7d8ea49d60911ca40c8a0f3e8b5579bed6d53472467ee320e80d36a3",
+      "bytes": 2080
+    },
+    "mesh/side_vent_6_1.obj": {
+      "sha256": "dd4182f9540c33cf3d80be5651a8e059817579cbf3bc3127763cff31cac86deb",
+      "bytes": 2465
+    },
+    "mesh/top_energy_instruction_label.obj": {
+      "sha256": "e82627f7552022dfb639228086ac3ec5462613f5b5cadb422893278c2ea7c7b5",
+      "bytes": 488
+    },
+    "mesh/cavity_left.mtl": {
+      "sha256": "8cd586a4e36929b763c694939f8fdf1b88ff2061a2f4eb2fdf89349d377a8975",
+      "bytes": 178
+    },
+    "mesh/top_stamped_coating.obj": {
+      "sha256": "38e08e77b77cf0a333f44ddf8cf0b18a1fb69dba77d9e722d37559d5e0371617",
+      "bytes": 57137
+    },
+    "mesh/ceiling_vent_12.glb": {
+      "sha256": "90ef7a273f9515c311422234b41b56815bc89827b0831d06d543372259512a36",
+      "bytes": 2080
+    },
+    "mesh/top_energy_instruction_label.glb": {
+      "sha256": "66f39af20b4b50613db8977e94c512c1bbed9c9a4e9673be82872f2b803ca580",
+      "bytes": 1057384
+    },
+    "mesh/cavity_left.obj": {
+      "sha256": "6304885545fc9ec0bee992842ee3e1f7050823cb893846aaf04e051d028509f8",
+      "bytes": 2516
+    },
+    "mesh/door_window_glass.obj": {
+      "sha256": "78872b2981f66e6b3a46a2569efc3ee8cb089c4b3554646ca255bbfbed62e8e6",
+      "bytes": 2502
+    },
+    "mesh/cavity_back.obj": {
+      "sha256": "917726844b98a8f9111027f505cf2370d639f2db676a63bc5a17c6438d685e1c",
+      "bytes": 2480
+    },
+    "mesh/front_right.glb": {
+      "sha256": "9576c7a29dfa037a47241bf48526a13ac51dbabff0820a1ad6dc6d6d662ce37f",
+      "bytes": 2108
+    },
+    "mesh/door_frame_bottom.glb": {
+      "sha256": "4bd206ec699ff5aa4acb54a6fff8ddede98e72b8a782057ecfa0b3626d09cc17",
+      "bytes": 2080
+    },
+    "mesh/door_frame_right.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/tray_bead_0.obj": {
+      "sha256": "8c689d701f94445cd0a9ae47c45a41bceee892db9e797e74bac764cd2a4b46d1",
+      "bytes": 162960
+    },
+    "mesh/side_vent_5_1.obj": {
+      "sha256": "0515a9b33a5dcd8c0da7dee3baf0f2508a019f9675e59f664ad98b1838803302",
+      "bytes": 2465
+    },
+    "mesh/door_frame_top.obj": {
+      "sha256": "53ba7b18be90edd5310bd4f9799408761d94c705178452424fb3df82c2a04d94",
+      "bytes": 2484
+    },
+    "mesh/window_seal_right.obj": {
+      "sha256": "767e46c24fe911473b6a54dc51b50861ea3cf8051a29f507d4a5e455219175b8",
+      "bytes": 481
+    },
+    "mesh/ceiling_vent_1.glb": {
+      "sha256": "b4f8a8e962bf1f9e5dde42ccfea4262469c52b3252680af70902acfe11d449b5",
+      "bytes": 2080
+    },
+    "mesh/window_seal_top.glb": {
+      "sha256": "d010a68ad5ee96f1b56a5570866ef946cf34d4d08a91a9bfb4c5a56a202eeb6d",
+      "bytes": 1308
+    },
+    "mesh/turntable_spindle.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/front_top.obj": {
+      "sha256": "abb02836ac4fe6c29dd006d9263d57ac1955e3c28816c3358aa2af63873aae31",
+      "bytes": 2514
+    },
+    "mesh/side_vent_1_0.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/window_seal_left.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/ceiling_vent_8.obj": {
+      "sha256": "5c8a38f2f9c5810b452f33b528228d7741a89413d80dd8212c862bd7ac2e5499",
+      "bytes": 2502
+    },
+    "mesh/cavity_light.glb": {
+      "sha256": "df4acb16eed89ca406baeb934b16fef6bfcba6a524cf48e4f14d95ef51f12409",
+      "bytes": 2040
+    },
+    "mesh/ceiling_vent_3.glb": {
+      "sha256": "611e1eb5f545b6d9ff083d6bb9acfc3345d448a62aceff1e590be5efaf725c40",
+      "bytes": 2080
+    },
+    "mesh/ceiling_vent_6.obj": {
+      "sha256": "b6f41010f7db2057b8bf339630d8c73bf74c97df72772334554d7480cb324ed4",
+      "bytes": 2502
+    },
+    "mesh/generated_outer_shell.mtl": {
+      "sha256": "11ee21c13d094729fc1715096b0f9a3cf9f3638bae4b822c94a12ea478ec2921",
+      "bytes": 178
+    },
+    "mesh/front_bottom.glb": {
+      "sha256": "ada94904f87ae6c7feee505f62eb0396f97af011f5887d57d3053094b15539b8",
+      "bytes": 2124
+    },
+    "mesh/side_vent_0_1.obj": {
+      "sha256": "2eb05f343d6db094eda794af9e9774a26a342dc9780e079ae55f1db46aef548b",
+      "bytes": 2501
+    },
+    "mesh/door_frame_right.glb": {
+      "sha256": "6be478aaceeb4297c4d75c254ce5353f52c4f80245ecdd743df0850a62ec928c",
+      "bytes": 2108
+    },
+    "mesh/front_bottom.mtl": {
+      "sha256": "8cd586a4e36929b763c694939f8fdf1b88ff2061a2f4eb2fdf89349d377a8975",
+      "bytes": 178
+    },
+    "mesh/door_gloss_bottom.obj": {
+      "sha256": "eec9f2046c989f49e29d88b716ee64ce0844d83d833fb8e4ae5cf94978ce8fc2",
+      "bytes": 479
+    },
+    "mesh/side_vent_1_1.obj": {
+      "sha256": "0519eeb93b5c8fbd354d0aab02a55ae9633a01d90ca68cc39362bbfdedd62ee3",
+      "bytes": 2501
+    },
+    "mesh/side_vent_2_1.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/ceiling_vent_4.obj": {
+      "sha256": "dc4affbb197419e0ffaa8989aa6d49aa5bc8c8fde56957535807293147c88c1d",
+      "bytes": 2502
+    },
+    "mesh/front_top.mtl": {
+      "sha256": "8cd586a4e36929b763c694939f8fdf1b88ff2061a2f4eb2fdf89349d377a8975",
+      "bytes": 178
+    },
+    "mesh/midea_logo.mtl": {
+      "sha256": "b4f3fd5225b4b216d6bb1c047528fd261189a2e625b3bd660102da35f921f25d",
+      "bytes": 186
+    },
+    "mesh/side_vent_1_2.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/interlock_socket_0.glb": {
+      "sha256": "321aa95efd8152a6a5d0eb2e705fd975e9988abb3dd280ba9fe04ddcd2ee43dc",
+      "bytes": 2080
+    },
+    "mesh/side_vent_4_1.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/door_window_glass.mtl": {
+      "sha256": "d64c5af53027a89e00746309512f5e59ac3e6d84420b2f64c99b7726a4b4a272",
+      "bytes": 176
+    },
+    "mesh/side_vent_2_0.obj": {
+      "sha256": "c29349915a496d2492e74ddcf6a8d92adbf07b3ae7e849ddce099ee45fdd7c83",
+      "bytes": 2501
+    },
+    "mesh/door_hinge_1.glb": {
+      "sha256": "47ebf7ddfca265bc68b74f45d8196671e511ee622561999a78c26ffd7c79b802",
+      "bytes": 2084
+    },
+    "mesh/side_vent_5_0.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/tray_bead_1.glb": {
+      "sha256": "79a55a68452bf9d913429269fbcc40c41ed1acb7361d044bdbc3f43b64b02eea",
+      "bytes": 56592
+    },
+    "mesh/side_vent_2_2.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/body_bottom.obj": {
+      "sha256": "5690fafee37a8ce3ddcf86458bfeee2f733b2a35ba678d3930a49f54388d84e0",
+      "bytes": 2498
+    },
+    "mesh/ceiling_vent_5.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/ceiling_vent_12.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/side_vent_0_2.glb": {
+      "sha256": "d16ca217a9ba8f1d2fc8668b73fde7073c9fbb16de62991317930427929f348b",
+      "bytes": 2080
+    },
+    "mesh/tray_bead_0.mtl": {
+      "sha256": "e1eb75d70cc72041a3e4caa363c757fd928965283b6067aeb8ab6ff09c1d06fd",
+      "bytes": 176
+    },
+    "mesh/ceiling_vent_6.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/control_panel.glb": {
+      "sha256": "86fe139b9592468dbf4ea106ec8b389523d3135260207c94a633d28d5bdb33e3",
+      "bytes": 144224
+    },
+    "mesh/side_vent_4_0.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/door_latch_1.glb": {
+      "sha256": "0a4108f4f461012c7e2f19dad692c3c7e9f9db242a08c37eb4d594d8675f49d0",
+      "bytes": 2080
+    },
+    "mesh/window_seal_bottom.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/door_release_button.obj": {
+      "sha256": "33008bf780cc66516b7102d93944f47b13280df00518a1d2955877af544b378a",
+      "bytes": 2507
+    },
+    "mesh/side_vent_3_1.obj": {
+      "sha256": "3fdb14258bf339d45c4b21c8f9de8fb5b98b8d20416dd81d480d9203eb72bbf0",
+      "bytes": 2483
+    },
+    "mesh/window_seal_left.glb": {
+      "sha256": "15f0a61c6c0053a1a1db1141f1949a806b2a083bd9048ccf3c023cec6c818a96",
+      "bytes": 1312
+    },
+    "mesh/window_seal_bottom.glb": {
+      "sha256": "290fd338c02495e76c74b4922bd894ce83f32c0d17d29c8dded1fbcd49b337c4",
+      "bytes": 1312
+    },
+    "mesh/ceiling_vent_10.glb": {
+      "sha256": "aae0af12395e7f1e4306633852f122470f1e3fe5257ab66012d7e1203799a650",
+      "bytes": 2084
+    },
+    "mesh/interlock_socket_0.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/body_left.mtl": {
+      "sha256": "11ee21c13d094729fc1715096b0f9a3cf9f3638bae4b822c94a12ea478ec2921",
+      "bytes": 178
+    },
+    "mesh/side_vent_0_2.obj": {
+      "sha256": "5e8fd5b96411111410a8952f4a331ef2d6e50ad91e6c9b1fa37cb86761ec43d8",
+      "bytes": 2501
+    },
+    "mesh/side_vent_2_1.glb": {
+      "sha256": "f1a0fa1702672a6db653b5e424b09f5d5083ce0326faced952e3d7a1ad782d0c",
+      "bytes": 2084
+    },
+    "mesh/midea_logo.obj": {
+      "sha256": "7bdbe6e0be34a04ed10217bb579e8f4e85dadc5e858cd3a6ac7d7ee58fd41124",
+      "bytes": 465
+    },
+    "mesh/door_latch_0.glb": {
+      "sha256": "5721e2d51b9155573a51c89210943cd5c0254832c5e8c96972d25c614b3f9093",
+      "bytes": 2080
+    },
+    "mesh/door_gloss_right.glb": {
+      "sha256": "5318d540d182bf233259461027a069e90848f4e87b83a1ebf3b60d2d492b9342",
+      "bytes": 1312
+    },
+    "mesh/generated_outer_shell.glb": {
+      "sha256": "c3c995c3fb649027121117be7fa7c6019dcbaefbe336cc9b9ccf8f98f7e32635",
+      "bytes": 4568
+    },
+    "mesh/door_gloss_top.glb": {
+      "sha256": "7bb31d813a25ffd489438ac729baa909abd3bd28d1b98f81369b9b458e03bb42",
+      "bytes": 1296
+    },
+    "mesh/cavity_floor.obj": {
+      "sha256": "0a35e8b95e00493cbae988022e3f27818a733fe89d42a7763dabebec7f76f15e",
+      "bytes": 2499
+    },
+    "mesh/side_vent_3_2.obj": {
+      "sha256": "169af373d3f3f60c582e8a6cb9a46086124bf9e10f1abfac91dce315964e063b",
+      "bytes": 2483
+    },
+    "mesh/side_vent_5_1.glb": {
+      "sha256": "fb407b85a968f1aea1077183847bd878e608fd5971ccec061f018af820b67fe9",
+      "bytes": 2080
+    },
+    "mesh/turntable_roller_1.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/ceiling_vent_2.glb": {
+      "sha256": "07caa86c93ee58ecbe76bbb225c018c4b4e20cf5491c8bbc9fbf217a9aa6f352",
+      "bytes": 2080
+    },
+    "mesh/side_vent_6_2.glb": {
+      "sha256": "398b0868cfcc2eb0734d020fb6e79694a644f6057b2bb0f4bc713ea8078bfd55",
+      "bytes": 2076
+    },
+    "mesh/door_release_button.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/door_frame_bottom.obj": {
+      "sha256": "bbd9b583c8c564f79df5be7404c2b346ac65dd735a188aa08129009f5777f5bd",
+      "bytes": 2487
+    },
+    "mesh/door_gloss_right.obj": {
+      "sha256": "72fc122044961f8dd77fca7fb3904a5da040159767abc952e0221e8602fdfb9e",
+      "bytes": 478
+    },
+    "mesh/foot_left_front.mtl": {
+      "sha256": "cc229e4e5b5e6024cbcbdd24b5a2d68ee4f6459a299f5159b7a26531914d89e8",
+      "bytes": 172
+    },
+    "mesh/side_vent_3_1.glb": {
+      "sha256": "d680b06fc2b956a9ffab33b3af6d8be4e650b2dccd4990620c248b899b8fadb2",
+      "bytes": 2084
+    },
+    "mesh/turntable_roller_0.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/side_vent_1_1.glb": {
+      "sha256": "09bf69d3f5680226cf3a46fe0f46debbcd8d6a3e63eb1f05192c0c0e3d05199a",
+      "bytes": 2084
+    },
+    "mesh/front_left.mtl": {
+      "sha256": "8cd586a4e36929b763c694939f8fdf1b88ff2061a2f4eb2fdf89349d377a8975",
+      "bytes": 178
+    },
+    "mesh/ceiling_vent_7.glb": {
+      "sha256": "05367207f3301b9003f7daf4f1cfeae7c19db0b75aa6cba2e303ff308ed6f6ea",
+      "bytes": 2084
+    },
+    "mesh/front_right.obj": {
+      "sha256": "84f81f95e19e7d0d52d72e05f9d373c47d144db3e90b8cb9b445eb3c36fc6267",
+      "bytes": 2498
+    },
+    "mesh/ceiling_vent_0.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/top_label.png": {
+      "sha256": "bdd03fb648ba855df71120e7ec7920fb79991a5a4c765f3ac8e94054bfaa49a0",
+      "bytes": 1055955
+    },
+    "mesh/side_vent_0_0.obj": {
+      "sha256": "158d274e2875a81029dfeb8eb34741ccff378d48df6a21b8f84a1b45c2a02edb",
+      "bytes": 2501
+    },
+    "mesh/ceiling_vent_13.glb": {
+      "sha256": "19a3c572e851f5216f212405394871fe0b28225099212a7afbff325a0b63fba6",
+      "bytes": 2080
+    },
+    "mesh/door_window_glass.glb": {
+      "sha256": "42706e8dcb29933d8f7324b687e913c49610920d523483aa2732baf27aec0c14",
+      "bytes": 2080
+    },
+    "mesh/interlock_socket_0.obj": {
+      "sha256": "c89725d03837c9fe599bba909c34f8f6b8977cbef635e72afaa3a2526a7447a5",
+      "bytes": 2506
+    },
+    "mesh/side_vent_4_1.obj": {
+      "sha256": "5d651ca39eaea0eebc437a64dc8c0c0787dc366654dfaaa32c46179a67fde009",
+      "bytes": 2465
+    },
+    "mesh/foot_right_front.glb": {
+      "sha256": "843b3f843611834d538841a5dc6b548b477a126ad1e2133a82af88ffdb9a36fb",
+      "bytes": 8136
+    },
+    "mesh/window_seal_top.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/side_vent_5_0.obj": {
+      "sha256": "b2adb87b4e1f01aabe8d189233c10ec15b57144cbac62cdd783ab5e42f560dc2",
+      "bytes": 2465
+    },
+    "mesh/interlock_socket_1.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/ceiling_vent_9.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/ceiling_vent_5.obj": {
+      "sha256": "689677b5bbb7f9cb653e0b460ef46534b28ab65cab466964692f92074e9f124c",
+      "bytes": 2502
+    },
+    "mesh/cavity_back.mtl": {
+      "sha256": "8cd586a4e36929b763c694939f8fdf1b88ff2061a2f4eb2fdf89349d377a8975",
+      "bytes": 178
+    },
+    "mesh/side_vent_1_0.glb": {
+      "sha256": "b5de43182c808be66fe4c098f060ce54c49d46131e462046a1fbd4fe4af4d2e6",
+      "bytes": 2080
+    },
+    "mesh/window_seal_top.obj": {
+      "sha256": "223e2093504f44bc7211f8888301e87539fdae849b94a44f6e903da63f7ccbd2",
+      "bytes": 479
+    },
+    "mesh/midea_logo.glb": {
+      "sha256": "b0a59e3bf69ea65308e21c80905143c9cde2140aefe59f698a73d91976d298c1",
+      "bytes": 2716
+    },
+    "mesh/door_frame_left.glb": {
+      "sha256": "6d18b2b753b7c7416e81ca9158ce3651039e9a2bd278b8f409a57394cb84fbde",
+      "bytes": 2112
+    },
+    "mesh/glass_turntable_rim.glb": {
+      "sha256": "837495800b2404501d6e762a5e6cdaafe07d87ab27d83fdb698d299d5a65e3a0",
+      "bytes": 75024
+    },
+    "mesh/side_vent_4_0.glb": {
+      "sha256": "49ab7c1d42c5c4e2a14aed578e6ee8170f9ef507a90ea3a6787bd29c9a8ae9c5",
+      "bytes": 2080
+    },
+    "mesh/side_vent_4_0.obj": {
+      "sha256": "4a06cfe389798e80946f37518bd73e1304bfb8973383fc2ebeb5475930bc2712",
+      "bytes": 2465
+    },
+    "mesh/front_top.glb": {
+      "sha256": "75e5a98e2a9cf3c475cf44ecc144d65ff98145458341b875f5a05540e6db08f4",
+      "bytes": 2120
+    },
+    "mesh/side_vent_2_1.obj": {
+      "sha256": "36380bbb321d7c65d366485463a745e5c96587612cb20fde1e86dc6a7862a0d7",
+      "bytes": 2501
+    },
+    "mesh/top_coating.png": {
+      "sha256": "4faff58d48f651afcda82de08fdcd53c76e77e8dd32c0f2abaa8f63ac075464a",
+      "bytes": 269228
+    },
+    "mesh/ceiling_vent_5.glb": {
+      "sha256": "a2deec5d295ed73b02414c22643453708c14c21859250b2f449b5c98f698e480",
+      "bytes": 2080
+    },
+    "mesh/ceiling_vent_11.glb": {
+      "sha256": "bcb66088682b898717f56ae0d3ded8b1cc878c469ccf2e682a0b676ab5ee6d05",
+      "bytes": 2080
+    },
+    "mesh/turntable_roller_0.glb": {
+      "sha256": "6c7c2d04a7cbd603e040ef9d7743ccdab59194511bfff99105a364cf0244a33a",
+      "bytes": 28900
+    },
+    "mesh/ceiling_vent_13.obj": {
+      "sha256": "55120e489ed6619dab84be1e8d787e0fdbe538bd7202ca65cc5783bcc41152fa",
+      "bytes": 2467
+    },
+    "mesh/door_gloss_bottom.glb": {
+      "sha256": "fad8a26d79b7f497fdcd7b9e71ec862c40c6b7c48bea2c309a52f01cc88daa00",
+      "bytes": 1300
+    },
+    "mesh/top_stamped_coating.glb": {
+      "sha256": "765af1b226b2bbe3835df2aeb07905067c25ecea6b42af4ebad97a401b26407a",
+      "bytes": 290252
+    },
+    "mesh/side_vent_4_1.glb": {
+      "sha256": "ca43a2cf5161f381581dd2d71c7ab838ad6e4175e3196d2a11d85db002221c07",
+      "bytes": 2084
+    },
+    "mesh/ceiling_vent_7.obj": {
+      "sha256": "2af7f87ac4606a6a88ea843fe30253e44204b4d0c3149499ad433b5e952a857f",
+      "bytes": 2502
+    },
+    "mesh/glass_turntable.mtl": {
+      "sha256": "e1eb75d70cc72041a3e4caa363c757fd928965283b6067aeb8ab6ff09c1d06fd",
+      "bytes": 176
+    },
+    "mesh/door_gloss_left.mtl": {
+      "sha256": "6731389633542ca8a6ae82a2f45225877a33e9fd34b89fbfd649a19a0e36058f",
+      "bytes": 177
+    },
+    "mesh/door_gloss_top.mtl": {
+      "sha256": "6731389633542ca8a6ae82a2f45225877a33e9fd34b89fbfd649a19a0e36058f",
+      "bytes": 177
+    },
+    "mesh/side_vent_1_2.obj": {
+      "sha256": "3e7be7cede310e013ad04b3e1b30937616fc299e97ee0fcb2ebf09bc345b0dea",
+      "bytes": 2501
+    },
+    "mesh/ceiling_vent_0.glb": {
+      "sha256": "45f0b8fe60d006a1eab63af4356967ceb6229b57a66a11128294f6bf8a3ade99",
+      "bytes": 2080
+    },
+    "mesh/tray_bead_1.mtl": {
+      "sha256": "e1eb75d70cc72041a3e4caa363c757fd928965283b6067aeb8ab6ff09c1d06fd",
+      "bytes": 176
+    },
+    "mesh/body_back.glb": {
+      "sha256": "a2b455908ce0b769f91e823802b79c6834a43e9f1039833b6f537b4bd6351da8",
+      "bytes": 2100
+    },
+    "mesh/side_vent_6_2.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/waveguide_cover.obj": {
+      "sha256": "8fca61eee3a7c4700f72db3482049ecdc4bdf24a968cf8619556fd86424cef26",
+      "bytes": 2484
+    },
+    "mesh/turntable_roller_1.glb": {
+      "sha256": "3991710c28201566afd2c0bd6f093dc44b2816a8ddf54678c894a19747d66f5d",
+      "bytes": 28904
+    },
+    "mesh/side_vent_6_0.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/side_vent_0_0.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/foot_left_rear.obj": {
+      "sha256": "ba5e2aeb4ca5b4c2d99590398110841fbe856b59d653085db09e0c808e6f8df7",
+      "bytes": 19925
+    },
+    "mesh/turntable_roller_1.obj": {
+      "sha256": "589b33b17f6a31b29f2c26ec4490941866094685c227a9902a53d96f1ef547e8",
+      "bytes": 80434
+    },
+    "mesh/side_vent_6_2.obj": {
+      "sha256": "127f02eeda5d864f069ce0cf047d104a3a5df0ab96a70e850adba7111b9b768c",
+      "bytes": 2465
+    },
+    "mesh/cavity_floor.glb": {
+      "sha256": "b15b03aac7544bbd15711939478febac09c82ccc536b1c5658cdb54e9d869b35",
+      "bytes": 2088
+    },
+    "mesh/ceiling_vent_3.obj": {
+      "sha256": "9baec4b67ad8e9f1ebb6c3923df2c774184def8cd298b2680d6ddd44ad245ea9",
+      "bytes": 2502
+    },
+    "mesh/door_perforated_metal_screen.glb": {
+      "sha256": "1eb80b9b4ef5da3042c82f2ddbc8ffb63ba86a869b72e469097b64e89cc59995",
+      "bytes": 12170948
+    },
+    "mesh/glass_turntable_rim.obj": {
+      "sha256": "aa8a49d37417a7fa051accbb69765b76f21ab854c128f7fd8e1f0d6ea4182f5d",
+      "bytes": 218008
+    },
+    "mesh/side_vent_2_0.glb": {
+      "sha256": "45d1655f2ed845ff9fda02005c085f30e36b4334e50b6c8c4126941ec18e2241",
+      "bytes": 2080
+    },
+    "mesh/side_vent_6_0.glb": {
+      "sha256": "f37be3c3b97c4d08e8871b496867a38d017ed2ab037f0a6bd4b1edb55ee127e9",
+      "bytes": 2076
+    },
+    "mesh/glass_turntable.obj": {
+      "sha256": "1f2d0af73c554c48013c5c402b6de964741e8c943e877eef7fab3fa104f2d265",
+      "bytes": 108450
+    },
+    "mesh/ceiling_vent_1.obj": {
+      "sha256": "45a4b3c13e6c97ad354f6607abf2d6841c3796a6cfc12dd7feadd2929a8cd03e",
+      "bytes": 2502
+    },
+    "mesh/turntable_roller_ring.obj": {
+      "sha256": "ad8f5816887bf9dcce139c28dde7a997938959b74e9903e9cde548cffcd52397",
+      "bytes": 163381
+    },
+    "mesh/logo.png": {
+      "sha256": "a661690a6f57b38da1366d414471a6a1e6709a7a6f1230db351e7dec486c56a8",
+      "bytes": 1278
+    },
+    "mesh/window_seal_right.glb": {
+      "sha256": "40747febbc34c659d9c28d09a580b3503f241b9a9082e662148c0a4dce09abf1",
+      "bytes": 1308
+    },
+    "mesh/ceiling_vent_8.glb": {
+      "sha256": "3211f69a37388ee56a5d1ddf3e293ac0134ce0ca8f385cadc70dcff3ad76acf1",
+      "bytes": 2084
+    },
+    "mesh/control_panel.obj": {
+      "sha256": "fe6f812cbd03095ebc35e7868310869119cd655d78c7349cec16a9a721cece8d",
+      "bytes": 471
+    },
+    "mesh/body_top.obj": {
+      "sha256": "e61cad7e79447fd1462ec6ce8d642267e589c7e599465396595bd1ccb791390c",
+      "bytes": 2495
+    },
+    "mesh/cavity_left.glb": {
+      "sha256": "95ef4c59824c8a1ffe95ba82424ff7a1837eacfde5db3a7f3563bb3dc34d9bcf",
+      "bytes": 2092
+    },
+    "mesh/side_vent_2_2.obj": {
+      "sha256": "b8d445cc2c82ac73f5aa023ad558327ab98051495b3b751e6712400e71cb6732",
+      "bytes": 2501
+    },
+    "mesh/door_latch_0.obj": {
+      "sha256": "f5a4c2d35255d519168f98210b5a1c27ec4e5ee0fa5420e712085bb84c01685b",
+      "bytes": 2464
+    },
+    "mesh/glass_turntable.glb": {
+      "sha256": "0eb7d49e6c0327851819fcfa32186117c540e9f023b72b02992010326f5a305a",
+      "bytes": 38136
+    },
+    "mesh/ceiling_vent_9.obj": {
+      "sha256": "10e5aa130e21460f8ee3fc847d6947752e80b8dab37e28b50fb01cb814ba90d3",
+      "bytes": 2502
+    },
+    "mesh/body_bottom.mtl": {
+      "sha256": "11ee21c13d094729fc1715096b0f9a3cf9f3638bae4b822c94a12ea478ec2921",
+      "bytes": 178
+    },
+    "mesh/interlock_socket_1.obj": {
+      "sha256": "816c18ee31ddd03b9da9b570001c0db664723dbf145448373843097a30dceebb",
+      "bytes": 2506
+    },
+    "mesh/tray_bead_0.glb": {
+      "sha256": "6866fa7a832d82ffd47b3222241d134d491c56099e81b46bd6ee014c42f335b7",
+      "bytes": 56592
+    },
+    "mesh/side_vent_6_1.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/turntable_roller_2.glb": {
+      "sha256": "9f862984d133b6ebda840fb25e1f1b8ae9ba3397d4bce8a281e905396f57b2f3",
+      "bytes": 28904
+    },
+    "mesh/cavity_ceiling.glb": {
+      "sha256": "126206049c4f1735c68d48b8bfccfed2bdf6059e29b911de68f7a36e57c58dfe",
+      "bytes": 2088
+    },
+    "mesh/side_vent_0_0.glb": {
+      "sha256": "bf3b0140920b42f1ba4ba8b2e7973e7d8042e24a0f19145468129ffcf81b23e8",
+      "bytes": 2080
+    },
+    "mesh/ceiling_vent_10.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/control_housing.glb": {
+      "sha256": "704e9365317cc3ed02fbe1d7fbf37e4d002c3504fa8f63d9e07211a9343b5b15",
+      "bytes": 2100
+    },
+    "mesh/side_vent_5_2.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/window_seal_bottom.obj": {
+      "sha256": "3993784b403fb9fe076309f3e2244feb4937aaeb31b63e30a7990329954125d9",
+      "bytes": 482
+    },
+    "mesh/control_housing.obj": {
+      "sha256": "2d705d6cc4338530fe5d3188cc53d4a9cf2744fcbf0e845dc74ffeb4e590a154",
+      "bytes": 2484
+    },
+    "mesh/side_vent_1_1.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/ceiling_vent_12.obj": {
+      "sha256": "14957163b0b8bc62642be6b863feac19539f7230fe3ea27b8b3c710a4acfbb75",
+      "bytes": 2467
+    },
+    "mesh/side_vent_0_1.glb": {
+      "sha256": "07377a1ba496d36afc8bafad1f682c41b0df3d99b57158beeb5489c23056bd91",
+      "bytes": 2084
+    },
+    "mesh/foot_left_front.obj": {
+      "sha256": "bf4e0a95d051ef30bacac40301718d570fa5209c40e516abbd376dcde222a24d",
+      "bytes": 20214
+    },
+    "mesh/side_vent_3_0.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/door_hinge_0.glb": {
+      "sha256": "d3dbffa68753e7eb6906aff4ce95cfe23dcd7c66ad17ce6a57818a32cbf33698",
+      "bytes": 2084
+    },
+    "mesh/tray_bead_1.obj": {
+      "sha256": "967de01327d7652c2e94c86649c61984cba4850d575251ccfb5b14fafbeeeeca",
+      "bytes": 162960
+    },
+    "mesh/foot_left_rear.glb": {
+      "sha256": "eeb026bdcb1018cc0691227d473679935ea71b0075023b91142186bad6adc452",
+      "bytes": 8136
+    },
+    "mesh/cavity_ceiling.mtl": {
+      "sha256": "8cd586a4e36929b763c694939f8fdf1b88ff2061a2f4eb2fdf89349d377a8975",
+      "bytes": 178
+    },
+    "mesh/turntable_spindle.obj": {
+      "sha256": "1b01749d7531bef542e040b18285e093a9749f4194147ed6234c80192b8e082d",
+      "bytes": 81155
+    },
+    "mesh/body_left.glb": {
+      "sha256": "b7d243cb7e3e2477745fc36f1dba80181735aff39ef44de87a21263b731ca763",
+      "bytes": 2100
+    },
+    "mesh/door_frame_left.obj": {
+      "sha256": "18f622e7b0fd68569d92709fb5261c7fc22d4bb8d1491bb6ef18609afb196075",
+      "bytes": 2485
+    },
+    "mesh/front_right.mtl": {
+      "sha256": "8cd586a4e36929b763c694939f8fdf1b88ff2061a2f4eb2fdf89349d377a8975",
+      "bytes": 178
+    },
+    "mesh/side_vent_0_2.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/ceiling_vent_11.obj": {
+      "sha256": "ede93d6de97a59808cb43bc016facbb9072b31a02b8f1fadc0075efea52ddce5",
+      "bytes": 2467
+    },
+    "mesh/interlock_socket_1.glb": {
+      "sha256": "3af8cd36d9ac537b52cc6053b9cfb4ffc67ddacc6eafd678964218c65a19183c",
+      "bytes": 2080
+    },
+    "mesh/side_vent_0_1.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/side_vent_5_0.glb": {
+      "sha256": "ce80dba426474d9b9a618da8141622ffc457eb5880d85ce8d1098240f0abcdd6",
+      "bytes": 2076
+    },
+    "mesh/door_hinge_1.mtl": {
+      "sha256": "c1128069ff3cefd7c16831f53b06a079e1b5d8a609637a0e2f71a74d95b377e5",
+      "bytes": 176
+    },
+    "mesh/side_vent_3_2.glb": {
+      "sha256": "b2b35b03c45753c11cd13634fad2995159032dea590d5e8a58564188765c0269",
+      "bytes": 2080
+    },
+    "mesh/cavity_right.mtl": {
+      "sha256": "8cd586a4e36929b763c694939f8fdf1b88ff2061a2f4eb2fdf89349d377a8975",
+      "bytes": 178
+    },
+    "mesh/door_frame_left.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/foot_right_rear.mtl": {
+      "sha256": "cc229e4e5b5e6024cbcbdd24b5a2d68ee4f6459a299f5159b7a26531914d89e8",
+      "bytes": 172
+    },
+    "mesh/control_panel.mtl": {
+      "sha256": "8f29e91ab0496a9d47ad7a69d6ddaa732b329b1dbfd8b508c6bca234118389cf",
+      "bytes": 192
+    },
+    "mesh/door_latch_0.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/ceiling_vent_1.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/ceiling_vent_7.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/door_latch_1.obj": {
+      "sha256": "7e898610e8729bb49b5ca6ecb4fc127460e70e7436bb704c8703e053c4a214e3",
+      "bytes": 2464
+    },
+    "mesh/side_vent_5_2.obj": {
+      "sha256": "8da4776d01659d13739cf4c4f0042eb1758ad5370dbebf10de4fe4fe0e922dc1",
+      "bytes": 2465
+    },
+    "mesh/ceiling_vent_2.obj": {
+      "sha256": "017f651b04f5b5c1998db04e3fbbad5b994dce3ab970b5683e679b2be35b73a4",
+      "bytes": 2502
+    },
+    "mesh/turntable_roller_ring.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/ceiling_vent_8.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/foot_left_rear.mtl": {
+      "sha256": "cc229e4e5b5e6024cbcbdd24b5a2d68ee4f6459a299f5159b7a26531914d89e8",
+      "bytes": 172
+    },
+    "mesh/door_perforated_metal_screen.obj": {
+      "sha256": "87337ff0840c2e7b99925643d49983fc729d8053ae44f33146e880f70611956f",
+      "bytes": 38146335
+    },
+    "mesh/door_gloss_left.obj": {
+      "sha256": "7f61cc6af2d95d726e84cae19e3b1bb4d73884aae0c482cfd3fccb643e72970a",
+      "bytes": 477
+    },
+    "mesh/door_frame_top.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/ceiling_vent_10.obj": {
+      "sha256": "3bb21489e4c1e2eedc9c2da9ae9c46e651eb3430b89b00f20d91167d024aadca",
+      "bytes": 2467
+    },
+    "mesh/foot_right_rear.obj": {
+      "sha256": "765d8cc598818515e3d809c77568270217e9ec8b2f81bef0e66e358020a6df62",
+      "bytes": 19638
+    },
+    "mesh/body_back.mtl": {
+      "sha256": "11ee21c13d094729fc1715096b0f9a3cf9f3638bae4b822c94a12ea478ec2921",
+      "bytes": 178
+    },
+    "mesh/ceiling_vent_13.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/ceiling_vent_4.glb": {
+      "sha256": "faa061f8455e35aa8546b2e7e8486e6f6634c748c3e9f3d7e63257fa4d395e9b",
+      "bytes": 2080
+    },
+    "mesh/generated_outer_shell.obj": {
+      "sha256": "3d5e88c7f9b9d07eee61863c4f0e4251cf8e7dbefa304e5907071cecb095dcb4",
+      "bytes": 9665
+    },
+    "mesh/window_seal_right.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/cavity_ceiling.obj": {
+      "sha256": "cffb7f2aef2581674e5f3d3e99ff344c0b06e1a3e7e4f3740613f3e065634e66",
+      "bytes": 2501
+    },
+    "mesh/side_vent_6_0.obj": {
+      "sha256": "7f4eb78b387b345bff3bfbeebaaa376a0d8790c46f8cb7054938da59ede1689b",
+      "bytes": 2465
+    },
+    "mesh/ceiling_vent_11.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/ceiling_vent_0.obj": {
+      "sha256": "c80c14eec0382f59c253e0871f2ecb372ca10d508f1e1ffb74a012937fac4a51",
+      "bytes": 2502
+    },
+    "mesh/body_back.obj": {
+      "sha256": "d4efbe5d25e40ba5c0efea843ce086601409f5c65018a6e738bf48b5ecaf1f44",
+      "bytes": 2478
+    },
+    "mesh/turntable_roller_2.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/side_vent_4_2.obj": {
+      "sha256": "98c26dda2e0b8b77a38f64fe8c080d6fbb251c74407f61a039f7a2b634223363",
+      "bytes": 2465
+    },
+    "mesh/window_seal_left.obj": {
+      "sha256": "1d7c7793c35bda651b50e694e2abb740c17d91ee87f098464a7c50d3746fd60d",
+      "bytes": 480
+    },
+    "mesh/foot_left_front.glb": {
+      "sha256": "7afc67ef7f5fba08fc5478e05eec753456e9aa9ff63b28d49c5cbf833be94af4",
+      "bytes": 8136
+    },
+    "mesh/body_top.glb": {
+      "sha256": "c566d3359ba8e8b79231487bb2e5840a63c831872ef036319008104818b60ef9",
+      "bytes": 2112
+    },
+    "mesh/side_vent_3_0.glb": {
+      "sha256": "222372352826e5cbde04a2ce28a01da4ca0992c8528393a24a3557a9346419c9",
+      "bytes": 2080
+    },
+    "mesh/door_hinge_0.mtl": {
+      "sha256": "c1128069ff3cefd7c16831f53b06a079e1b5d8a609637a0e2f71a74d95b377e5",
+      "bytes": 176
+    },
+    "mesh/cavity_right.glb": {
+      "sha256": "260ad66810cd42b40da08e0f4ca10267dfdb172b5339fa8f7d513d6e3696a957",
+      "bytes": 2088
+    },
+    "mesh/side_vent_2_2.glb": {
+      "sha256": "aade48611505b961914f4429312acfcb27f4978876c042bbdcd6a4e6d00c1779",
+      "bytes": 2080
+    },
+    "mesh/side_vent_1_0.obj": {
+      "sha256": "cbf6ea0fefae04e9daadcebdbd9cd40b36bc1c118096716d34ca7ebf4421c144",
+      "bytes": 2501
+    },
+    "mesh/body_left.obj": {
+      "sha256": "3e13c1df58c9387269a586bc54f41b72b5655fd9f88c357ff886be40d7e524ba",
+      "bytes": 2514
+    },
+    "mesh/door_gloss_top.obj": {
+      "sha256": "c96b120e1131eae50001dffae072b23b59ed9b571316b05ea10ed82aa916bf79",
+      "bytes": 476
+    },
+    "mesh/turntable_roller_2.obj": {
+      "sha256": "a170ca5c959e84977d052b3a6d6a07e4b14697a0a6e62d8fd8d0b85f4b601c0c",
+      "bytes": 81586
+    },
+    "mesh/ceiling_vent_4.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/cavity_floor.mtl": {
+      "sha256": "8cd586a4e36929b763c694939f8fdf1b88ff2061a2f4eb2fdf89349d377a8975",
+      "bytes": 178
+    },
+    "mesh/ceiling_vent_9.glb": {
+      "sha256": "7011e153a90811fbd914031a4f3b783c374ac159f70a0afa902c3bba14e180b4",
+      "bytes": 2084
+    },
+    "mesh/control.png": {
+      "sha256": "16994c4b230c7945d2d73b4c25f80e86ce5866fe3251b754cbc969bb5f778d7f",
+      "bytes": 142805
+    },
+    "mesh/waveguide_cover.glb": {
+      "sha256": "f551574b8d18770d4a8e10b5fb863beeb57bf47eb35b455aff9d8cadcc83f509",
+      "bytes": 2072
+    },
+    "mesh/side_vent_2_0.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/side_vent_4_2.glb": {
+      "sha256": "64f7febbc22172b288ab04719513ab44cbecbd4e8c2f5e6b491adbcf354bbff6",
+      "bytes": 2080
+    },
+    "mesh/cavity_right.obj": {
+      "sha256": "c203a2c163d268f867da2f4ba36169aacd2fad10189dc3e262d317f2437a459a",
+      "bytes": 2481
+    },
+    "mesh/glass_turntable_rim.mtl": {
+      "sha256": "e1eb75d70cc72041a3e4caa363c757fd928965283b6067aeb8ab6ff09c1d06fd",
+      "bytes": 176
+    },
+    "mesh/side_vent_3_0.obj": {
+      "sha256": "57a7d3e312dd01c331d41214442bf5f834bd964c7bc3ba6dc6baa705499bc5b7",
+      "bytes": 2483
+    },
+    "mesh/door_latch_1.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/foot_right_front.obj": {
+      "sha256": "3fd78f49c846c1352683e0a2cc5e4e1bb947dcbc9537746d96acc283c579b348",
+      "bytes": 19927
+    },
+    "mesh/waveguide_cover.mtl": {
+      "sha256": "8cd586a4e36929b763c694939f8fdf1b88ff2061a2f4eb2fdf89349d377a8975",
+      "bytes": 178
+    },
+    "mesh/door_perforated_metal_screen.mtl": {
+      "sha256": "fbe89a88e356667dfd17550622ecf2170d2e3f7a1fc33f538407232541b456f4",
+      "bytes": 178
+    },
+    "mesh/door_frame_bottom.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/side_vent_3_2.mtl": {
+      "sha256": "3364c611ce93ffbc98eb96eba01da781cd12ad4ee52865d142c62b8d23c53887",
+      "bytes": 179
+    },
+    "mesh/turntable_roller_0.obj": {
+      "sha256": "025d01a00fa6e0c2d0aa98c812e55f90202efbd1dac5b108dea3f4097aa7b233",
+      "bytes": 80084
+    },
+    "source/sam3d-metric.glb": {
+      "sha256": "82b7753458e8b80cba1450b97533713b9001fbca2a9f7417f7863cf495dd6c8d",
+      "bytes": 14781808
+    },
+    "textures/top-wear.png": {
+      "sha256": "4faff58d48f651afcda82de08fdcd53c76e77e8dd32c0f2abaa8f63ac075464a",
+      "bytes": 269228
+    },
+    "textures/control-source-rectified.png": {
+      "sha256": "2f4a72f9b6a6297bf10af58ffc2216a8143a691d1a74eadaeafec432ae494a71",
+      "bytes": 644679
+    },
+    "textures/logo.png": {
+      "sha256": "a661690a6f57b38da1366d414471a6a1e6709a7a6f1230db351e7dec486c56a8",
+      "bytes": 1278
+    },
+    "textures/top-label.png": {
+      "sha256": "bdd03fb648ba855df71120e7ec7920fb79991a5a4c765f3ac8e94054bfaa49a0",
+      "bytes": 1055955
+    },
+    "textures/control.png": {
+      "sha256": "16994c4b230c7945d2d73b4c25f80e86ce5866fe3251b754cbc969bb5f778d7f",
+      "bytes": 142805
+    }
+  }
+}

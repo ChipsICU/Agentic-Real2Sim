@@ -1,0 +1,95 @@
+#usda 1.0
+(
+    defaultPrim = "Laptop"
+    metersPerUnit = 1
+    subLayers = [
+        @visual.usda@
+    ]
+    timeCodesPerSecond = 30
+    upAxis = "Z"
+)
+
+over "Laptop"
+{
+    custom string runtime:required = "External controller required for identified hinge resistance; USD contains only rigid bodies, collision and joint topology"
+
+    def PhysicsScene "Physics"
+    {
+        vector3f physics:gravityDirection = (0, 0, -1)
+        float physics:gravityMagnitude = 9.80665
+    }
+
+    over "base" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, 0, 0.00515)
+        float3 physics:diagonalInertia = (0.004565798, 0.009692108, 0.01423881)
+        float physics:mass = 1.08
+        quatf physics:principalAxes = (1, 0, 0, 0)
+
+        def Cube "CoarseCollision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            float physxCollision:contactOffset = 0.00005
+            float physxCollision:restOffset = 0
+            double size = 1
+            token visibility = "invisible"
+            float3 xformOp:scale = (0.328, 0.225, 0.0102)
+            double3 xformOp:translate = (0, 0, 0.0051)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+
+    over "lid_hinge" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, -0.1125, 0.0024)
+        float3 physics:diagonalInertia = (0.0015193848, 0.0032281547, 0.00474627)
+        float physics:mass = 0.36
+        quatf physics:principalAxes = (1, 0, 0, 0)
+
+        def Cube "CoarseCollision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            float physxCollision:contactOffset = 0.00005
+            float physxCollision:restOffset = 0
+            double size = 1
+            token visibility = "invisible"
+            float3 xformOp:scale = (0.328, 0.225, 0.0046)
+            double3 xformOp:translate = (0, -0.1125, 0.0023999999999999994)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+
+    def PhysicsFixedJoint "FixedBase" (
+        prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+    )
+    {
+        rel physics:body1 = </Laptop/base>
+        bool physxArticulation:enabledSelfCollisions = 0
+        int physxArticulation:solverPositionIterationCount = 16
+        int physxArticulation:solverVelocityIterationCount = 4
+    }
+
+    def PhysicsRevoluteJoint "lid_hinge_joint" (
+        prepend apiSchemas = ["PhysxJointAPI"]
+    )
+    {
+        uniform token physics:axis = "X"
+        rel physics:body0 = </Laptop/base>
+        rel physics:body1 = </Laptop/lid_hinge>
+        bool physics:collisionEnabled = 0
+        point3f physics:localPos0 = (0, 0.1125, 0.0103)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (0, 0, 0, 1)
+        quatf physics:localRot1 = (0, 0, 0, 1)
+        float physics:lowerLimit = 0
+        float physics:upperLimit = 135
+        float physxJoint:jointFriction = 0
+    }
+}
+

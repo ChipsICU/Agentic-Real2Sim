@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "source_run": "plug-photo-auto-20261202",
+  "revision": "r0007",
+  "source_validation": "v0012",
+  "computer_sha256": "b3cb522b113af88d6158dc1e450182b2922d6dfe92d7571124866dd7a8d6ef05",
+  "standalone_pair": "pair/object.usda",
+  "standalone_cord": "assembly/power-cord.usda",
+  "computer_scene": "assembly/computer-plug-inserted.usda",
+  "physical_scene": "physics-reopen/studio.usda",
+  "video": "previews/computer-insertion.mp4",
+  "scope": "Agent/Critic accepted appearance; actual assumed-geometry PhysX contact fixture and independent reopen. Video replays recorded local fixture positions. Cable is visual endpoint following, not elastic dynamics. No electrical, robot or real-product validation.",
+  "video_frames": 160,
+  "video_fps": 20,
+  "video_duration_s": 8.0,
+  "video_sha256": "89e7e0be71b7d3e793390d238bf6957a024b66bb68662dce23737f3085c37e08",
+  "visual_review": "visual-review.json",
+  "display_lighting": "Viewer session layer; physical and asset layers unchanged"
+}

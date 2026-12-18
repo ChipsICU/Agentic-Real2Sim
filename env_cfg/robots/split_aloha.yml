@@ -1,0 +1,14 @@
+# Standalone robot embodiment; the insertion task references this complete robot.
+name: split_aloha
+file_path: ../../robots/split_aloha
+physics_asset: assets/SplitAlohaPhysics.usdc
+config: configs/aloha_config.json
+components:
+  left_arm:
+    type: piper
+    mount: /World/Robot/Lift/LeftArm/Piper
+    model: assets/piper/agilex_piper/piper.xml
+  right_arm:
+    type: piper
+    mount: /World/Robot/Lift/RightArm/Piper
+    model: assets/piper/agilex_piper/piper.xml

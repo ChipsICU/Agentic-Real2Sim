@@ -1,0 +1,238 @@
+{
+  "properties": [
+    {
+      "id": "shell_width",
+      "value": 0.108,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "shell_depth",
+      "value": 0.161,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "shell_height",
+      "value": 0.06,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "shell_wall",
+      "value": 0.002,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "shell_mass",
+      "value": 0.12,
+      "unit": "kg",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "drawer_width",
+      "value": 0.104,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "drawer_depth",
+      "value": 0.159,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "drawer_height",
+      "value": 0.052,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "drawer_mass",
+      "value": 0.01,
+      "unit": "kg",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "pull_slope_angle",
+      "value": 0.7853981633974483,
+      "unit": "rad",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "pull_slope_length",
+      "value": 0.03,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "capsule_short_axis",
+      "value": 0.008,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "capsule_long_axis",
+      "value": 0.016,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "pull_peak",
+      "value": 1.3,
+      "unit": "N",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "push_force",
+      "value": 1.0,
+      "unit": "N",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "real_contact_friction",
+      "value": null,
+      "unit": "dimensionless",
+      "origin": "unknown",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "simulation_friction",
+      "value": 0.15,
+      "unit": "dimensionless",
+      "origin": "assumption",
+      "evidence": [
+        "assumption:contact_model"
+      ]
+    },
+    {
+      "id": "drawer_wall_assumed",
+      "value": 0.001,
+      "unit": "m",
+      "origin": "assumption",
+      "evidence": [
+        "assumption:drawer_geometry"
+      ]
+    },
+    {
+      "id": "actual_running_clearance",
+      "value": null,
+      "unit": "m",
+      "origin": "unknown",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "directional_force_model",
+      "value": null,
+      "unit": "model",
+      "origin": "unknown",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "revision_validation",
+      "value": "UNKNOWN: revised pull appearance, compiled shader behavior and new endpoint captures have not been executed or inspected. The supplied v0003 coordinate test belongs to the preceding candidate.",
+      "unit": "status",
+      "origin": "agent_estimate",
+      "evidence": [
+        "input:task"
+      ]
+    },
+    {
+      "id": "visible_construction",
+      "value": "Ochre open-front hollow casing with longitudinal surface strips and two rear keyholes. Transparent open-top tray with paired side ribs, molded panel borders, triangular pull cheeks and an inclined pull containing a capsule opening.",
+      "unit": "text",
+      "origin": "image_observation",
+      "evidence": [
+        "image:photo_01",
+        "image:photo_02",
+        "image:photo_03",
+        "image:photo_04",
+        "image:photo_05",
+        "image:photo_06",
+        "image:photo_07",
+        "image:photo_08",
+        "image:photo_09",
+        "image:photo_10",
+        "image:photo_11",
+        "image:photo_12",
+        "image:photo_13"
+      ]
+    }
+  ],
+  "joints": [
+    {
+      "id": "drawer_slide",
+      "kind": "prismatic",
+      "parent": "shell",
+      "child": "drawer",
+      "pivot_m": [
+        0,
+        -0.0805,
+        0.028
+      ],
+      "axis": "Y",
+      "limits": [
+        -0.08,
+        0
+      ],
+      "source": [
+        "input:description",
+        "input:task",
+        "assumption:motion_protocol"
+      ]
+    }
+  ],
+  "status": "source assumptions preserved; no local robot calibration"
+}

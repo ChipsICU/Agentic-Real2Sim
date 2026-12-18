@@ -1,0 +1,15 @@
+{
+  "asset_id": "workbench",
+  "asset_type": "environment",
+  "origin": {
+    "description": "Shared local environment assets"
+  },
+  "files_sha256": {
+    "README.md": "9ad7040d8490163d9bc540ae8de3db35c63e3d6ee90d08cabf32f809f3da6515",
+    "model/scene.usda": "5173182273334877ce7b7b8c63bcd1bdfe1882f8c6dcd226a5781298705ed871",
+    "model/textures/floor_color.png": "d66f965031291bf6858e558ec40bca77a8384e7bc29690013719b62417257709",
+    "model/textures/tabletop_color.png": "0fa1e865d39f47a566978d1047e339e06d931bcfb5d74eb9bfa1e99e181f85e2"
+  },
+  "schema_version": 1,
+  "entrypoint": "model/scene.usda"
+}

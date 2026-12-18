@@ -1,0 +1,189 @@
+{
+  "description": "Portable Split Aloha, metres, Z up, +X forward, +Y left. Piper assets bundled locally.",
+  "piper_asset": "assets/piper/Piper.usdc",
+  "lift_m": -0.6,
+  "lift_range_m": [
+    -0.6,
+    0.0
+  ],
+  "arm_pose_deg": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "jaw_half_travel_m": 0,
+  "physics": {
+    "base_fixed": true,
+    "self_collision": false,
+    "lift_stiffness": 80000,
+    "lift_damping": 10000
+  },
+  "evidence": {
+    "geometry": "User STEP, follower assembly only; original CAD arms replaced by the preserved Piper asset.",
+    "appearance": "Five user photographs. PBR roughness and unmeasured markings are appearance estimates.",
+    "dynamics": "Chassis inertial estimates from the AgentSim DISCOVERSE payload; Piper dynamics from its Menagerie source. Added CAD hardware mass is not measured.",
+    "arm_mounts": "STEP follower arm instance origins, 612 mm spacing. Compared against CAD crossbeam top plane during verification.",
+    "camera_mast": "User-specified 640 mm length and 110 mm camera height; camera distance interpreted at RGB optical center.",
+    "cameras": "User-provided color/depth intrinsics, 30 fps. RGB mounts from CAD lens centers. No distortion or depth-to-color extrinsics supplied: zero distortion and coincident optical frames assumed; adjustable in UI."
+  },
+  "camera_mast": {
+    "length_m": 0.64,
+    "optical_center_above_bottom_m": 0.11,
+    "distance_reference": "Vertical distance from mast bottom mounting plane to the RGB lens center (CAD Part_137/Solid_005)."
+  },
+  "cameras": {
+    "camera_l": {
+      "model": "Orbbec Dabai DC1",
+      "mount": "left/link6",
+      "fps": 30,
+      "color": {
+        "width": 640,
+        "height": 480,
+        "intrinsics": [
+          486.9743,
+          486.9743,
+          321.1683,
+          217.022
+        ]
+      },
+      "depth": {
+        "width": 640,
+        "height": 400,
+        "intrinsics": [
+          475.0372,
+          475.0372,
+          323.0913,
+          197.0881
+        ]
+      },
+      "offset_m": [
+        0.025,
+        0.0,
+        0.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "depth_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "depth_rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "near_m": 0.02,
+      "far_m": 5.0,
+      "frustum_length_m": 0.6,
+      "show_color_frustum": true,
+      "show_depth_frustum": false
+    },
+    "camera_f": {
+      "model": "Orbbec Dabai DC1",
+      "mount": "top_camera_link",
+      "fps": 30,
+      "color": {
+        "width": 640,
+        "height": 480,
+        "intrinsics": [
+          487.4398,
+          487.4398,
+          321.7859,
+          217.122
+        ]
+      },
+      "depth": {
+        "width": 640,
+        "height": 400,
+        "intrinsics": [
+          475.0817,
+          475.0817,
+          323.2666,
+          197.0688
+        ]
+      },
+      "offset_m": [
+        0.025,
+        0.0,
+        0.0
+      ],
+      "rpy_deg": [
+        -10.0,
+        0.0,
+        0.0
+      ],
+      "depth_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "depth_rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "near_m": 0.02,
+      "far_m": 5.0,
+      "frustum_length_m": 0.6,
+      "show_color_frustum": true,
+      "show_depth_frustum": false
+    },
+    "camera_r": {
+      "model": "Orbbec Dabai DC1",
+      "mount": "right/link6",
+      "fps": 30,
+      "color": {
+        "width": 640,
+        "height": 480,
+        "intrinsics": [
+          489.6106,
+          489.6106,
+          312.783,
+          218.8917
+        ]
+      },
+      "depth": {
+        "width": 640,
+        "height": 400,
+        "intrinsics": [
+          476.5156,
+          476.5156,
+          321.3299,
+          197.5283
+        ]
+      },
+      "offset_m": [
+        0.025,
+        0.0,
+        0.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "depth_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "depth_rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "near_m": 0.02,
+      "far_m": 5.0,
+      "frustum_length_m": 0.6,
+      "show_color_frustum": true,
+      "show_depth_frustum": false
+    }
+  }
+}

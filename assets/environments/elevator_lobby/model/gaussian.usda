@@ -1,0 +1,50 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World" (
+    prepend references = @./shared.usdc@
+)
+{
+    def Xform "Scan"
+    {
+        float3 xformOp:scale = (0.3, 0.3, 0.3)
+        double3 xformOp:translate = (0, 0, 0.006)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+
+        def "gs" (
+            prepend references = @./gaussians/gs.usdc@
+        )
+        {
+        }
+
+        def "sky" (
+            prepend references = @./gaussians/sky.usdc@
+        )
+        {
+        }
+    }
+
+    over "CeilingLight_0"
+    {
+        float inputs:intensity = 2800
+    }
+
+    over "CeilingLight_1"
+    {
+        float inputs:intensity = 2800
+    }
+
+    over "CeilingLight_2"
+    {
+        float inputs:intensity = 2800
+    }
+
+    over "CeilingLight_3"
+    {
+        float inputs:intensity = 2800
+    }
+}

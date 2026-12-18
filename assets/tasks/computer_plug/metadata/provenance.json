@@ -1,0 +1,93 @@
+{
+  "asset_id": "computer_plug",
+  "source": "computer power cord r0007",
+  "source_files": {
+    "scene.usda": {
+      "source_file": "computer-plug-inserted.usda",
+      "source_sha256": "c2625df3bf4928d68593a3ff22576422cef6ddb486f3078a550a04e0054a71e7"
+    },
+    "base/computer.usda": {
+      "source_file": "base/computer.usda",
+      "source_sha256": "b3cb522b113af88d6158dc1e450182b2922d6dfe92d7571124866dd7a8d6ef05"
+    },
+    "connector/object.usda": {
+      "source_file": "connector/object.usda",
+      "source_sha256": "bb7581d3778c25adb39239fdcb388469701e67e75799c7544ea463ac659d2a61"
+    },
+    "connector/textures/maker_patch.png": {
+      "source_file": "connector/textures/maker_patch.png",
+      "source_sha256": "e4960d902e7897a1a9e9b40cbeec3c70964e6f1f46dbf725967ac8b1d84c6934"
+    },
+    "connector/textures/cert_patch.png": {
+      "source_file": "connector/textures/cert_patch.png",
+      "source_sha256": "9accbf79c32f5a29f09ae846a3ce662d31f410ab03acacc7a313e28b53566229"
+    },
+    "connector/labels/neutral_symbol.png": {
+      "source_file": "connector/labels/neutral_symbol.png",
+      "source_sha256": "776153ca7ef4d3bb840acaf270dc8d2591c3f572d5404da29cd618f88b86113f"
+    },
+    "connector/labels/line_symbol.png": {
+      "source_file": "connector/labels/line_symbol.png",
+      "source_sha256": "a16bcd4173f7e9a889847acbade1a897396dc9f5c6de5d428eb0e3234b19e845"
+    },
+    "connector/labels/mains_brand.png": {
+      "source_file": "connector/labels/mains_brand.png",
+      "source_sha256": "5deb6313a948f09395ebafbfb686fc74081f4661cb16b80f2ae366b5b673741c"
+    },
+    "connector/labels/mains_model.png": {
+      "source_file": "connector/labels/mains_model.png",
+      "source_sha256": "4df10faace841503ec607b1eb7e52b7fa9c81925b73ee331976570640da81c08"
+    },
+    "base/textures/front.png": {
+      "source_file": "base/textures/front.png",
+      "source_sha256": "68914cbd410e18c43e45e3c688acb1a062311af3cbbb7a6082547ff43c638225"
+    },
+    "base/textures/rear.png": {
+      "source_file": "base/textures/rear.png",
+      "source_sha256": "a1d61891f4ee49a29894d800af34c1f98eb288df556c465124594da8492d3dcd"
+    },
+    "base/textures/left.png": {
+      "source_file": "base/textures/left.png",
+      "source_sha256": "886179b058e5b8cbbb76e53f1c491540f8ababb7f695678b78ef7654cb01df83"
+    },
+    "base/textures/right.png": {
+      "source_file": "base/textures/right.png",
+      "source_sha256": "225cf1262d5da331892680c9e781a503e5c9e29e942f9928d35fd34fdb67a106"
+    },
+    "base/textures/top.png": {
+      "source_file": "base/textures/top.png",
+      "source_sha256": "c0bd3922abc99942743f3d85c2f8edf1f3c3f51cff49b614c003e9671d627310"
+    },
+    "base/textures/bottom.png": {
+      "source_file": "base/textures/bottom.png",
+      "source_sha256": "9daf6eb3cc45d9b35d900973b86aa45605e42b86a9f9dc4b252820a1e50f32ec"
+    }
+  },
+  "robot_task_validated": false,
+  "schema_version": 1,
+  "entrypoint": "model/scene.usda",
+  "local_changes": "Removed studio floor/lights/camera from asset. Scene composition uses the shared workbench; cable display layout is specified in task config.",
+  "archive": "data/archives/object_import/initial_layout",
+  "files_sha256": {
+    "README.md": "5f4eae9aa4c22b201580613f7992dfc98907a0c8ea53f927870907b67341550d",
+    "metadata/assembly.json": "2e08797cda545b34ef82743f93b4fe0fdd412b4e7b2dcc8146c43345f8caaa37",
+    "metadata/base_geometry.json": "116cd0e50916775ea1d5671bb3590abe82604bc3f268483bf7751b0e65e13353",
+    "metadata/physical_properties.json": "acce2e850ca268dda7098bd8dd8bea7a6e73a4fc662a300645502b6e7eaab780",
+    "metadata/publication.json": "4eddf7760b728f4b912ebd8b6f7cedaf69ea62f95ba5b6cd6e5107819feca3e2",
+    "model/base/computer.usda": "b3cb522b113af88d6158dc1e450182b2922d6dfe92d7571124866dd7a8d6ef05",
+    "model/base/textures/bottom.png": "9daf6eb3cc45d9b35d900973b86aa45605e42b86a9f9dc4b252820a1e50f32ec",
+    "model/base/textures/front.png": "68914cbd410e18c43e45e3c688acb1a062311af3cbbb7a6082547ff43c638225",
+    "model/base/textures/left.png": "886179b058e5b8cbbb76e53f1c491540f8ababb7f695678b78ef7654cb01df83",
+    "model/base/textures/rear.png": "a1d61891f4ee49a29894d800af34c1f98eb288df556c465124594da8492d3dcd",
+    "model/base/textures/right.png": "225cf1262d5da331892680c9e781a503e5c9e29e942f9928d35fd34fdb67a106",
+    "model/base/textures/top.png": "c0bd3922abc99942743f3d85c2f8edf1f3c3f51cff49b614c003e9671d627310",
+    "model/connector/labels/line_symbol.png": "a16bcd4173f7e9a889847acbade1a897396dc9f5c6de5d428eb0e3234b19e845",
+    "model/connector/labels/mains_brand.png": "5deb6313a948f09395ebafbfb686fc74081f4661cb16b80f2ae366b5b673741c",
+    "model/connector/labels/mains_model.png": "4df10faace841503ec607b1eb7e52b7fa9c81925b73ee331976570640da81c08",
+    "model/connector/labels/neutral_symbol.png": "776153ca7ef4d3bb840acaf270dc8d2591c3f572d5404da29cd618f88b86113f",
+    "model/connector/object.usda": "bb7581d3778c25adb39239fdcb388469701e67e75799c7544ea463ac659d2a61",
+    "model/connector/textures/cert_patch.png": "9accbf79c32f5a29f09ae846a3ce662d31f410ab03acacc7a313e28b53566229",
+    "model/connector/textures/maker_patch.png": "e4960d902e7897a1a9e9b40cbeec3c70964e6f1f46dbf725967ac8b1d84c6934",
+    "model/scene.usda": "02a4c746764105be6aae77d5f0a9da304efc346874c45098993fbb62526d5d20"
+  }
+}

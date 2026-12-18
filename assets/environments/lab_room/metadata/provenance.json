@@ -1,0 +1,19 @@
+{
+  "asset_id": "lab_room",
+  "asset_type": "environment",
+  "origin": {
+    "description": "Shared local environment assets"
+  },
+  "files_sha256": {
+    "README.md": "6a1c12a5e1c20bb306246961ef655c02b453ef188ea025b53f86e95ed2e22b21",
+    "model/materials/window_glass.mdl": "07bf269058bbf06c5338a6a60e31b27889f13915f5229f5bf78e1c76cf04e2d6",
+    "model/textures/exterior_color.png": "7a08005afbbe612cd96f2069499aa0b8bddcae013c6e843b1265c9b50587a2e2",
+    "model/textures/fabric_color.png": "b8a51f03d4415c29ae00daf3d13db69126b7a6396fcf562ed2363fba83d6db77",
+    "model/textures/table_color.png": "04aa08a7da2e2373842a3f0cfab790add8982d46728890ac9d7373b930a0b5b9",
+    "model/textures/table_roughness.png": "230773c59fed3a9073ccfa3f7be75f3028f2c9392c802ef89a3e2c8eb72c15ae",
+    "model/textures/tile_color.png": "37a2066d1fb0e96dd5cc4e958846dc365c6048a84f144986556e24045d0a3f0e",
+    "model/textures/wood_color.png": "d174e1cb22bdffeca37083539eeec729b9a3128920db0a028f53236144a918c6"
+  },
+  "schema_version": 1,
+  "entrypoint": "envs.common.lab_room:apply"
+}

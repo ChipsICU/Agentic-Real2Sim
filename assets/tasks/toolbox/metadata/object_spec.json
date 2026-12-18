@@ -1,0 +1,4890 @@
+{
+  "schema_version": "1.0",
+  "object_id": "ochre_toolbox_drawer",
+  "description": "Two-link procedural reconstruction of the photographed ochre casing and transparent sliding drawer. Original physical description: 黄色工具盒的长宽深（108x60x161mm）,重0.12kg，外壳厚2mm\n白色透明抽屉的长宽深（104x52x159mm），斜的推拉部位的45度，斜边长度30mm，抽屉上中间开胶囊形状孔（8x16mm），总体重量0.01kg\n配合时，向外抽力峰值1.3N，推入1N\nThe supplied photographs, v0003 rendered images and readable numeric reports were inspected. This revision retains the accepted casing, drawer envelope, separate wall colliders, masses and bounded motion protocol. It replaces the radial pull-face triangulation with planar horizontal strips surrounding the genuine capsule opening, separates the bore surface from the face vertices to prevent smoothing across the aperture edge, and assigns the pull a moderately rough transparent material. These are proposed visual corrections, not a verified shader repair. No new compilation, shader inspection, rendering or simulation was possible through the available tools. The supplied v0003 PhysX report demonstrates the previous candidate's bounded coordinate motion, not execution of this revision. The two dedicated open views in that report were actually captured at q=0; their names do not establish an open state. New open captures must be made at the probe endpoint before reset. Measured directional-force fidelity remains UNKNOWN.",
+  "frame": "right_handed_X_right_Y_back_Z_up_metres",
+  "base": "shell",
+  "fixed_base": true,
+  "properties": [
+    {
+      "id": "shell_width",
+      "value": 0.108,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "shell_depth",
+      "value": 0.161,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "shell_height",
+      "value": 0.06,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "shell_wall",
+      "value": 0.002,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "shell_mass",
+      "value": 0.12,
+      "unit": "kg",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "drawer_width",
+      "value": 0.104,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "drawer_depth",
+      "value": 0.159,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "drawer_height",
+      "value": 0.052,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "drawer_mass",
+      "value": 0.01,
+      "unit": "kg",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "pull_slope_angle",
+      "value": 0.7853981633974483,
+      "unit": "rad",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "pull_slope_length",
+      "value": 0.03,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "capsule_short_axis",
+      "value": 0.008,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "capsule_long_axis",
+      "value": 0.016,
+      "unit": "m",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "pull_peak",
+      "value": 1.3,
+      "unit": "N",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "push_force",
+      "value": 1.0,
+      "unit": "N",
+      "origin": "user_measurement",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "real_contact_friction",
+      "value": null,
+      "unit": "dimensionless",
+      "origin": "unknown",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "simulation_friction",
+      "value": 0.15,
+      "unit": "dimensionless",
+      "origin": "assumption",
+      "evidence": [
+        "assumption:contact_model"
+      ]
+    },
+    {
+      "id": "drawer_wall_assumed",
+      "value": 0.001,
+      "unit": "m",
+      "origin": "assumption",
+      "evidence": [
+        "assumption:drawer_geometry"
+      ]
+    },
+    {
+      "id": "actual_running_clearance",
+      "value": null,
+      "unit": "m",
+      "origin": "unknown",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "directional_force_model",
+      "value": null,
+      "unit": "model",
+      "origin": "unknown",
+      "evidence": [
+        "input:description"
+      ]
+    },
+    {
+      "id": "revision_validation",
+      "value": "UNKNOWN: revised pull appearance, compiled shader behavior and new endpoint captures have not been executed or inspected. The supplied v0003 coordinate test belongs to the preceding candidate.",
+      "unit": "status",
+      "origin": "agent_estimate",
+      "evidence": [
+        "input:task"
+      ]
+    },
+    {
+      "id": "visible_construction",
+      "value": "Ochre open-front hollow casing with longitudinal surface strips and two rear keyholes. Transparent open-top tray with paired side ribs, molded panel borders, triangular pull cheeks and an inclined pull containing a capsule opening.",
+      "unit": "text",
+      "origin": "image_observation",
+      "evidence": [
+        "image:photo_01",
+        "image:photo_02",
+        "image:photo_03",
+        "image:photo_04",
+        "image:photo_05",
+        "image:photo_06",
+        "image:photo_07",
+        "image:photo_08",
+        "image:photo_09",
+        "image:photo_10",
+        "image:photo_11",
+        "image:photo_12",
+        "image:photo_13"
+      ]
+    }
+  ],
+  "free_roots": [],
+  "assumptions": [
+    {
+      "id": "coordinate_and_envelope",
+      "description": "Millimetres are divided by 1000 to obtain metres. Shell casing-wall bounds are X[-0.054,0.054], Y[-0.0805,0.0805], Z[0,0.060]. Applied exterior strips are excluded from shell_envelope; complete shell bounds including these strips are 110.4 mm wide and 62.4 mm high. Drawer rest bounds are X[-0.052,0.052], Y[-0.1017132034355964,0.0572867965644036], Z[0.002,0.054], giving exactly 104 by 159 by 52 mm. Following the photographed projecting pull, its projection is included in the supplied overall drawer depth, not added to a 159 mm tray body. The vertical tray front is at Y=-0.0805. A 30 mm inclined outer face at 45 degrees projects 21.2132034356 mm in both Y and Z, leaving a 137.7867965644 mm tray-body depth. The resulting rear space is an interpretation, not a measured stop."
+    },
+    {
+      "id": "drawer_geometry",
+      "description": "Drawer walls and pull thickness are assumed 1 mm. The inclined outer-face endpoints are Y=-0.1017132034355964,Z=0.0327867965644036 and Y=-0.0805,Z=0.054. Thickness extends inward. Single-layer transparent tray visuals approximate optical appearance; separate invisible thin-wall colliders represent contact thickness without sealing the open tray. Side cheeks, ribs, panel outlines and rim dimensions remain assumptions. No geometry is a filled translucent tray cuboid."
+    },
+    {
+      "id": "pull_revision",
+      "description": "The preceding rendered pull exhibited radial triangular tonal patches despite its nominally coplanar face. The cause cannot be established without the compiled normals and shader. Replace that face with one coplanar mesh triangulated as horizontal strips, with no long fan radiating from aperture samples to remote rectangle corners. All triangles have local +Z winding; every face vertex has local Z=0.0005, so the geometric face normal is uniformly +Z. Preserve the capsule's exact 16 by 8 mm extrema and its polygonal 4 mm-radius semicircular ends. There are no triangles across the opening. The separate aperture bore starts at Z=0.00049 rather than 0.0005, a 10 micrometre visual-only separation intended to avoid automatic vertex welding and normal averaging between the flat face and curved bore. This tiny optical seam is not a physical clearance. Face roughness is increased from 0.06 to 0.22 without reducing its existing opacity. The compiler must retain planar face normals, separate bore normals and transparency; this schema cannot directly specify normals, transmission shader nodes or weld policy. Actual elimination of the artifact remains unverified."
+    },
+    {
+      "id": "shell_details",
+      "description": "Preserve the preceding accepted casing construction: flat walls 2 mm thick; assumed 2 mm-radius longitudinal corner cylinders; assumed 1 mm-radius front-rim visual tube within the casing envelope. Exterior strips are assumed 1.2 mm high and 155 mm long, with beveled shoulders: two 22 mm-wide top strips, three 14 mm-wide bottom strips and two 14 mm-wide strips on each side. These dimensions and corner treatments are not measurements. Rear molded lettering and injection marks are omitted rather than replaced by invented text."
+    },
+    {
+      "id": "rear_keyholes",
+      "description": "Preserve assumed rear aperture centers X=+-38 mm. Each has a 4 mm-radius lower bulb centered at Z=41 mm, a 6 mm-wide neck and a 3 mm-radius upper cap centered at Z=48 mm. Rear contour meshes retain actual visual through-holes through the 2 mm wall. Surrounding separate box colliders leave conservative 20 by 25 mm rectangular openings; contour meshes are not convex-hulled. These are visual mounting apertures, not validated fastener fits. No mating screw dimensions or standard-fit class were supplied. No generic connector standard is applicable to this custom drawer; mounting hardware compatibility remains unresolved."
+    },
+    {
+      "id": "mass_allocation",
+      "description": "Assign the measured 0.12 kg once to the complete shell link and 0.01 kg once to the complete drawer link. Do not assign either measured mass independently to each visual or collision shape. Centers of mass and inertia were not measured. Simulator-derived inertia is an implementation approximation, and invisible colliders do not imply additional measured mass."
+    },
+    {
+      "id": "contact_model",
+      "description": "Simulation friction 0.15 is an independent assumption, not derived from either measured force. For comparison with the supplied run, use equal static/dynamic friction, zero restitution and disabled articulation self-collision, and record those execution settings. This schema cannot independently enforce all those settings. Nominal casing inner width and drawer outer width both equal 104 mm; actual clearance, deformation and contact fit remain unknown. No claim is made about real sliding resistance, binding, wear, stops or directional force behavior."
+    },
+    {
+      "id": "motion_protocol",
+      "description": "Only the shell is fixed. drawer_slide is a Y-axis prismatic joint, q=0 closed and q=-0.08 m outward. Preserve stiffness 100, damping 2, effort bound 2 N, duration 4 s and tolerance 1 mm. The supplied v0003 report records actual PhysX effort-driven execution of the preceding candidate: final -0.07999981194734573 m, settled error 1.8805265426802276e-7 m, 960 steps, with articulation self-collision disabled. This is supplied execution evidence, not a new Agent tool execution or manual pose. Although this revision changes visual geometry only and retains the colliders, rerun the unchanged bounded protocol to associate results and captures with the new candidate. Record actual endpoint, effort saturation and contact warnings. Coordinate success does not validate latching, grasping, insertion, real contact fit or measured-force fidelity."
+    },
+    {
+      "id": "appearance",
+      "description": "Material colors, roughness and opacity are rendering assumptions based on the supplied photographs, not measured optical properties. Tray opacity remains 0.035; molded edges remain 0.18. The revised pull has its own transparent material with opacity 0.035 and roughness 0.22. Do not make the pull opaque, omit its face, fill the aperture or hide artifacts by making it completely invisible. Validate the actually bound transparent shader, face normals, edge normals and shadow/transmission behavior. Color and opacity declarations alone do not establish renderer-supported transmission."
+    },
+    {
+      "id": "inspection_protocol",
+      "description": "Camera entries specify framing only; they cannot specify articulation state or capture ordering in this schema. First capture the closed assembled, front, rear and capsule views at q=0. Then run outward_80mm_visualization and, BEFORE any reset, capture open_three_quarter and open_pull_closeup at its successful endpoint. Log actual drawer_slide position in each capture record; reject an open capture at q=0, as occurred in the supplied v0003 report. Require positions near -0.08 m within the unchanged 1 mm coordinate tolerance. The open pull framing is centered at its displaced location and includes the complete pull. Use a contrasting neutral background, broad soft light and restrained specular highlights so the transmitted background, molded border and clear aperture can be distinguished. Capture creation, shader inspection and lighting changes require execution support not available in this response. They remain pending rather than claimed completed."
+    },
+    {
+      "id": "optical_transmission",
+      "description": "Supervised delivery correction after four retained API-generated candidates. Isaac native OmniGlass dielectric (IOR 1.49, near-neutral transmission, attenuation depth 0.1 m, thin-walled) is an optical appearance assumption, not a measurement. Existing PreviewSurface values remain fallback. Open inspection views explicitly pose drawer_slide at -0.08 m; these captures are visual evidence only. The effort probe remains independent."
+    }
+  ],
+  "materials": [
+    {
+      "id": "ochre",
+      "color_srgb": [
+        0.64,
+        0.405,
+        0.195
+      ],
+      "roughness": 0.36,
+      "metallic": 0,
+      "opacity": 1,
+      "source": [
+        "image:photo_09",
+        "image:photo_12",
+        "image:photo_13",
+        "assumption:appearance"
+      ]
+    },
+    {
+      "id": "ochre_relief",
+      "color_srgb": [
+        0.64,
+        0.405,
+        0.195
+      ],
+      "roughness": 0.29,
+      "metallic": 0,
+      "opacity": 1,
+      "source": [
+        "image:photo_10",
+        "image:photo_13",
+        "assumption:shell_details"
+      ]
+    },
+    {
+      "id": "clear_white",
+      "color_srgb": [
+        0.98,
+        0.99,
+        0.99
+      ],
+      "roughness": 0.06,
+      "metallic": 0,
+      "opacity": 0.035,
+      "source": [
+        "image:photo_02",
+        "image:photo_05",
+        "image:photo_08",
+        "assumption:appearance",
+        "assumption:optical_transmission"
+      ],
+      "dielectric": {
+        "ior": 1.49,
+        "transmission_color": [
+          0.98,
+          0.99,
+          1.0
+        ],
+        "attenuation_distance_m": 0.1,
+        "thin_walled": true
+      }
+    },
+    {
+      "id": "clear_pull",
+      "color_srgb": [
+        0.98,
+        0.99,
+        0.99
+      ],
+      "roughness": 0.22,
+      "metallic": 0,
+      "opacity": 0.035,
+      "source": [
+        "image:photo_05",
+        "image:photo_08",
+        "assumption:pull_revision",
+        "assumption:appearance",
+        "assumption:optical_transmission"
+      ],
+      "dielectric": {
+        "ior": 1.49,
+        "transmission_color": [
+          0.98,
+          0.99,
+          1.0
+        ],
+        "attenuation_distance_m": 0.1,
+        "thin_walled": true
+      }
+    },
+    {
+      "id": "clear_edges",
+      "color_srgb": [
+        0.94,
+        0.98,
+        0.99
+      ],
+      "roughness": 0.12,
+      "metallic": 0,
+      "opacity": 0.18,
+      "source": [
+        "image:photo_05",
+        "image:photo_07",
+        "image:photo_08",
+        "assumption:appearance",
+        "assumption:optical_transmission"
+      ],
+      "dielectric": {
+        "ior": 1.49,
+        "transmission_color": [
+          0.98,
+          0.99,
+          1.0
+        ],
+        "attenuation_distance_m": 0.1,
+        "thin_walled": true
+      }
+    },
+    {
+      "id": "invisible_contact",
+      "color_srgb": [
+        1,
+        1,
+        1
+      ],
+      "roughness": 0,
+      "metallic": 0,
+      "opacity": 0,
+      "source": [
+        "assumption:drawer_geometry",
+        "assumption:contact_model"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "shell",
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "mass_property": "shell_mass",
+      "friction_property": "simulation_friction",
+      "shapes": [
+        {
+          "id": "shell_bottom",
+          "kind": "box",
+          "center_m": [
+            0,
+            0,
+            0.001
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            0.104,
+            0.161,
+            0.002
+          ],
+          "material": "ochre",
+          "collision": "convex",
+          "bounds_group": "shell_envelope",
+          "source": [
+            "input:shell_wall",
+            "input:shell_depth",
+            "assumption:shell_details"
+          ]
+        },
+        {
+          "id": "shell_top",
+          "kind": "box",
+          "center_m": [
+            0,
+            0,
+            0.059
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            0.104,
+            0.161,
+            0.002
+          ],
+          "material": "ochre",
+          "collision": "convex",
+          "bounds_group": "shell_envelope",
+          "source": [
+            "input:shell_wall",
+            "input:shell_height",
+            "assumption:shell_details"
+          ]
+        },
+        {
+          "id": "shell_sides",
+          "kind": "box",
+          "center_m": [
+            -0.053,
+            0,
+            0.03
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            0.002,
+            0.161,
+            0.056
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.106,
+              0,
+              0
+            ]
+          ],
+          "material": "ochre",
+          "collision": "convex",
+          "bounds_group": "shell_envelope",
+          "source": [
+            "input:shell_width",
+            "input:shell_wall",
+            "assumption:shell_details"
+          ]
+        },
+        {
+          "id": "rounded_long_edges",
+          "kind": "cylinder",
+          "center_m": [
+            -0.052,
+            0,
+            0.002
+          ],
+          "rpy_rad": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "radius_m": 0.002,
+          "height_m": 0.161,
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.104,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0.056
+            ],
+            [
+              0.104,
+              0,
+              0.056
+            ]
+          ],
+          "material": "ochre",
+          "collision": "convex",
+          "bounds_group": "shell_envelope",
+          "source": [
+            "image:photo_01",
+            "image:photo_11",
+            "assumption:shell_details"
+          ]
+        },
+        {
+          "id": "rounded_front_rim",
+          "kind": "tube",
+          "center_m": [
+            0,
+            0,
+            0
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "radius_m": 0.001,
+          "path_m": [
+            [
+              -0.051,
+              -0.0795,
+              0.001
+            ],
+            [
+              0.051,
+              -0.0795,
+              0.001
+            ],
+            [
+              0.051765367,
+              -0.0795,
+              0.001152241
+            ],
+            [
+              0.052414214,
+              -0.0795,
+              0.001585786
+            ],
+            [
+              0.052847759,
+              -0.0795,
+              0.002234633
+            ],
+            [
+              0.053,
+              -0.0795,
+              0.003
+            ],
+            [
+              0.053,
+              -0.0795,
+              0.057
+            ],
+            [
+              0.052847759,
+              -0.0795,
+              0.057765367
+            ],
+            [
+              0.052414214,
+              -0.0795,
+              0.058414214
+            ],
+            [
+              0.051765367,
+              -0.0795,
+              0.058847759
+            ],
+            [
+              0.051,
+              -0.0795,
+              0.059
+            ],
+            [
+              -0.051,
+              -0.0795,
+              0.059
+            ],
+            [
+              -0.051765367,
+              -0.0795,
+              0.058847759
+            ],
+            [
+              -0.052414214,
+              -0.0795,
+              0.058414214
+            ],
+            [
+              -0.052847759,
+              -0.0795,
+              0.057765367
+            ],
+            [
+              -0.053,
+              -0.0795,
+              0.057
+            ],
+            [
+              -0.053,
+              -0.0795,
+              0.003
+            ],
+            [
+              -0.052847759,
+              -0.0795,
+              0.002234633
+            ],
+            [
+              -0.052414214,
+              -0.0795,
+              0.001585786
+            ],
+            [
+              -0.051765367,
+              -0.0795,
+              0.001152241
+            ],
+            [
+              -0.051,
+              -0.0795,
+              0.001
+            ]
+          ],
+          "material": "ochre",
+          "collision": "none",
+          "bounds_group": "shell_envelope",
+          "source": [
+            "image:photo_02",
+            "image:photo_11",
+            "assumption:shell_details"
+          ]
+        },
+        {
+          "id": "rear_lower",
+          "kind": "box",
+          "center_m": [
+            0,
+            0.0795,
+            0.016
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            0.104,
+            0.002,
+            0.028
+          ],
+          "material": "ochre",
+          "collision": "convex",
+          "bounds_group": "shell_envelope",
+          "source": [
+            "input:shell_wall",
+            "assumption:rear_keyholes"
+          ]
+        },
+        {
+          "id": "rear_upper",
+          "kind": "box",
+          "center_m": [
+            0,
+            0.0795,
+            0.0565
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            0.104,
+            0.002,
+            0.003
+          ],
+          "material": "ochre",
+          "collision": "convex",
+          "bounds_group": "shell_envelope",
+          "source": [
+            "input:shell_wall",
+            "assumption:rear_keyholes"
+          ]
+        },
+        {
+          "id": "rear_middle",
+          "kind": "box",
+          "center_m": [
+            0,
+            0.0795,
+            0.0425
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            0.056,
+            0.002,
+            0.025
+          ],
+          "material": "ochre",
+          "collision": "convex",
+          "bounds_group": "shell_envelope",
+          "source": [
+            "assumption:rear_keyholes"
+          ]
+        },
+        {
+          "id": "rear_edges",
+          "kind": "box",
+          "center_m": [
+            -0.05,
+            0.0795,
+            0.0425
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            0.004,
+            0.002,
+            0.025
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.1,
+              0,
+              0
+            ]
+          ],
+          "material": "ochre",
+          "collision": "convex",
+          "bounds_group": "shell_envelope",
+          "source": [
+            "assumption:rear_keyholes"
+          ]
+        },
+        {
+          "id": "keyhole_right_halves",
+          "kind": "mesh",
+          "center_m": [
+            -0.038,
+            0.0795,
+            0
+          ],
+          "rpy_rad": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.076,
+              0,
+              0
+            ]
+          ],
+          "material": "ochre",
+          "collision": "none",
+          "bounds_group": "shell_envelope",
+          "vertices_m": [
+            [
+              0.01,
+              0.055,
+              -0.001
+            ],
+            [
+              0.01,
+              0.041,
+              -0.001
+            ],
+            [
+              0.004,
+              0.041,
+              -0.001
+            ],
+            [
+              0.003923141,
+              0.041780361,
+              -0.001
+            ],
+            [
+              0.003695518,
+              0.042530734,
+              -0.001
+            ],
+            [
+              0.003325878,
+              0.043222281,
+              -0.001
+            ],
+            [
+              0.003,
+              0.043645751,
+              -0.001
+            ],
+            [
+              0.003,
+              0.048,
+              -0.001
+            ],
+            [
+              0.002942356,
+              0.048585271,
+              -0.001
+            ],
+            [
+              0.002771639,
+              0.04914805,
+              -0.001
+            ],
+            [
+              0.002494409,
+              0.049666711,
+              -0.001
+            ],
+            [
+              0.00212132,
+              0.05012132,
+              -0.001
+            ],
+            [
+              0.001666711,
+              0.050494409,
+              -0.001
+            ],
+            [
+              0.00114805,
+              0.050771639,
+              -0.001
+            ],
+            [
+              0.000585271,
+              0.050942356,
+              -0.001
+            ],
+            [
+              0,
+              0.051,
+              -0.001
+            ],
+            [
+              0,
+              0.055,
+              -0.001
+            ],
+            [
+              0.01,
+              0.03,
+              -0.001
+            ],
+            [
+              0,
+              0.03,
+              -0.001
+            ],
+            [
+              0,
+              0.037,
+              -0.001
+            ],
+            [
+              0.000780361,
+              0.037076859,
+              -0.001
+            ],
+            [
+              0.001530734,
+              0.037304482,
+              -0.001
+            ],
+            [
+              0.002222281,
+              0.037674122,
+              -0.001
+            ],
+            [
+              0.002828427,
+              0.038171573,
+              -0.001
+            ],
+            [
+              0.003325878,
+              0.038777719,
+              -0.001
+            ],
+            [
+              0.003695518,
+              0.039469266,
+              -0.001
+            ],
+            [
+              0.003923141,
+              0.040219639,
+              -0.001
+            ],
+            [
+              0.004,
+              0.041,
+              -0.001
+            ],
+            [
+              0.01,
+              0.041,
+              -0.001
+            ],
+            [
+              0.01,
+              0.055,
+              0.001
+            ],
+            [
+              0.01,
+              0.041,
+              0.001
+            ],
+            [
+              0.004,
+              0.041,
+              0.001
+            ],
+            [
+              0.003923141,
+              0.041780361,
+              0.001
+            ],
+            [
+              0.003695518,
+              0.042530734,
+              0.001
+            ],
+            [
+              0.003325878,
+              0.043222281,
+              0.001
+            ],
+            [
+              0.003,
+              0.043645751,
+              0.001
+            ],
+            [
+              0.003,
+              0.048,
+              0.001
+            ],
+            [
+              0.002942356,
+              0.048585271,
+              0.001
+            ],
+            [
+              0.002771639,
+              0.04914805,
+              0.001
+            ],
+            [
+              0.002494409,
+              0.049666711,
+              0.001
+            ],
+            [
+              0.00212132,
+              0.05012132,
+              0.001
+            ],
+            [
+              0.001666711,
+              0.050494409,
+              0.001
+            ],
+            [
+              0.00114805,
+              0.050771639,
+              0.001
+            ],
+            [
+              0.000585271,
+              0.050942356,
+              0.001
+            ],
+            [
+              0,
+              0.051,
+              0.001
+            ],
+            [
+              0,
+              0.055,
+              0.001
+            ],
+            [
+              0.01,
+              0.03,
+              0.001
+            ],
+            [
+              0,
+              0.03,
+              0.001
+            ],
+            [
+              0,
+              0.037,
+              0.001
+            ],
+            [
+              0.000780361,
+              0.037076859,
+              0.001
+            ],
+            [
+              0.001530734,
+              0.037304482,
+              0.001
+            ],
+            [
+              0.002222281,
+              0.037674122,
+              0.001
+            ],
+            [
+              0.002828427,
+              0.038171573,
+              0.001
+            ],
+            [
+              0.003325878,
+              0.038777719,
+              0.001
+            ],
+            [
+              0.003695518,
+              0.039469266,
+              0.001
+            ],
+            [
+              0.003923141,
+              0.040219639,
+              0.001
+            ],
+            [
+              0.004,
+              0.041,
+              0.001
+            ],
+            [
+              0.01,
+              0.041,
+              0.001
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              0,
+              5,
+              6
+            ],
+            [
+              0,
+              6,
+              7
+            ],
+            [
+              0,
+              7,
+              8
+            ],
+            [
+              0,
+              8,
+              9
+            ],
+            [
+              0,
+              9,
+              10
+            ],
+            [
+              0,
+              10,
+              11
+            ],
+            [
+              0,
+              11,
+              12
+            ],
+            [
+              0,
+              12,
+              13
+            ],
+            [
+              0,
+              13,
+              14
+            ],
+            [
+              0,
+              14,
+              15
+            ],
+            [
+              0,
+              15,
+              16
+            ],
+            [
+              17,
+              18,
+              19
+            ],
+            [
+              17,
+              19,
+              20
+            ],
+            [
+              17,
+              20,
+              21
+            ],
+            [
+              17,
+              21,
+              22
+            ],
+            [
+              17,
+              22,
+              23
+            ],
+            [
+              17,
+              23,
+              24
+            ],
+            [
+              17,
+              24,
+              25
+            ],
+            [
+              17,
+              25,
+              26
+            ],
+            [
+              17,
+              26,
+              27
+            ],
+            [
+              17,
+              27,
+              28
+            ],
+            [
+              29,
+              31,
+              30
+            ],
+            [
+              29,
+              32,
+              31
+            ],
+            [
+              29,
+              33,
+              32
+            ],
+            [
+              29,
+              34,
+              33
+            ],
+            [
+              29,
+              35,
+              34
+            ],
+            [
+              29,
+              36,
+              35
+            ],
+            [
+              29,
+              37,
+              36
+            ],
+            [
+              29,
+              38,
+              37
+            ],
+            [
+              29,
+              39,
+              38
+            ],
+            [
+              29,
+              40,
+              39
+            ],
+            [
+              29,
+              41,
+              40
+            ],
+            [
+              29,
+              42,
+              41
+            ],
+            [
+              29,
+              43,
+              42
+            ],
+            [
+              29,
+              44,
+              43
+            ],
+            [
+              29,
+              45,
+              44
+            ],
+            [
+              46,
+              48,
+              47
+            ],
+            [
+              46,
+              49,
+              48
+            ],
+            [
+              46,
+              50,
+              49
+            ],
+            [
+              46,
+              51,
+              50
+            ],
+            [
+              46,
+              52,
+              51
+            ],
+            [
+              46,
+              53,
+              52
+            ],
+            [
+              46,
+              54,
+              53
+            ],
+            [
+              46,
+              55,
+              54
+            ],
+            [
+              46,
+              56,
+              55
+            ],
+            [
+              46,
+              57,
+              56
+            ],
+            [
+              2,
+              31,
+              32
+            ],
+            [
+              2,
+              32,
+              3
+            ],
+            [
+              3,
+              32,
+              33
+            ],
+            [
+              3,
+              33,
+              4
+            ],
+            [
+              4,
+              33,
+              34
+            ],
+            [
+              4,
+              34,
+              5
+            ],
+            [
+              5,
+              34,
+              35
+            ],
+            [
+              5,
+              35,
+              6
+            ],
+            [
+              6,
+              35,
+              36
+            ],
+            [
+              6,
+              36,
+              7
+            ],
+            [
+              7,
+              36,
+              37
+            ],
+            [
+              7,
+              37,
+              8
+            ],
+            [
+              8,
+              37,
+              38
+            ],
+            [
+              8,
+              38,
+              9
+            ],
+            [
+              9,
+              38,
+              39
+            ],
+            [
+              9,
+              39,
+              10
+            ],
+            [
+              10,
+              39,
+              40
+            ],
+            [
+              10,
+              40,
+              11
+            ],
+            [
+              11,
+              40,
+              41
+            ],
+            [
+              11,
+              41,
+              12
+            ],
+            [
+              12,
+              41,
+              42
+            ],
+            [
+              12,
+              42,
+              13
+            ],
+            [
+              13,
+              42,
+              43
+            ],
+            [
+              13,
+              43,
+              14
+            ],
+            [
+              14,
+              43,
+              44
+            ],
+            [
+              14,
+              44,
+              15
+            ],
+            [
+              19,
+              48,
+              49
+            ],
+            [
+              19,
+              49,
+              20
+            ],
+            [
+              20,
+              49,
+              50
+            ],
+            [
+              20,
+              50,
+              21
+            ],
+            [
+              21,
+              50,
+              51
+            ],
+            [
+              21,
+              51,
+              22
+            ],
+            [
+              22,
+              51,
+              52
+            ],
+            [
+              22,
+              52,
+              23
+            ],
+            [
+              23,
+              52,
+              53
+            ],
+            [
+              23,
+              53,
+              24
+            ],
+            [
+              24,
+              53,
+              54
+            ],
+            [
+              24,
+              54,
+              25
+            ],
+            [
+              25,
+              54,
+              55
+            ],
+            [
+              25,
+              55,
+              26
+            ],
+            [
+              26,
+              55,
+              56
+            ],
+            [
+              26,
+              56,
+              27
+            ]
+          ],
+          "source": [
+            "image:photo_11",
+            "image:photo_12",
+            "assumption:rear_keyholes"
+          ]
+        },
+        {
+          "id": "keyhole_left_halves",
+          "kind": "mesh",
+          "center_m": [
+            -0.038,
+            0.0795,
+            0
+          ],
+          "rpy_rad": [
+            1.5707963267948966,
+            0,
+            3.141592653589793
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.076,
+              0,
+              0
+            ]
+          ],
+          "material": "ochre",
+          "collision": "none",
+          "bounds_group": "shell_envelope",
+          "vertices_m": [
+            [
+              0.01,
+              0.055,
+              -0.001
+            ],
+            [
+              0.01,
+              0.041,
+              -0.001
+            ],
+            [
+              0.004,
+              0.041,
+              -0.001
+            ],
+            [
+              0.003923141,
+              0.041780361,
+              -0.001
+            ],
+            [
+              0.003695518,
+              0.042530734,
+              -0.001
+            ],
+            [
+              0.003325878,
+              0.043222281,
+              -0.001
+            ],
+            [
+              0.003,
+              0.043645751,
+              -0.001
+            ],
+            [
+              0.003,
+              0.048,
+              -0.001
+            ],
+            [
+              0.002942356,
+              0.048585271,
+              -0.001
+            ],
+            [
+              0.002771639,
+              0.04914805,
+              -0.001
+            ],
+            [
+              0.002494409,
+              0.049666711,
+              -0.001
+            ],
+            [
+              0.00212132,
+              0.05012132,
+              -0.001
+            ],
+            [
+              0.001666711,
+              0.050494409,
+              -0.001
+            ],
+            [
+              0.00114805,
+              0.050771639,
+              -0.001
+            ],
+            [
+              0.000585271,
+              0.050942356,
+              -0.001
+            ],
+            [
+              0,
+              0.051,
+              -0.001
+            ],
+            [
+              0,
+              0.055,
+              -0.001
+            ],
+            [
+              0.01,
+              0.03,
+              -0.001
+            ],
+            [
+              0,
+              0.03,
+              -0.001
+            ],
+            [
+              0,
+              0.037,
+              -0.001
+            ],
+            [
+              0.000780361,
+              0.037076859,
+              -0.001
+            ],
+            [
+              0.001530734,
+              0.037304482,
+              -0.001
+            ],
+            [
+              0.002222281,
+              0.037674122,
+              -0.001
+            ],
+            [
+              0.002828427,
+              0.038171573,
+              -0.001
+            ],
+            [
+              0.003325878,
+              0.038777719,
+              -0.001
+            ],
+            [
+              0.003695518,
+              0.039469266,
+              -0.001
+            ],
+            [
+              0.003923141,
+              0.040219639,
+              -0.001
+            ],
+            [
+              0.004,
+              0.041,
+              -0.001
+            ],
+            [
+              0.01,
+              0.041,
+              -0.001
+            ],
+            [
+              0.01,
+              0.055,
+              0.001
+            ],
+            [
+              0.01,
+              0.041,
+              0.001
+            ],
+            [
+              0.004,
+              0.041,
+              0.001
+            ],
+            [
+              0.003923141,
+              0.041780361,
+              0.001
+            ],
+            [
+              0.003695518,
+              0.042530734,
+              0.001
+            ],
+            [
+              0.003325878,
+              0.043222281,
+              0.001
+            ],
+            [
+              0.003,
+              0.043645751,
+              0.001
+            ],
+            [
+              0.003,
+              0.048,
+              0.001
+            ],
+            [
+              0.002942356,
+              0.048585271,
+              0.001
+            ],
+            [
+              0.002771639,
+              0.04914805,
+              0.001
+            ],
+            [
+              0.002494409,
+              0.049666711,
+              0.001
+            ],
+            [
+              0.00212132,
+              0.05012132,
+              0.001
+            ],
+            [
+              0.001666711,
+              0.050494409,
+              0.001
+            ],
+            [
+              0.00114805,
+              0.050771639,
+              0.001
+            ],
+            [
+              0.000585271,
+              0.050942356,
+              0.001
+            ],
+            [
+              0,
+              0.051,
+              0.001
+            ],
+            [
+              0,
+              0.055,
+              0.001
+            ],
+            [
+              0.01,
+              0.03,
+              0.001
+            ],
+            [
+              0,
+              0.03,
+              0.001
+            ],
+            [
+              0,
+              0.037,
+              0.001
+            ],
+            [
+              0.000780361,
+              0.037076859,
+              0.001
+            ],
+            [
+              0.001530734,
+              0.037304482,
+              0.001
+            ],
+            [
+              0.002222281,
+              0.037674122,
+              0.001
+            ],
+            [
+              0.002828427,
+              0.038171573,
+              0.001
+            ],
+            [
+              0.003325878,
+              0.038777719,
+              0.001
+            ],
+            [
+              0.003695518,
+              0.039469266,
+              0.001
+            ],
+            [
+              0.003923141,
+              0.040219639,
+              0.001
+            ],
+            [
+              0.004,
+              0.041,
+              0.001
+            ],
+            [
+              0.01,
+              0.041,
+              0.001
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              0,
+              5,
+              6
+            ],
+            [
+              0,
+              6,
+              7
+            ],
+            [
+              0,
+              7,
+              8
+            ],
+            [
+              0,
+              8,
+              9
+            ],
+            [
+              0,
+              9,
+              10
+            ],
+            [
+              0,
+              10,
+              11
+            ],
+            [
+              0,
+              11,
+              12
+            ],
+            [
+              0,
+              12,
+              13
+            ],
+            [
+              0,
+              13,
+              14
+            ],
+            [
+              0,
+              14,
+              15
+            ],
+            [
+              0,
+              15,
+              16
+            ],
+            [
+              17,
+              18,
+              19
+            ],
+            [
+              17,
+              19,
+              20
+            ],
+            [
+              17,
+              20,
+              21
+            ],
+            [
+              17,
+              21,
+              22
+            ],
+            [
+              17,
+              22,
+              23
+            ],
+            [
+              17,
+              23,
+              24
+            ],
+            [
+              17,
+              24,
+              25
+            ],
+            [
+              17,
+              25,
+              26
+            ],
+            [
+              17,
+              26,
+              27
+            ],
+            [
+              17,
+              27,
+              28
+            ],
+            [
+              29,
+              31,
+              30
+            ],
+            [
+              29,
+              32,
+              31
+            ],
+            [
+              29,
+              33,
+              32
+            ],
+            [
+              29,
+              34,
+              33
+            ],
+            [
+              29,
+              35,
+              34
+            ],
+            [
+              29,
+              36,
+              35
+            ],
+            [
+              29,
+              37,
+              36
+            ],
+            [
+              29,
+              38,
+              37
+            ],
+            [
+              29,
+              39,
+              38
+            ],
+            [
+              29,
+              40,
+              39
+            ],
+            [
+              29,
+              41,
+              40
+            ],
+            [
+              29,
+              42,
+              41
+            ],
+            [
+              29,
+              43,
+              42
+            ],
+            [
+              29,
+              44,
+              43
+            ],
+            [
+              29,
+              45,
+              44
+            ],
+            [
+              46,
+              48,
+              47
+            ],
+            [
+              46,
+              49,
+              48
+            ],
+            [
+              46,
+              50,
+              49
+            ],
+            [
+              46,
+              51,
+              50
+            ],
+            [
+              46,
+              52,
+              51
+            ],
+            [
+              46,
+              53,
+              52
+            ],
+            [
+              46,
+              54,
+              53
+            ],
+            [
+              46,
+              55,
+              54
+            ],
+            [
+              46,
+              56,
+              55
+            ],
+            [
+              46,
+              57,
+              56
+            ],
+            [
+              2,
+              31,
+              32
+            ],
+            [
+              2,
+              32,
+              3
+            ],
+            [
+              3,
+              32,
+              33
+            ],
+            [
+              3,
+              33,
+              4
+            ],
+            [
+              4,
+              33,
+              34
+            ],
+            [
+              4,
+              34,
+              5
+            ],
+            [
+              5,
+              34,
+              35
+            ],
+            [
+              5,
+              35,
+              6
+            ],
+            [
+              6,
+              35,
+              36
+            ],
+            [
+              6,
+              36,
+              7
+            ],
+            [
+              7,
+              36,
+              37
+            ],
+            [
+              7,
+              37,
+              8
+            ],
+            [
+              8,
+              37,
+              38
+            ],
+            [
+              8,
+              38,
+              9
+            ],
+            [
+              9,
+              38,
+              39
+            ],
+            [
+              9,
+              39,
+              10
+            ],
+            [
+              10,
+              39,
+              40
+            ],
+            [
+              10,
+              40,
+              11
+            ],
+            [
+              11,
+              40,
+              41
+            ],
+            [
+              11,
+              41,
+              12
+            ],
+            [
+              12,
+              41,
+              42
+            ],
+            [
+              12,
+              42,
+              13
+            ],
+            [
+              13,
+              42,
+              43
+            ],
+            [
+              13,
+              43,
+              14
+            ],
+            [
+              14,
+              43,
+              44
+            ],
+            [
+              14,
+              44,
+              15
+            ],
+            [
+              19,
+              48,
+              49
+            ],
+            [
+              19,
+              49,
+              20
+            ],
+            [
+              20,
+              49,
+              50
+            ],
+            [
+              20,
+              50,
+              21
+            ],
+            [
+              21,
+              50,
+              51
+            ],
+            [
+              21,
+              51,
+              22
+            ],
+            [
+              22,
+              51,
+              52
+            ],
+            [
+              22,
+              52,
+              23
+            ],
+            [
+              23,
+              52,
+              53
+            ],
+            [
+              23,
+              53,
+              24
+            ],
+            [
+              24,
+              53,
+              54
+            ],
+            [
+              24,
+              54,
+              25
+            ],
+            [
+              25,
+              54,
+              55
+            ],
+            [
+              25,
+              55,
+              26
+            ],
+            [
+              26,
+              55,
+              56
+            ],
+            [
+              26,
+              56,
+              27
+            ]
+          ],
+          "source": [
+            "image:photo_11",
+            "image:photo_12",
+            "assumption:rear_keyholes"
+          ]
+        },
+        {
+          "id": "top_broad_relief",
+          "kind": "mesh",
+          "center_m": [
+            -0.028,
+            0,
+            0.06
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.056,
+              0,
+              0
+            ]
+          ],
+          "material": "ochre_relief",
+          "collision": "none",
+          "vertices_m": [
+            [
+              -0.011,
+              -0.0775,
+              0
+            ],
+            [
+              0.011,
+              -0.0775,
+              0
+            ],
+            [
+              0.011,
+              0.0775,
+              0
+            ],
+            [
+              -0.011,
+              0.0775,
+              0
+            ],
+            [
+              -0.0105,
+              -0.077,
+              0.0012
+            ],
+            [
+              0.0105,
+              -0.077,
+              0.0012
+            ],
+            [
+              0.0105,
+              0.077,
+              0.0012
+            ],
+            [
+              -0.0105,
+              0.077,
+              0.0012
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              4,
+              6,
+              7
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              5,
+              4
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              7,
+              6
+            ],
+            [
+              3,
+              0,
+              4
+            ],
+            [
+              3,
+              4,
+              7
+            ]
+          ],
+          "source": [
+            "image:photo_01",
+            "image:photo_13",
+            "assumption:shell_details"
+          ]
+        },
+        {
+          "id": "bottom_broad_relief",
+          "kind": "mesh",
+          "center_m": [
+            -0.043,
+            0,
+            0
+          ],
+          "rpy_rad": [
+            3.141592653589793,
+            0,
+            0
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.043,
+              0,
+              0
+            ],
+            [
+              0.086,
+              0,
+              0
+            ]
+          ],
+          "material": "ochre_relief",
+          "collision": "none",
+          "vertices_m": [
+            [
+              -0.007,
+              -0.0775,
+              0
+            ],
+            [
+              0.007,
+              -0.0775,
+              0
+            ],
+            [
+              0.007,
+              0.0775,
+              0
+            ],
+            [
+              -0.007,
+              0.0775,
+              0
+            ],
+            [
+              -0.0065,
+              -0.077,
+              0.0012
+            ],
+            [
+              0.0065,
+              -0.077,
+              0.0012
+            ],
+            [
+              0.0065,
+              0.077,
+              0.0012
+            ],
+            [
+              -0.0065,
+              0.077,
+              0.0012
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              4,
+              6,
+              7
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              5,
+              4
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              7,
+              6
+            ],
+            [
+              3,
+              0,
+              4
+            ],
+            [
+              3,
+              4,
+              7
+            ]
+          ],
+          "source": [
+            "image:photo_10",
+            "assumption:shell_details"
+          ]
+        },
+        {
+          "id": "right_side_relief",
+          "kind": "mesh",
+          "center_m": [
+            0.054,
+            0,
+            0.01
+          ],
+          "rpy_rad": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0.04
+            ]
+          ],
+          "material": "ochre_relief",
+          "collision": "none",
+          "vertices_m": [
+            [
+              -0.007,
+              -0.0775,
+              0
+            ],
+            [
+              0.007,
+              -0.0775,
+              0
+            ],
+            [
+              0.007,
+              0.0775,
+              0
+            ],
+            [
+              -0.007,
+              0.0775,
+              0
+            ],
+            [
+              -0.0065,
+              -0.077,
+              0.0012
+            ],
+            [
+              0.0065,
+              -0.077,
+              0.0012
+            ],
+            [
+              0.0065,
+              0.077,
+              0.0012
+            ],
+            [
+              -0.0065,
+              0.077,
+              0.0012
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              4,
+              6,
+              7
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              5,
+              4
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              7,
+              6
+            ],
+            [
+              3,
+              0,
+              4
+            ],
+            [
+              3,
+              4,
+              7
+            ]
+          ],
+          "source": [
+            "image:photo_02",
+            "image:photo_09",
+            "assumption:shell_details"
+          ]
+        },
+        {
+          "id": "left_side_relief",
+          "kind": "mesh",
+          "center_m": [
+            -0.054,
+            0,
+            0.01
+          ],
+          "rpy_rad": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0.04
+            ]
+          ],
+          "material": "ochre_relief",
+          "collision": "none",
+          "vertices_m": [
+            [
+              -0.007,
+              -0.0775,
+              0
+            ],
+            [
+              0.007,
+              -0.0775,
+              0
+            ],
+            [
+              0.007,
+              0.0775,
+              0
+            ],
+            [
+              -0.007,
+              0.0775,
+              0
+            ],
+            [
+              -0.0065,
+              -0.077,
+              0.0012
+            ],
+            [
+              0.0065,
+              -0.077,
+              0.0012
+            ],
+            [
+              0.0065,
+              0.077,
+              0.0012
+            ],
+            [
+              -0.0065,
+              0.077,
+              0.0012
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              4,
+              6,
+              7
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              5,
+              4
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              7,
+              6
+            ],
+            [
+              3,
+              0,
+              4
+            ],
+            [
+              3,
+              4,
+              7
+            ]
+          ],
+          "source": [
+            "image:photo_04",
+            "assumption:shell_details"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drawer",
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "mass_property": "drawer_mass",
+      "friction_property": "simulation_friction",
+      "shapes": [
+        {
+          "id": "tray_continuous_visual",
+          "kind": "mesh",
+          "center_m": [
+            0,
+            0,
+            0
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "material": "clear_white",
+          "collision": "none",
+          "bounds_group": "drawer_envelope",
+          "vertices_m": [
+            [
+              -0.052,
+              -0.0805,
+              0.002
+            ],
+            [
+              0.052,
+              -0.0805,
+              0.002
+            ],
+            [
+              0.052,
+              0.0572867965644036,
+              0.002
+            ],
+            [
+              -0.052,
+              0.0572867965644036,
+              0.002
+            ],
+            [
+              -0.052,
+              -0.0805,
+              0.054
+            ],
+            [
+              0.052,
+              -0.0805,
+              0.054
+            ],
+            [
+              0.052,
+              0.0572867965644036,
+              0.054
+            ],
+            [
+              -0.052,
+              0.0572867965644036,
+              0.054
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              0,
+              4,
+              7
+            ],
+            [
+              0,
+              7,
+              3
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              3,
+              7,
+              6
+            ],
+            [
+              3,
+              6,
+              2
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              5,
+              4
+            ]
+          ],
+          "source": [
+            "image:photo_05",
+            "image:photo_06",
+            "image:photo_07",
+            "assumption:drawer_geometry"
+          ]
+        },
+        {
+          "id": "tray_bottom_contact",
+          "kind": "box",
+          "center_m": [
+            0,
+            -0.0116066017177982,
+            0.0025
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            0.104,
+            0.1377867965644036,
+            0.001
+          ],
+          "material": "invisible_contact",
+          "collision": "convex",
+          "bounds_group": "drawer_envelope",
+          "source": [
+            "input:drawer_width",
+            "input:drawer_depth",
+            "assumption:drawer_geometry"
+          ]
+        },
+        {
+          "id": "tray_side_contacts",
+          "kind": "box",
+          "center_m": [
+            -0.0515,
+            -0.0116066017177982,
+            0.0285
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            0.001,
+            0.1377867965644036,
+            0.051
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.103,
+              0,
+              0
+            ]
+          ],
+          "material": "invisible_contact",
+          "collision": "convex",
+          "bounds_group": "drawer_envelope",
+          "source": [
+            "input:drawer_width",
+            "input:drawer_height",
+            "assumption:drawer_geometry"
+          ]
+        },
+        {
+          "id": "tray_back_contact",
+          "kind": "box",
+          "center_m": [
+            0,
+            0.0567867965644036,
+            0.0285
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            0.102,
+            0.001,
+            0.051
+          ],
+          "material": "invisible_contact",
+          "collision": "convex",
+          "bounds_group": "drawer_envelope",
+          "source": [
+            "image:photo_05",
+            "assumption:drawer_geometry"
+          ]
+        },
+        {
+          "id": "tray_front_contact",
+          "kind": "box",
+          "center_m": [
+            0,
+            -0.08,
+            0.0285
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            0.102,
+            0.001,
+            0.051
+          ],
+          "material": "invisible_contact",
+          "collision": "convex",
+          "bounds_group": "drawer_envelope",
+          "source": [
+            "image:photo_06",
+            "image:photo_07",
+            "assumption:drawer_geometry"
+          ]
+        },
+        {
+          "id": "planar_strip_capsule_pull",
+          "kind": "mesh",
+          "center_m": [
+            0,
+            -0.0907530483272049,
+            0.0430398448916085
+          ],
+          "rpy_rad": [
+            0.7853981633974483,
+            0,
+            0
+          ],
+          "material": "clear_pull",
+          "collision": "none",
+          "bounds_group": "drawer_envelope",
+          "vertices_m": [
+            [
+              -0.052,
+              -0.004,
+              0.0005
+            ],
+            [
+              -0.004,
+              -0.004,
+              0.0005
+            ],
+            [
+              0.004,
+              -0.004,
+              0.0005
+            ],
+            [
+              0.052,
+              -0.004,
+              0.0005
+            ],
+            [
+              -0.052,
+              -0.003695518,
+              0.0005
+            ],
+            [
+              -0.005530734,
+              -0.003695518,
+              0.0005
+            ],
+            [
+              0.005530734,
+              -0.003695518,
+              0.0005
+            ],
+            [
+              0.052,
+              -0.003695518,
+              0.0005
+            ],
+            [
+              -0.052,
+              -0.002828427,
+              0.0005
+            ],
+            [
+              -0.006828427,
+              -0.002828427,
+              0.0005
+            ],
+            [
+              0.006828427,
+              -0.002828427,
+              0.0005
+            ],
+            [
+              0.052,
+              -0.002828427,
+              0.0005
+            ],
+            [
+              -0.052,
+              -0.001530734,
+              0.0005
+            ],
+            [
+              -0.007695518,
+              -0.001530734,
+              0.0005
+            ],
+            [
+              0.007695518,
+              -0.001530734,
+              0.0005
+            ],
+            [
+              0.052,
+              -0.001530734,
+              0.0005
+            ],
+            [
+              -0.052,
+              0,
+              0.0005
+            ],
+            [
+              -0.008,
+              0,
+              0.0005
+            ],
+            [
+              0.008,
+              0,
+              0.0005
+            ],
+            [
+              0.052,
+              0,
+              0.0005
+            ],
+            [
+              -0.052,
+              0.001530734,
+              0.0005
+            ],
+            [
+              -0.007695518,
+              0.001530734,
+              0.0005
+            ],
+            [
+              0.007695518,
+              0.001530734,
+              0.0005
+            ],
+            [
+              0.052,
+              0.001530734,
+              0.0005
+            ],
+            [
+              -0.052,
+              0.002828427,
+              0.0005
+            ],
+            [
+              -0.006828427,
+              0.002828427,
+              0.0005
+            ],
+            [
+              0.006828427,
+              0.002828427,
+              0.0005
+            ],
+            [
+              0.052,
+              0.002828427,
+              0.0005
+            ],
+            [
+              -0.052,
+              0.003695518,
+              0.0005
+            ],
+            [
+              -0.005530734,
+              0.003695518,
+              0.0005
+            ],
+            [
+              0.005530734,
+              0.003695518,
+              0.0005
+            ],
+            [
+              0.052,
+              0.003695518,
+              0.0005
+            ],
+            [
+              -0.052,
+              0.004,
+              0.0005
+            ],
+            [
+              -0.004,
+              0.004,
+              0.0005
+            ],
+            [
+              0.004,
+              0.004,
+              0.0005
+            ],
+            [
+              0.052,
+              0.004,
+              0.0005
+            ],
+            [
+              -0.052,
+              -0.015,
+              0.0005
+            ],
+            [
+              -0.004,
+              -0.015,
+              0.0005
+            ],
+            [
+              0.004,
+              -0.015,
+              0.0005
+            ],
+            [
+              0.052,
+              -0.015,
+              0.0005
+            ],
+            [
+              -0.052,
+              0.015,
+              0.0005
+            ],
+            [
+              -0.004,
+              0.015,
+              0.0005
+            ],
+            [
+              0.004,
+              0.015,
+              0.0005
+            ],
+            [
+              0.052,
+              0.015,
+              0.0005
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              5,
+              4
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              7,
+              6
+            ],
+            [
+              4,
+              5,
+              9
+            ],
+            [
+              4,
+              9,
+              8
+            ],
+            [
+              6,
+              7,
+              11
+            ],
+            [
+              6,
+              11,
+              10
+            ],
+            [
+              8,
+              9,
+              13
+            ],
+            [
+              8,
+              13,
+              12
+            ],
+            [
+              10,
+              11,
+              15
+            ],
+            [
+              10,
+              15,
+              14
+            ],
+            [
+              12,
+              13,
+              17
+            ],
+            [
+              12,
+              17,
+              16
+            ],
+            [
+              14,
+              15,
+              19
+            ],
+            [
+              14,
+              19,
+              18
+            ],
+            [
+              16,
+              17,
+              21
+            ],
+            [
+              16,
+              21,
+              20
+            ],
+            [
+              18,
+              19,
+              23
+            ],
+            [
+              18,
+              23,
+              22
+            ],
+            [
+              20,
+              21,
+              25
+            ],
+            [
+              20,
+              25,
+              24
+            ],
+            [
+              22,
+              23,
+              27
+            ],
+            [
+              22,
+              27,
+              26
+            ],
+            [
+              24,
+              25,
+              29
+            ],
+            [
+              24,
+              29,
+              28
+            ],
+            [
+              26,
+              27,
+              31
+            ],
+            [
+              26,
+              31,
+              30
+            ],
+            [
+              28,
+              29,
+              33
+            ],
+            [
+              28,
+              33,
+              32
+            ],
+            [
+              30,
+              31,
+              35
+            ],
+            [
+              30,
+              35,
+              34
+            ],
+            [
+              36,
+              37,
+              1
+            ],
+            [
+              36,
+              1,
+              0
+            ],
+            [
+              37,
+              38,
+              2
+            ],
+            [
+              37,
+              2,
+              1
+            ],
+            [
+              38,
+              39,
+              3
+            ],
+            [
+              38,
+              3,
+              2
+            ],
+            [
+              32,
+              33,
+              41
+            ],
+            [
+              32,
+              41,
+              40
+            ],
+            [
+              33,
+              34,
+              42
+            ],
+            [
+              33,
+              42,
+              41
+            ],
+            [
+              34,
+              35,
+              43
+            ],
+            [
+              34,
+              43,
+              42
+            ]
+          ],
+          "source": [
+            "input:pull_slope_angle",
+            "input:pull_slope_length",
+            "input:capsule_short_axis",
+            "input:capsule_long_axis",
+            "image:photo_08",
+            "assumption:pull_revision"
+          ]
+        },
+        {
+          "id": "pull_side_contacts",
+          "kind": "box",
+          "center_m": [
+            -0.03,
+            -0.0907530483272049,
+            0.0430398448916085
+          ],
+          "rpy_rad": [
+            0.7853981633974483,
+            0,
+            0
+          ],
+          "size_m": [
+            0.044,
+            0.008,
+            0.001
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.06,
+              0,
+              0
+            ]
+          ],
+          "material": "invisible_contact",
+          "collision": "convex",
+          "bounds_group": "drawer_envelope",
+          "source": [
+            "assumption:drawer_geometry",
+            "assumption:contact_model"
+          ]
+        },
+        {
+          "id": "pull_lower_contact",
+          "kind": "box",
+          "center_m": [
+            0,
+            -0.0974705627484771,
+            0.0363223304703363
+          ],
+          "rpy_rad": [
+            0.7853981633974483,
+            0,
+            0
+          ],
+          "size_m": [
+            0.104,
+            0.011,
+            0.001
+          ],
+          "material": "invisible_contact",
+          "collision": "convex",
+          "bounds_group": "drawer_envelope",
+          "source": [
+            "assumption:drawer_geometry",
+            "assumption:contact_model"
+          ]
+        },
+        {
+          "id": "pull_upper_contact",
+          "kind": "box",
+          "center_m": [
+            0,
+            -0.0840355339059327,
+            0.0497573593128807
+          ],
+          "rpy_rad": [
+            0.7853981633974483,
+            0,
+            0
+          ],
+          "size_m": [
+            0.104,
+            0.011,
+            0.001
+          ],
+          "material": "invisible_contact",
+          "collision": "convex",
+          "bounds_group": "drawer_envelope",
+          "source": [
+            "assumption:drawer_geometry",
+            "assumption:contact_model"
+          ]
+        },
+        {
+          "id": "capsule_bore_surface",
+          "kind": "mesh",
+          "center_m": [
+            0,
+            -0.0907530483272049,
+            0.0430398448916085
+          ],
+          "rpy_rad": [
+            0.7853981633974483,
+            0,
+            0
+          ],
+          "material": "clear_edges",
+          "collision": "none",
+          "bounds_group": "drawer_envelope",
+          "vertices_m": [
+            [
+              0.008,
+              0,
+              0.00049
+            ],
+            [
+              0.007695518,
+              0.001530734,
+              0.00049
+            ],
+            [
+              0.006828427,
+              0.002828427,
+              0.00049
+            ],
+            [
+              0.005530734,
+              0.003695518,
+              0.00049
+            ],
+            [
+              0.004,
+              0.004,
+              0.00049
+            ],
+            [
+              -0.004,
+              0.004,
+              0.00049
+            ],
+            [
+              -0.005530734,
+              0.003695518,
+              0.00049
+            ],
+            [
+              -0.006828427,
+              0.002828427,
+              0.00049
+            ],
+            [
+              -0.007695518,
+              0.001530734,
+              0.00049
+            ],
+            [
+              -0.008,
+              0,
+              0.00049
+            ],
+            [
+              -0.007695518,
+              -0.001530734,
+              0.00049
+            ],
+            [
+              -0.006828427,
+              -0.002828427,
+              0.00049
+            ],
+            [
+              -0.005530734,
+              -0.003695518,
+              0.00049
+            ],
+            [
+              -0.004,
+              -0.004,
+              0.00049
+            ],
+            [
+              0.004,
+              -0.004,
+              0.00049
+            ],
+            [
+              0.005530734,
+              -0.003695518,
+              0.00049
+            ],
+            [
+              0.006828427,
+              -0.002828427,
+              0.00049
+            ],
+            [
+              0.007695518,
+              -0.001530734,
+              0.00049
+            ],
+            [
+              0.008,
+              0,
+              -0.0005
+            ],
+            [
+              0.007695518,
+              0.001530734,
+              -0.0005
+            ],
+            [
+              0.006828427,
+              0.002828427,
+              -0.0005
+            ],
+            [
+              0.005530734,
+              0.003695518,
+              -0.0005
+            ],
+            [
+              0.004,
+              0.004,
+              -0.0005
+            ],
+            [
+              -0.004,
+              0.004,
+              -0.0005
+            ],
+            [
+              -0.005530734,
+              0.003695518,
+              -0.0005
+            ],
+            [
+              -0.006828427,
+              0.002828427,
+              -0.0005
+            ],
+            [
+              -0.007695518,
+              0.001530734,
+              -0.0005
+            ],
+            [
+              -0.008,
+              0,
+              -0.0005
+            ],
+            [
+              -0.007695518,
+              -0.001530734,
+              -0.0005
+            ],
+            [
+              -0.006828427,
+              -0.002828427,
+              -0.0005
+            ],
+            [
+              -0.005530734,
+              -0.003695518,
+              -0.0005
+            ],
+            [
+              -0.004,
+              -0.004,
+              -0.0005
+            ],
+            [
+              0.004,
+              -0.004,
+              -0.0005
+            ],
+            [
+              0.005530734,
+              -0.003695518,
+              -0.0005
+            ],
+            [
+              0.006828427,
+              -0.002828427,
+              -0.0005
+            ],
+            [
+              0.007695518,
+              -0.001530734,
+              -0.0005
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              1,
+              19
+            ],
+            [
+              0,
+              19,
+              18
+            ],
+            [
+              1,
+              2,
+              20
+            ],
+            [
+              1,
+              20,
+              19
+            ],
+            [
+              2,
+              3,
+              21
+            ],
+            [
+              2,
+              21,
+              20
+            ],
+            [
+              3,
+              4,
+              22
+            ],
+            [
+              3,
+              22,
+              21
+            ],
+            [
+              4,
+              5,
+              23
+            ],
+            [
+              4,
+              23,
+              22
+            ],
+            [
+              5,
+              6,
+              24
+            ],
+            [
+              5,
+              24,
+              23
+            ],
+            [
+              6,
+              7,
+              25
+            ],
+            [
+              6,
+              25,
+              24
+            ],
+            [
+              7,
+              8,
+              26
+            ],
+            [
+              7,
+              26,
+              25
+            ],
+            [
+              8,
+              9,
+              27
+            ],
+            [
+              8,
+              27,
+              26
+            ],
+            [
+              9,
+              10,
+              28
+            ],
+            [
+              9,
+              28,
+              27
+            ],
+            [
+              10,
+              11,
+              29
+            ],
+            [
+              10,
+              29,
+              28
+            ],
+            [
+              11,
+              12,
+              30
+            ],
+            [
+              11,
+              30,
+              29
+            ],
+            [
+              12,
+              13,
+              31
+            ],
+            [
+              12,
+              31,
+              30
+            ],
+            [
+              13,
+              14,
+              32
+            ],
+            [
+              13,
+              32,
+              31
+            ],
+            [
+              14,
+              15,
+              33
+            ],
+            [
+              14,
+              33,
+              32
+            ],
+            [
+              15,
+              16,
+              34
+            ],
+            [
+              15,
+              34,
+              33
+            ],
+            [
+              16,
+              17,
+              35
+            ],
+            [
+              16,
+              35,
+              34
+            ],
+            [
+              17,
+              0,
+              18
+            ],
+            [
+              17,
+              18,
+              35
+            ]
+          ],
+          "source": [
+            "input:capsule_short_axis",
+            "input:capsule_long_axis",
+            "image:photo_08",
+            "assumption:pull_revision"
+          ]
+        },
+        {
+          "id": "molded_pull_border",
+          "kind": "tube",
+          "center_m": [
+            0,
+            -0.0907530483272049,
+            0.0430398448916085
+          ],
+          "rpy_rad": [
+            0.7853981633974483,
+            0,
+            0
+          ],
+          "radius_m": 0.0003,
+          "path_m": [
+            [
+              -0.049,
+              -0.0135,
+              0.0005
+            ],
+            [
+              0.049,
+              -0.0135,
+              0.0005
+            ],
+            [
+              0.049707107,
+              -0.013207107,
+              0.0005
+            ],
+            [
+              0.05,
+              -0.0125,
+              0.0005
+            ],
+            [
+              0.05,
+              0.0125,
+              0.0005
+            ],
+            [
+              0.049707107,
+              0.013207107,
+              0.0005
+            ],
+            [
+              0.049,
+              0.0135,
+              0.0005
+            ],
+            [
+              -0.049,
+              0.0135,
+              0.0005
+            ],
+            [
+              -0.049707107,
+              0.013207107,
+              0.0005
+            ],
+            [
+              -0.05,
+              0.0125,
+              0.0005
+            ],
+            [
+              -0.05,
+              -0.0125,
+              0.0005
+            ],
+            [
+              -0.049707107,
+              -0.013207107,
+              0.0005
+            ],
+            [
+              -0.049,
+              -0.0135,
+              0.0005
+            ]
+          ],
+          "material": "clear_edges",
+          "collision": "none",
+          "bounds_group": "drawer_envelope",
+          "source": [
+            "image:photo_05",
+            "image:photo_08",
+            "assumption:drawer_geometry"
+          ]
+        },
+        {
+          "id": "pull_cheeks",
+          "kind": "mesh",
+          "center_m": [
+            0,
+            0,
+            0
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "vertices_m": [
+            [
+              -0.052,
+              -0.0805,
+              0.0327867965644036
+            ],
+            [
+              -0.052,
+              -0.1017132034355964,
+              0.0327867965644036
+            ],
+            [
+              -0.052,
+              -0.0805,
+              0.054
+            ],
+            [
+              -0.051,
+              -0.0805,
+              0.0327867965644036
+            ],
+            [
+              -0.051,
+              -0.1017132034355964,
+              0.0327867965644036
+            ],
+            [
+              -0.051,
+              -0.0805,
+              0.054
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              3,
+              4,
+              5
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              4,
+              3
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              5,
+              4
+            ],
+            [
+              2,
+              0,
+              3
+            ],
+            [
+              2,
+              3,
+              5
+            ]
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.103,
+              0,
+              0
+            ]
+          ],
+          "material": "clear_white",
+          "collision": "convex",
+          "bounds_group": "drawer_envelope",
+          "source": [
+            "image:photo_02",
+            "image:photo_04",
+            "image:photo_06",
+            "image:photo_07",
+            "assumption:drawer_geometry"
+          ]
+        },
+        {
+          "id": "side_paired_ribs",
+          "kind": "box",
+          "center_m": [
+            -0.05085,
+            -0.047,
+            0.023
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            0.0007,
+            0.0007,
+            0.04
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0.003,
+              0
+            ],
+            [
+              0,
+              0.034,
+              0
+            ],
+            [
+              0,
+              0.037,
+              0
+            ],
+            [
+              0,
+              0.068,
+              0
+            ],
+            [
+              0,
+              0.071,
+              0
+            ],
+            [
+              0.1017,
+              0,
+              0
+            ],
+            [
+              0.1017,
+              0.003,
+              0
+            ],
+            [
+              0.1017,
+              0.034,
+              0
+            ],
+            [
+              0.1017,
+              0.037,
+              0
+            ],
+            [
+              0.1017,
+              0.068,
+              0
+            ],
+            [
+              0.1017,
+              0.071,
+              0
+            ]
+          ],
+          "material": "clear_edges",
+          "collision": "none",
+          "source": [
+            "image:photo_05",
+            "image:photo_06",
+            "image:photo_07",
+            "assumption:drawer_geometry"
+          ]
+        },
+        {
+          "id": "side_panel_outlines",
+          "kind": "tube",
+          "center_m": [
+            -0.0509,
+            0,
+            0
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "radius_m": 0.00025,
+          "path_m": [
+            [
+              0,
+              -0.0705,
+              0.004
+            ],
+            [
+              0,
+              -0.0705,
+              0.042
+            ],
+            [
+              0,
+              -0.0702716,
+              0.0431481
+            ],
+            [
+              0,
+              -0.0696213,
+              0.0441213
+            ],
+            [
+              0,
+              -0.0686481,
+              0.0447716
+            ],
+            [
+              0,
+              -0.0675,
+              0.045
+            ],
+            [
+              0,
+              0.0445,
+              0.045
+            ],
+            [
+              0,
+              0.0456481,
+              0.0447716
+            ],
+            [
+              0,
+              0.0466213,
+              0.0441213
+            ],
+            [
+              0,
+              0.0472716,
+              0.0431481
+            ],
+            [
+              0,
+              0.0475,
+              0.042
+            ],
+            [
+              0,
+              0.0475,
+              0.004
+            ],
+            [
+              0,
+              -0.0705,
+              0.004
+            ]
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.1018,
+              0,
+              0
+            ]
+          ],
+          "material": "clear_edges",
+          "collision": "none",
+          "source": [
+            "image:photo_06",
+            "image:photo_07",
+            "assumption:drawer_geometry"
+          ]
+        },
+        {
+          "id": "bottom_long_ribs",
+          "kind": "box",
+          "center_m": [
+            -0.034,
+            -0.01,
+            0.00315
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            0.0008,
+            0.123,
+            0.0003
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.034,
+              0,
+              0
+            ],
+            [
+              0.068,
+              0,
+              0
+            ]
+          ],
+          "material": "clear_edges",
+          "collision": "none",
+          "source": [
+            "image:photo_05",
+            "assumption:drawer_geometry"
+          ]
+        },
+        {
+          "id": "side_top_rims",
+          "kind": "box",
+          "center_m": [
+            -0.05125,
+            -0.0116066017177982,
+            0.0536
+          ],
+          "rpy_rad": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            0.0015,
+            0.1377867965644036,
+            0.0008
+          ],
+          "repeat_offsets_m": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.1025,
+              0,
+              0
+            ]
+          ],
+          "material": "clear_edges",
+          "collision": "none",
+          "bounds_group": "drawer_envelope",
+          "source": [
+            "image:photo_05",
+            "image:photo_06",
+            "assumption:drawer_geometry"
+          ]
+        }
+      ]
+    }
+  ],
+  "joints": [
+    {
+      "id": "drawer_slide",
+      "kind": "prismatic",
+      "parent": "shell",
+      "child": "drawer",
+      "pivot_m": [
+        0,
+        -0.0805,
+        0.028
+      ],
+      "axis": "Y",
+      "limits": [
+        -0.08,
+        0
+      ],
+      "source": [
+        "input:description",
+        "input:task",
+        "assumption:motion_protocol"
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "id": "outward_80mm_visualization",
+      "joint": "drawer_slide",
+      "target": -0.08,
+      "tolerance": 0.001,
+      "stiffness": 100,
+      "damping": 2,
+      "max_force": 2,
+      "duration_s": 4,
+      "requirement": "drawer_motion",
+      "source": [
+        "input:task",
+        "assumption:motion_protocol",
+        "assumption:contact_model"
+      ]
+    }
+  ],
+  "standards": [],
+  "views": [
+    {
+      "id": "assembled_three_quarter",
+      "center_m": [
+        0,
+        -0.012,
+        0.03
+      ],
+      "size_m": [
+        0.115,
+        0.19,
+        0.075
+      ],
+      "direction": [
+        1.5,
+        -2,
+        1.35
+      ],
+      "source": [
+        "image:photo_01",
+        "image:photo_03",
+        "input:task"
+      ]
+    },
+    {
+      "id": "front",
+      "center_m": [
+        0,
+        -0.09,
+        0.03
+      ],
+      "size_m": [
+        0.112,
+        0.045,
+        0.065
+      ],
+      "direction": [
+        0,
+        -2,
+        0.25
+      ],
+      "source": [
+        "image:photo_02",
+        "image:photo_04",
+        "image:photo_11"
+      ]
+    },
+    {
+      "id": "rear_keyholes",
+      "center_m": [
+        0,
+        0.0795,
+        0.037
+      ],
+      "size_m": [
+        0.112,
+        0.012,
+        0.058
+      ],
+      "direction": [
+        0,
+        2,
+        0.1
+      ],
+      "source": [
+        "image:photo_12"
+      ]
+    },
+    {
+      "id": "rear_keyhole_closeup",
+      "center_m": [
+        0.038,
+        0.0795,
+        0.044
+      ],
+      "size_m": [
+        0.026,
+        0.012,
+        0.026
+      ],
+      "direction": [
+        0.2,
+        2,
+        0.15
+      ],
+      "source": [
+        "image:photo_12",
+        "assumption:rear_keyholes"
+      ]
+    },
+    {
+      "id": "angled_pull_capsule",
+      "center_m": [
+        0,
+        -0.0907530483272049,
+        0.0430398448916085
+      ],
+      "size_m": [
+        0.108,
+        0.035,
+        0.035
+      ],
+      "direction": [
+        0.3,
+        -1.6,
+        1.6
+      ],
+      "source": [
+        "image:photo_05",
+        "image:photo_08"
+      ]
+    },
+    {
+      "id": "capsule_detail",
+      "center_m": [
+        0,
+        -0.0907530483272049,
+        0.0430398448916085
+      ],
+      "size_m": [
+        0.025,
+        0.019,
+        0.019
+      ],
+      "direction": [
+        0,
+        -1.5,
+        1.5
+      ],
+      "source": [
+        "image:photo_08",
+        "input:capsule_short_axis",
+        "input:capsule_long_axis"
+      ]
+    },
+    {
+      "id": "top_strips",
+      "center_m": [
+        0,
+        0,
+        0.06
+      ],
+      "size_m": [
+        0.112,
+        0.168,
+        0.018
+      ],
+      "direction": [
+        0.5,
+        -0.8,
+        2
+      ],
+      "source": [
+        "image:photo_13"
+      ]
+    },
+    {
+      "id": "bottom_strips",
+      "center_m": [
+        0,
+        0,
+        0
+      ],
+      "size_m": [
+        0.112,
+        0.168,
+        0.018
+      ],
+      "direction": [
+        0.5,
+        -0.8,
+        -2
+      ],
+      "source": [
+        "image:photo_10"
+      ]
+    },
+    {
+      "id": "side_relief",
+      "center_m": [
+        0.054,
+        0,
+        0.03
+      ],
+      "size_m": [
+        0.018,
+        0.168,
+        0.065
+      ],
+      "direction": [
+        2,
+        -0.5,
+        0.4
+      ],
+      "source": [
+        "image:photo_09",
+        "assumption:shell_details"
+      ]
+    },
+    {
+      "id": "open_three_quarter",
+      "center_m": [
+        0,
+        -0.0506066017177982,
+        0.03
+      ],
+      "size_m": [
+        0.12,
+        0.27,
+        0.08
+      ],
+      "direction": [
+        1.6,
+        -2,
+        1.8
+      ],
+      "source": [
+        "image:photo_03",
+        "input:task",
+        "assumption:inspection_protocol"
+      ],
+      "joint_positions": [
+        {
+          "joint": "drawer_slide",
+          "position": -0.08
+        }
+      ]
+    },
+    {
+      "id": "open_pull_closeup",
+      "center_m": [
+        0,
+        -0.1707530483272049,
+        0.0430398448916085
+      ],
+      "size_m": [
+        0.11,
+        0.032,
+        0.032
+      ],
+      "direction": [
+        0.2,
+        -1.6,
+        1.6
+      ],
+      "source": [
+        "image:photo_05",
+        "image:photo_08",
+        "assumption:inspection_protocol"
+      ],
+      "joint_positions": [
+        {
+          "joint": "drawer_slide",
+          "position": -0.08
+        }
+      ]
+    }
+  ]
+}

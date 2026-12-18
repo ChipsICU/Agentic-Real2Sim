@@ -1,0 +1,35 @@
+{
+  "asset_id": "toolbox",
+  "source": "toolbox r05",
+  "source_files": {
+    "scene.usda": {
+      "source_file": "object.usda",
+      "source_sha256": "231cdf855007c2885492a99560049bbc24ac412fb39d66603f0daba3ece89d5b"
+    },
+    "textures/shell_photo_wear.png": {
+      "source_file": "textures/shell_photo_wear.png",
+      "source_sha256": "ccde82a202351f23a9f90b92e2d94efc3fe0b8955dc599003dcef158caaae164"
+    },
+    "textures/clear_micro_normal.png": {
+      "source_file": "textures/clear_micro_normal.png",
+      "source_sha256": "a560ddadb451fcdaa6cba8a03e257413b7ddc15aa86e3adb02dc63160846fc4a"
+    },
+    "textures/clear_roughness.png": {
+      "source_file": "textures/clear_roughness.png",
+      "source_sha256": "070a58b498a208c397371ad89aa4f6cefba7c79c34a8b93751343021ed5090f8"
+    }
+  },
+  "robot_task_validated": false,
+  "schema_version": 1,
+  "entrypoint": "model/scene.usda",
+  "archive": "data/archives/object_import/initial_layout",
+  "files_sha256": {
+    "README.md": "a68bf579bb79c136beae9bf3fe1e9c5f7a2b903b532742d03c6d8ffef19af4c9",
+    "metadata/object_spec.json": "d15f2b5a9c78808060c3b86056fe086e8a1def5d9eecfc34c558a4ab27359d65",
+    "metadata/physical_properties.json": "e2cfb6422aeee43e09016fdaa84021543d23c83c91e4694632d70e22f36f8079",
+    "model/scene.usda": "231cdf855007c2885492a99560049bbc24ac412fb39d66603f0daba3ece89d5b",
+    "model/textures/clear_micro_normal.png": "a560ddadb451fcdaa6cba8a03e257413b7ddc15aa86e3adb02dc63160846fc4a",
+    "model/textures/clear_roughness.png": "070a58b498a208c397371ad89aa4f6cefba7c79c34a8b93751343021ed5090f8",
+    "model/textures/shell_photo_wear.png": "ccde82a202351f23a9f90b92e2d94efc3fe0b8955dc599003dcef158caaae164"
+  }
+}

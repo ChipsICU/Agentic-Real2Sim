@@ -1,0 +1,15 @@
+mdl 1.7;
+import ::df::*;
+
+// A single glazing surface: thin-walled transmission avoids treating the
+// entire exterior as a solid block of glass. Standard MDL modules only.
+export material window_glass() = material(
+    thin_walled: true,
+    ior: color(1.50),
+    surface: material_surface(
+        scattering: df::specular_bsdf(
+            tint: color(0.98, 0.995, 1.0),
+            mode: df::scatter_reflect_transmit
+        )
+    )
+);

@@ -1,0 +1,157 @@
+{
+  "backend": "Isaac Sim 6.2 / PhysX",
+  "base_fixed": true,
+  "independent_dofs": 17,
+  "joints": [
+    {
+      "name": "LeftArm_joint1",
+      "type": "hinge",
+      "limits": [
+        -150.00035076524952,
+        150.00035076524952
+      ],
+      "source_joint": "joint1"
+    },
+    {
+      "name": "LeftArm_joint2",
+      "type": "hinge",
+      "limits": [
+        0.0,
+        179.9087476710785
+      ],
+      "source_joint": "joint2"
+    },
+    {
+      "name": "LeftArm_joint3",
+      "type": "hinge",
+      "limits": [
+        -154.52671734678302,
+        0.0
+      ],
+      "source_joint": "joint3"
+    },
+    {
+      "name": "LeftArm_joint4",
+      "type": "hinge",
+      "limits": [
+        -104.96586806796682,
+        104.96586806796682
+      ],
+      "source_joint": "joint4"
+    },
+    {
+      "name": "LeftArm_joint5",
+      "type": "hinge",
+      "limits": [
+        -69.90085100596043,
+        69.90085100596043
+      ],
+      "source_joint": "joint5"
+    },
+    {
+      "name": "LeftArm_joint6",
+      "type": "hinge",
+      "limits": [
+        -179.9087476710785,
+        179.9087476710785
+      ],
+      "source_joint": "joint6"
+    },
+    {
+      "name": "LeftArm_joint7",
+      "type": "slide",
+      "limits": [
+        0.0,
+        0.035
+      ],
+      "source_joint": "joint7"
+    },
+    {
+      "name": "LeftArm_joint8",
+      "type": "slide",
+      "limits": [
+        -0.035,
+        0.0
+      ],
+      "source_joint": "joint8"
+    },
+    {
+      "name": "RightArm_joint1",
+      "type": "hinge",
+      "limits": [
+        -150.00035076524952,
+        150.00035076524952
+      ],
+      "source_joint": "joint1"
+    },
+    {
+      "name": "RightArm_joint2",
+      "type": "hinge",
+      "limits": [
+        0.0,
+        179.9087476710785
+      ],
+      "source_joint": "joint2"
+    },
+    {
+      "name": "RightArm_joint3",
+      "type": "hinge",
+      "limits": [
+        -154.52671734678302,
+        0.0
+      ],
+      "source_joint": "joint3"
+    },
+    {
+      "name": "RightArm_joint4",
+      "type": "hinge",
+      "limits": [
+        -104.96586806796682,
+        104.96586806796682
+      ],
+      "source_joint": "joint4"
+    },
+    {
+      "name": "RightArm_joint5",
+      "type": "hinge",
+      "limits": [
+        -69.90085100596043,
+        69.90085100596043
+      ],
+      "source_joint": "joint5"
+    },
+    {
+      "name": "RightArm_joint6",
+      "type": "hinge",
+      "limits": [
+        -179.9087476710785,
+        179.9087476710785
+      ],
+      "source_joint": "joint6"
+    },
+    {
+      "name": "RightArm_joint7",
+      "type": "slide",
+      "limits": [
+        0.0,
+        0.035
+      ],
+      "source_joint": "joint7"
+    },
+    {
+      "name": "RightArm_joint8",
+      "type": "slide",
+      "limits": [
+        -0.035,
+        0.0
+      ],
+      "source_joint": "joint8"
+    }
+  ],
+  "limitations": [
+    "Fixed chassis; wheels are visual geometry.",
+    "Mass/inertia, drive gains and friction are not calibrated.",
+    "No cable elasticity or LiDAR simulation; camera distortion and RGB-depth extrinsics are uncalibrated.",
+    "Self collision disabled; collision geometry is approximate."
+  ]
+}
